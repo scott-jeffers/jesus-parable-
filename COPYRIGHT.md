@@ -42,3 +42,5 @@ US law also allows some copying without permission, called fair use. Courts deci
 This collection has 2,060 verses. Copying all of them from the NIV, ESV or NASB would go well past each publisher's limit, so it would need written permission. Without that, it would very likely infringe the copyright. Giving credit does not change this, because credit is not permission.
 
 So each verse links to those three Bibles, and the full text here comes from translations that are free to share.
+
+This page keeps to the facts. For this project's view of what the publishers should do, see [Freely give](FREELY-GIVE.md).

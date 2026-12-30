@@ -12,6 +12,7 @@ Every verse of the New Testament where Jesus speaks, in English, Greek, Hebrew, 
 | **[What is missing and why](COVERAGE.md)** | Known gaps, choices we made, and how far to trust each part |
 | **[Credits](CREDITS.md)** | Who made each text and what you may do with it |
 | **[Copyright and the words of Jesus](COPYRIGHT.md)** | Why some Bibles are copied here in full and others are only linked |
+| **[Freely give](FREELY-GIVE.md)** | Our argument that publishers should let the words of Jesus be shared freely |
 
 ## What each Bible verse shows
 
