@@ -74,6 +74,12 @@ button.solid { background: var(--blue); color: var(--ground); border-radius: 6px
 .passage h2 { margin-bottom: .5rem; }
 .passage sup { color: var(--soft); font: 700 .75rem/0 var(--ui); margin-right: .25em; }
 .passage .by { margin-bottom: .8rem; }
+/* sayings people disagree about */
+.compare-list { margin-top: 2.25rem; }
+.question { margin-top: 1rem; max-width: 36rem; font: 500 1.4rem/1.35 var(--read); text-wrap: balance; }
+.stack { display: grid; gap: 1.75rem; }
+.english-of { margin-top: .5rem; padding: .5rem .8rem; background: var(--blue-wash); border-radius: 4px; font-size: 1.125rem; }
+.stack h3 { margin-bottom: .35rem; }
 .aside { display: none; }
 .shelves { display: grid; gap: 2.75rem; }
 .whole-nt { margin-top: 2.75rem; }

@@ -20754,11 +20754,6 @@
   ],
   "manuscripts": [
    {
-    "id": "P45",
-    "century": "3",
-    "extent": "part"
-   },
-   {
     "id": "05",
     "century": "5",
     "extent": "whole"

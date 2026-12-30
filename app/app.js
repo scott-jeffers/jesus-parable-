@@ -39,6 +39,9 @@ const verses = n => `${number(n)} ${n === 1 ? 'verse' : 'verses'}`;
 /* runs of text: the 2nd, 4th... are words of Jesus */
 const words = (t, all) => Array.isArray(t) ? t.map((x, i) => i % 2 ? h('b', {}, x) : x) : all ? h('b', {}, t) : t;
 
+/* text with * around the words in dispute */
+const disputed = t => t.split('*').map((x, i) => i % 2 ? h('mark', {}, x) : x);
+
 /* verses that are all his words in the World English Bible, while another version adds "he said" or someone else's words */
 const SHARED = ['matthew-11-21', 'mark-10-33', 'luke-7-31', 'luke-7-41', 'luke-9-44', 'luke-12-54', 'luke-13-24', 'luke-14-26', 'acts-9-6'];
 const allHis = (b, o) => o.all && !SHARED.includes(`${b.id}-${o.c}-${o.v}`);
@@ -121,6 +124,8 @@ async function home() {
     last && h('p', { style: 'margin:-1rem 0 2rem' }, h('a', { href: last[0] }, `Continue reading ${last[1]}`)),
     h('section', { class: 'shelf topics' }, h('h2', {}, 'Find a teaching'), h('p', {}, 'What Jesus said about:'),
       topicList(topics.filter(t => t.top)), h('p', {}, h('a', { class: 'all', href: '#topics' }, `See all ${topics.length} topics`))),
+    h('section', { class: 'shelf topics' }, h('h2', {}, 'Compare translations'), h('p', {}, 'The sayings people disagree about most, in every language, with what each side says.'),
+      h('p', {}, h('a', { class: 'all', href: '#compare' }, 'See the sayings compared'))),
     h('div', { class: 'shelves' },
       h('div', {}, h('section', { class: 'shelf' }, h('h2', {}, 'In the Bible'), h('p', {}, 'In the English and Greek, the words of Jesus are in red.'),
         h('ul', { class: 'rows' }, index.books.map(b => h('li', {}, h('a', { href: '#' + b.id }, h('b', {}, b.name), h('span', {}, verses(b.count))))),
@@ -149,6 +154,35 @@ async function topicsPage(id) {
       h('p', { class: 'text' }, texts[i].map(o => [h('sup', {}, o.v), words(o.en[0][1]), ' '])),
       h('p', { class: 'by' }, h('a', { href: place(p.at), 'aria-label': `Read ${cite(p.at)} in its chapter` }, cite(p.at)), p.also && [' Also in ', p.also.map((x, j) => [j ? ', ' : '', h('a', { href: place(x) }, cite(x))])]))),
     h('p', { class: 'by' }, `English: ${VERSIONS.web}. Open a passage to read it in Greek, Hebrew, Syriac or Latin.`))];
+}
+
+/* sayings that people disagree about, in every language beside each other */
+async function comparePage(id) {
+  const all = await load('compare'), x = all.find(o => o.id === id);
+  const label = o => h('li', {}, h('a', { href: '#compare/' + o.id }, h('b', {}, o.name), h('span', {}, o.ref)));
+  if (!id) return ['Compare translations', h('h1', {}, 'Compare translations'),
+    h('p', { class: 'lead soft' }, `${all.length} sayings that people disagree about. Each page shows the old texts, their English, and what each side says.`),
+    [...new Set(all.map(o => o.group))].map(g => h('section', { class: 'shelf compare-list' }, h('h2', {}, g),
+      h('p', {}, g === 'Did he say it?' ? 'The old manuscripts do not all have the same words.' : 'The manuscripts mostly agree on the words, but people read them differently.'), h('ul', { class: 'rows' }, all.filter(o => o.group === g).map(label))))];
+  if (!x) return null;
+  const [b, c, v] = x.at, place = encodeURIComponent(x.ref), gate = `https://www.biblegateway.com/passage/?search=${place}&version=`;
+  const closed = [['NIV', gate + 'NIV'], ['ESV', `https://www.esv.org/${place}/`], ['NASB', gate + 'NASB'], ['New American Bible', `https://bible.usccb.org/bible/${b}/${c}`], ['New World Translation', `https://www.jw.org/en/library/bible/study-bible/books/${b}/${c}/`]];
+  const i = all.indexOf(x);
+  return [x.name, beside('Compare translations', links(all.map(o => ({ id: o.id, name: o.name, url: '#compare/' + o.id })), id),
+    h('a', { class: 'back', href: '#compare' }, 'All the sayings compared'), h('h1', {}, x.name),
+    h('p', { class: 'lead soft' }, h('a', { href: `#${b}-${c}/${v}` }, x.ref)),
+    h('p', { class: 'question' }, x.question), h('p', { class: 'lead' }, x.about),
+    h('section', { class: 'panel' }, h('h2', {}, 'What each side says'), x.sides.map(([who, says]) => h('div', {}, h('h3', {}, who), h('p', {}, says)))),
+    h('section', { class: 'panel' }, h('h2', {}, 'In the old languages'), h('p', { class: 'by' }, 'All of this is spoken by Jesus, and the highlighted words are the ones in dispute. The Hebrew, Syriac and Latin are translations from the Greek. Under each text is a close English translation by Claude, an AI model, that no scholar has checked.', x.note && ' ' + x.note),
+      h('div', { class: 'stack' }, x.tx.map(t => h('div', {}, h('h3', {}, t.n || LANG[t.l]),
+        h('p', { class: 'text', lang: t.l, dir: RTL.includes(t.l) ? 'rtl' : 'ltr' }, disputed(t.t.replace(/ (?=[܀:;?!])/g, '\u00a0'))), h('p', { class: 'text english-of' }, disputed(t.e)))))),
+    h('section', { class: 'panel' }, h('h2', {}, 'In English Bibles that are free to share'),
+      h('dl', { class: 'english' }, x.en.map(([k, t]) => [h('dt', {}, VERSIONS[k]), h('dd', {}, disputed(t))]))),
+    h('section', { class: 'panel' }, h('h2', {}, 'In Bibles under copyright'), h('p', {}, closed.map(([n, u], j) => [j ? ', ' : '', h('a', { href: u }, n)]), '. We describe these five and link to them, but do not copy them. ', h('a', { href: REPO + 'COPYRIGHT.md' }, 'Why?')),
+      h('p', {}, x.closed)),
+    h('section', { class: 'panel' }, h('h2', {}, 'Where this comes from'), h('ul', {}, x.sources.map(([n, u]) => h('li', {}, h('a', { href: u }, n)))),
+      h('p', { class: 'by' }, 'Claude, an AI model, wrote the summaries from these pages and from general knowledge. No scholar has checked them.')),
+    pager(all, i, o => '#compare/' + o.id, o => o.name))];
 }
 
 const grid = (b, items, now, sep = '-') => h('nav', { class: 'chapters', 'aria-label': 'Chapters' }, items.map(([c]) => h('a', { href: `#${b.id}${sep}${c}`, 'aria-current': c === now ? 'page' : null, 'aria-label': `Chapter ${c}` }, c)));
@@ -220,12 +254,14 @@ const century = c => c ? c.split('-').map(x => x + (['', 'st', 'nd', 'rd'][x] ||
 const msName = id => index.manuscripts[id] || (id[0] === 'P' ? `Papyrus ${id.slice(1)}` : /^[1-9]\d*$/.test(id) ? `Manuscript TM ${id}` : id[0] === '0' ? `Uncial ${id}` : id);
 async function verse(b, c, v) {
   const o = (await load(`${b.id}/${c}`)).find(x => x.v === v), ref = `${b.name} ${c}:${v}`;
+  const other = (await load('compare')).find(({ at }) => at[0] === b.id && at[1] === c && v >= at[2] && v <= at[3]);
   const flat = b.chapters.flatMap(([ch, vs]) => vs.map(x => [ch, x])), i = flat.findIndex(x => x[0] === c && x[1] === v);
   main.className = 'wide';
   const tx = o.same ? o.tx.filter(t => t.n !== 'SBL Greek New Testament') : o.tx;
   const place = encodeURIComponent(ref), sbl = { 'Byzantine text': o.same ? 'Greek, in both editions' : 'Greek, Byzantine text' };
   return [ref, h('a', { class: 'back', href: `#${b.id}-${c}` }, `All of ${b.name} ${c}`), h('h1', {}, ref),
     h('p', { class: 'text', style: 'margin-top:1rem;font-size:1.45rem;max-width:42rem' }, words(o.en[0][1])), h('p', { class: 'by' }, VERSIONS[o.en[0][0]], '. ', h('a', { href: `#nt/${b.id}/${c}/${v}` }, 'Read it with the verses around it')),
+    other && h('p', { style: 'margin-top:1rem' }, h('a', { class: 'all', href: '#compare/' + other.id }, 'People disagree about this verse. Compare the translations')),
     o.notes?.map(([k, t]) => h('p', { style: 'margin-top:1rem;max-width:42rem' }, h('strong', {}, k + ': '), t)),
     o.ar && h('section', { class: 'panel' }, h('h2', {}, 'His own words, kept in the Greek'), h('ul', {}, o.ar.map(([g, s, r, m]) =>
       h('li', {}, h('span', { lang: 'grc' }, g), s && [' is ', h('span', { lang: 'arc', dir: 'rtl' }, s)], `, said “${r}”. In English: “${m}”.`)))),
@@ -343,6 +379,8 @@ function about() {
       li(h('strong', {}, 'Hebrew New Testament: '), 'we found no English version of Franz Delitzsch’s Hebrew that is free to share, so Claude, an AI model, translated all of it. No scholar has checked it yet.'),
       li(h('strong', {}, 'The whole New Testament: '), 'there, “Convert to English” on the Greek shows a new, close translation of the Byzantine text that Claude made verse by verse. No scholar has checked it yet, so the World English Bible and the Berean Standard Bible stand beside it.'),
       li(h('strong', {}, 'Outside the Bible: '), 'each text names its translator. Many were translated by Claude and are marked.')),
+    h('h2', {}, 'The compared sayings'),
+    h('p', {}, '“Compare translations” sets out sayings that people disagree about. Claude, an AI model, chose them, wrote the summaries, and made close translations of the Greek, Hebrew, Syriac and Latin there. No scholar has checked them yet.'),
     h('h2', {}, 'The topics'),
     h('p', {}, 'Claude, an AI model, chose the topics and the passages under them, and wrote their headings. They are a way in, not a complete index.'),
     h('h2', {}, 'More'),
@@ -356,6 +394,7 @@ function route(hash) {
   if (id === 'search') return search(rest.join('/'));
   if (id === 'about') return about();
   if (id === 'topics') return topicsPage(rest[0]);
+  if (id === 'compare') return comparePage(rest[0]);
   if (id === 'reported') return reported();
   if (id === 'nt') return rest[0] === 'search' ? search(rest.slice(1).join('/'), true) : newTestament(rest[0], +rest[1] || 0, +rest[2]);
   const x = [...index.books, ...index.works].filter(k => id === k.id || id.startsWith(k.id + '-')).sort((a, b) => b.id.length - a.id.length)[0]; // longest: acts-of-john, not acts

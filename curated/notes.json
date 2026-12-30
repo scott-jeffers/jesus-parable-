@@ -55,5 +55,6 @@
   "MAT 12:40":"Jonah 1:17","LUK 23:46":"Psalm 31:5","MAT 5:34":"Isaiah 66:1","MAT 5:35":"Isaiah 66:1; Psalm 48:2","MAT 7:23":"Psalm 6:8","LUK 13:27":"Psalm 6:8","MAT 16:27":"Psalm 62:12","JHN 1:51":"Genesis 28:12","MAT 26:28":"Exodus 24:8; Jeremiah 31:31","MRK 14:24":"Exodus 24:8; Jeremiah 31:31","LUK 22:20":"Exodus 24:8; Jeremiah 31:31","1CO 11:25":"Exodus 24:8; Jeremiah 31:31",
   "MAT 11:29":"Jeremiah 6:16","REV 2:26":"Psalm 2:8-9","REV 3:7":"Isaiah 22:22","REV 3:19":"Proverbs 3:12","MRK 8:18":"Jeremiah 5:21","MAT 21:33":"Isaiah 5:1-2","MRK 12:1":"Isaiah 5:1-2","LUK 20:9":"Isaiah 5:1-2","MAT 24:21":"Daniel 12:1","MRK 13:19":"Daniel 12:1","MAT 26:38":"Psalm 42:5","MRK 14:34":"Psalm 42:5","JHN 3:14":"Numbers 21:8-9","MAT 12:42":"1 Kings 10:1","LUK 11:31":"1 Kings 10:1","LUK 4:25":"1 Kings 17:1","LUK 4:26":"1 Kings 17:9","LUK 4:27":"2 Kings 5:14","MRK 4:29":"Joel 3:13","MRK 4:32":"Daniel 4:12","MAT 13:32":"Daniel 4:12","LUK 13:19":"Daniel 4:12"
  },
+ "manuscript_fix": {"JHN 8:7":["P45"]},
  "ot_fix": {"MRK 13:14":"Daniel 9:27; 11:31; 12:11","REV 2:17":"Exodus 16:15","JHN 12:34":"","JHN 15:20":"","JHN 18:9":"","MAT 13:49":"","MAT 23:5":"Deuteronomy 6:8","JHN 8:11":"","LUK 20:43":"Psalm 110:1"}
 }
