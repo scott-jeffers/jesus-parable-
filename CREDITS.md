@@ -9,7 +9,7 @@ Everything here comes from texts that are out of copyright or that their owners 
 | Text | Credit | Licence |
 |---|---|---|
 | World English Bible | eBible.org, through [open-bibles](https://github.com/seven1m/open-bibles) | Public domain |
-| King James, American Standard, Darby, Douay-Rheims, Bible in Basic English | through [open-bibles](https://github.com/seven1m/open-bibles) | Public domain (the King James is under Crown rights in the UK) |
+| King James, American Standard, Darby, Douay-Rheims, Bible in Basic English | through [open-bibles](https://github.com/seven1m/open-bibles) | Public domain (the King James is under Crown rights in the UK, [see here](COPYRIGHT.md#older-translations-are-free)) |
 | Berean Standard Bible | [berean.bible](https://berean.bible), through open-bibles | Public domain |
 | Open English Bible | [openenglishbible.org](https://openenglishbible.org), through open-bibles | Public domain |
 | Latin Vulgate (Clementine) | through open-bibles | Public domain |
@@ -58,12 +58,4 @@ The public domain texts are free for anyone to use. Each other text keeps its ow
 
 ## NIV, ESV and NASB
 
-These three belong to their publishers. Giving credit is not enough to copy them in full: each publisher allows a set number of verses without asking, and this collection has 2,060. We link to them instead. We read these rules on 30 December 2026.
-
-| Bible | Free to quote without asking | Rules |
-|---|---|---|
-| NIV | Up to 500 verses, not a whole book, and less than 25% of the work | [Biblica](https://www.biblica.com/permissions/) |
-| ESV | Up to 500 verses, not more than half of a book, and less than 25% of the work. Not in a Bible reference work, and not in a work with a Creative Commons licence | [Crossway](https://www.crossway.org/rights-and-permissions/esv/) |
-| NASB | Up to 1,000 verses, not a whole book, and not more than half of the work | [Lockman Foundation](https://www.lockman.org/?p=3) |
-
-Using all the verses would need written permission from each one.
+These three belong to their publishers, so each verse links to them and does not copy them. [Copyright and the words of Jesus](COPYRIGHT.md) explains why, and what each publisher allows.
