@@ -42,6 +42,29 @@ for w in index['works']:
         k = f'{w["id"]}-{o["c"]}-{o["h"]}' if 'c' in o else f'{w["id"]}-{o["id"]}'; pages.add(k)
         test(k, p.get('original') or p.get('coptic'), o['tx'])
         if p.get('greek_papyrus'): test(k + ' papyrus', p['greek_papyrus']['greek'], o['tx'])
+# the whole New Testament: every Greek verse, letter for letter, and its English at the right verse
+from sayings import NT, byzantine
+letters = lambda x: re.sub(r'\s+', ' ', plain(x)).strip()
+G = {k: x for k, x in byzantine(NT).items() if x}; seen = 0; listed = {x[0] for x in load('app/data/nt/search.json')}
+for code, b in zip(NT, load('app/data/nt/index.json')):
+    mine = {(v['chapter'], v['verse']): v for v in load(f'data/bible/{b["id"]}.json')} if code in BOOKS else {}
+    for c in range(1, len(b['chapters']) + 1):
+        rows = {o['v']: o for o in load(f'app/data/nt/{b["id"]}/{c}.json')}
+        for v, o in rows.items():
+            r = f'{b["name"]} {c}:{v}'; j = mine.pop((c, v), None); seen += 'grc' in o
+            if letters(o.get('grc', '')) != letters(G.get((code, c, str(v)), '')): bad.append(f'{r}: the Greek differs from the edition')
+            for a, e in (('grc', 'gre'), ('he', 'hee')):
+                if a in o:
+                    n += 1
+                    if len(plain(o.get(e, '')).strip()) < 2 or FOREIGN.search(plain(o[e])): bad.append(f'{r}: no English for the {a}')
+            for a in ('grc', 'gre', 'web'):
+                if a in o and isinstance(o[a], list) != bool(j): bad.append(f'{r}: words of Jesus not marked as in the collection ({a})')
+            if f'nt/{b["id"]}/{c}/{v}' not in listed: bad.append(f'{r}: not in search')
+            if 'grc' in o and 'web' in o:
+                near = {d: alike(plain(o['gre']), plain(rows.get(v + d, {}).get('web', ''))) for d in (-1, 0, 1)}
+                if near[0] < .3 or max(near.values()) > near[0] + .25: far.append(f'{r} new translation {near[0]:.2f}: {plain(o["gre"])[:90]}')
+    if mine: bad.append(f'{b["name"]}: words of Jesus missing from the whole New Testament: {sorted(mine)}')
+if seen != len(G): bad.append(f'{seen} Greek verses in the whole New Testament, {len(G)} in the edition')
 S = [x[0] for x in load('app/data/search.json')]
 if set(S) != pages or len(S) != len(pages): bad.append('search does not list the same passages')
 for t in load('app/data/topics.json'):

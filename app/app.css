@@ -76,6 +76,7 @@ button.solid { background: var(--blue); color: var(--ground); border-radius: 6px
 .passage .by { margin-bottom: .8rem; }
 .aside { display: none; }
 .shelves { display: grid; gap: 2.75rem; }
+.whole-nt { margin-top: 2.75rem; }
 .shelf h2 + p { margin-top: .4rem; color: var(--soft); }
 .rows { margin-top: .6rem; }
 .rows a { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .7rem 0; min-height: 44px; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
@@ -89,6 +90,9 @@ button.solid { background: var(--blue); color: var(--ground); border-radius: 6px
 .verse { padding: 1.4rem 0 .6rem; border-bottom: 1px solid var(--line); scroll-margin-top: 7rem; }
 .verse > .name { display: block; color: var(--soft); font-weight: 700; margin-bottom: .3rem; }
 .verse.here > .name { color: var(--red); }
+.which { display: block; color: var(--soft); font-size: 1rem; margin-bottom: .1rem; }
+.three { display: grid; gap: 1.1rem; }
+.three.heads { display: none; }
 .near { margin-top: .4rem; color: var(--soft); }
 .near a { display: inline-block; padding: .3rem 0; }
 .pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.75rem; }
@@ -128,6 +132,13 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
   .grid { grid-template-columns: 1fr 1fr; gap: 2.25rem 3.5rem; }
   .hero .block { min-height: 13rem; }
 }
+@media (min-width: 760px) {
+  .three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+  .three.heads { display: grid; margin-top: 1.5rem; font-weight: 700; }
+  .three .which { display: none; }
+  .three .text { font-size: 1.125rem; line-height: 1.6; }
+  .three .text[lang=he] { font-size: 1.3rem; line-height: 1.7; }
+}
 @media (min-width: 1000px) {
   main.side { display: grid; grid-template-columns: 13rem minmax(0, 44rem); gap: 0 5rem; align-items: start; }
   .aside { display: block; position: sticky; top: calc(56px + 2.75rem); max-height: calc(100vh - 56px - 4rem); overflow-y: auto; padding: 3px; }
@@ -139,4 +150,5 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
   .aside a:hover { color: var(--blue); }
   .aside [aria-current] { font-weight: 700; border-color: var(--red); }
   .side .back { display: none; }
+  main.side.three-up { grid-template-columns: 11.5rem minmax(0, 1fr); gap: 0 3rem; }
 }
