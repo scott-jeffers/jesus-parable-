@@ -44,6 +44,10 @@ for w in index['works']:
         if p.get('greek_papyrus'): test(k + ' papyrus', p['greek_papyrus']['greek'], o['tx'])
 S = [x[0] for x in load('app/data/search.json')]
 if set(S) != pages or len(S) != len(pages): bad.append('search does not list the same passages')
+for t in load('app/data/topics.json'):
+    for x in t['passages']:
+        for b, c, a, z in [x['at'], *x.get('also', [])]:
+            if not {f'{b}-{c}-{a}', f'{b}-{c}-{z}'} <= pages: bad.append(f'topic {t["name"]}: {b} {c}:{a}-{z} is not in the collection')
 print(f'{n} texts that are not in English, each with its English; {len(S)} passages in search')
 print(f'{len(far)} translations whose words differ a lot from the other English versions of that verse')
 if '-v' in sys.argv: print('\n'.join(far))
