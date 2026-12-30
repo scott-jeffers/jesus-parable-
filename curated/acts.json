@@ -1,0 +1,6 @@
+{"acts-of-john": {"title": "The Acts of John", "work": "tlg0317/tlg001", "date": "2nd or 3rd century",
+ "about": "A legend about the apostle John. In chapters 87 to 102 John tells how he saw Jesus change his form, how Jesus sang a hymn with the disciples before his arrest, and what he said from a cross of light. The church condemned the book in AD 787. The English is by M. R. James, The Apocryphal New Testament (1924), as scanned. The Greek is the text of Lipsius and Bonnet.",
+ "chapters": {"18":"A voice from heaven; the speaker is not named.","88":"","90":"","92":"","94":"The hymn begins.","95":"The hymn.","96":"The hymn ends.","97":"","98":"","99":"","100":"","101":"","113":"John recalls in prayer what the Lord said to him."}},
+"acts-of-thomas": {"title": "The Acts of Thomas", "work": "tlg2038/tlg001", "date": "early 3rd century",
+ "about": "A legend about the apostle Thomas in India, probably first written in Syriac. The English is by M. R. James, The Apocryphal New Testament (1924), as scanned. The Greek is the text of Lipsius and Bonnet.",
+ "chapters": {"1":"","2":"","11":"The Lord looks like Thomas.","12":"The Lord speaks to the bride and groom.","13":"","27":"","121":"A voice from above; the speaker is not named.","158":"A voice; the speaker is not named."}}}
