@@ -67,7 +67,7 @@ The list itself is not complete either. We drew it up from general knowledge of 
 
 ## Mistakes to expect
 
-- Our own translations were made by Claude, an AI model, and no scholar has checked them. That includes the English of all 2,060 Hebrew New Testament verses in the app. The Hebrew copy also has a few spelling slips, which we translated by their plain meaning. Damaged Coptic passages are the least certain.
+- Our own translations were made by Claude, an AI model, and no scholar has checked them. That includes the English of the whole Hebrew New Testament and a new translation of the whole Greek New Testament, both in the app. Claude made them verse by verse from those texts, and a computer check found every verse present and beside the right one. That check compares words, so it can't show that each verse is translated well. The Hebrew copy also has a few spelling slips, which we translated by their plain meaning. It lacks 2 Corinthians 13:14, repeats part of Philippians 3:17 in 3:18, and numbers a few verses differently. The app says so at those verses. Damaged Coptic passages are the least certain.
 - Some of the Greek, Latin, Coptic and older English came from scanned books, so small scanning errors remain. We did not correct the sources.
 - Greek accents and spelling follow each source.
 

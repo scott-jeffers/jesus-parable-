@@ -9,6 +9,12 @@ BOOKS = collections.OrderedDict([  # id: (name, number, Byzantine file, SBLGNT f
     ('ACT', ('Acts', 44, 'ACT', 'Acts', 'Acts')), ('1CO', ('1 Corinthians', 46, '1CO', '1Cor', '1Cor')),
     ('2CO', ('2 Corinthians', 47, '2CO', '2Cor', '2Cor')), ('1TI', ('1 Timothy', 54, '1TI', '1Tim', '1Tim')),
     ('REV', ('Revelation', 66, 'REV', 'Rev', 'Rev'))])
+NT = collections.OrderedDict((k, BOOKS.get(k) or (n, 40 + i, f, None, None)) for i, (k, n, f) in enumerate([  # the whole New Testament
+    ('MAT', 'Matthew', 'MAT'), ('MRK', 'Mark', 'MAR'), ('LUK', 'Luke', 'LUK'), ('JHN', 'John', 'JOH'), ('ACT', 'Acts', 'ACT'), ('ROM', 'Romans', 'ROM'),
+    ('1CO', '1 Corinthians', '1CO'), ('2CO', '2 Corinthians', '2CO'), ('GAL', 'Galatians', 'GAL'), ('EPH', 'Ephesians', 'EPH'), ('PHP', 'Philippians', 'PHP'),
+    ('COL', 'Colossians', 'COL'), ('1TH', '1 Thessalonians', '1TH'), ('2TH', '2 Thessalonians', '2TH'), ('1TI', '1 Timothy', '1TI'), ('2TI', '2 Timothy', '2TI'),
+    ('TIT', 'Titus', 'TIT'), ('PHM', 'Philemon', 'PHM'), ('HEB', 'Hebrews', 'HEB'), ('JAS', 'James', 'JAM'), ('1PE', '1 Peter', '1PE'), ('2PE', '2 Peter', '2PE'),
+    ('1JN', '1 John', '1JO'), ('2JN', '2 John', '2JO'), ('3JN', '3 John', '3JO'), ('JUD', 'Jude', 'JUD'), ('REV', 'Revelation', 'REV')]))
 norm = lambda w: ''.join(c for c in unicodedata.normalize('NFD', w.lower()) if c.isalpha()).replace('ς', 'σ')
 squash = lambda s: re.sub(r'\s+', ' ', s).strip()
 git = lambda repo, path: subprocess.run(['git', '-C', str(SRC / repo), 'show', 'HEAD:' + path], capture_output=True, text=True, check=True).stdout
@@ -26,11 +32,11 @@ def merge(raw):
         else: out.append([j, x])
     return [(j, re.sub(r' +', ' ', x)) for j, x in out]
 
-def usfx(name):
+def usfx(name, books=BOOKS):
     t = (SRC / 'open-bibles' / name).read_text(encoding='utf8'); V = collections.OrderedDict(); notes = collections.defaultdict(list)
     for b in re.split(r'(?=<book id=)', t)[1:]:
         bk = b[10:13]
-        if bk not in BOOKS: continue
+        if bk not in books: continue
         ch = vs = None; wj = False; skip = None; cur = []
         for tok in re.findall(r'<[^>]+>|[^<]+', b):
             if tok[0] == '<':
@@ -83,9 +89,9 @@ def zefania(name):
                 V[(num[int(b[1])], int(c[1]), v[1])] = squash(html.unescape(re.sub(r'<[^>]+>', '', x)))
     return V
 
-def byzantine():
+def byzantine(books=BOOKS):
     G = {}
-    for b, m in BOOKS.items():
+    for b, m in books.items():
         with open(SRC / f'byzantine-majority-text/editions/rp2018-2023/csv/accented/no-variants/{m[2]}.csv', encoding='utf8') as f:
             for r in csv.DictReader(f): G[(b, int(r['chapter']), r['verse'])] = squash(r['text'].replace('¶', ''))
     return G
