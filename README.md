@@ -48,6 +48,6 @@ python3 tools/check_app.py        # checks that every text in the app has its En
 python3 tools/check.py            # compares the result with second copies and the sources
 ```
 
-The app is `index.html` and the [`app/`](app) folder. It is a plain web page with no build step, so GitHub Pages can serve this repository as it is. To try it on a computer, run `python3 -m http.server` here and open <http://localhost:8000>.
+The app is `index.html` and the [`app/`](app) folder. It is a plain web page with no build step, so nothing has to be compiled. GitHub Actions puts it on GitHub Pages each time `main` changes ([`pages.yml`](.github/workflows/pages.yml)). To try it on a computer, run `python3 -m http.server` here and open <http://localhost:8000>.
 
 The [`curated/`](curated) folder holds the parts made by hand: notes, our translations, and the first and last words of each passage taken from a source.
