@@ -19,6 +19,9 @@ Everything here comes from texts that are out of copyright or that their owners 
 | Hebrew New Testament | Franz Delitzsch's translation, from eBible.org through [BibleNLP/ebible](https://github.com/BibleNLP/ebible) | Public domain |
 | Hebrew Old Testament | Westminster Leningrad Codex, public domain. Original work of the Open Scriptures Hebrew Bible available at [openscriptures/morphhb](https://github.com/openscriptures/morphhb) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Syriac Peshitta | through [scrollmapper/bible_databases](https://github.com/scrollmapper/bible_databases) | Public domain |
+| English of the Syriac (in the app) | J. W. Etheridge, 1846 to 1849, from peshito.com through [gratis-bible](https://github.com/gratis-bible/bible) | Public domain |
+| English of the Old Testament Hebrew (in the app) | Jewish Publication Society, 1917, from eBible.org through BibleNLP/ebible, and two verses through gratis-bible | Public domain |
+| English of the Hebrew New Testament, and of John 8:7, 8:10 and 8:11 in Syriac (in the app) | Our own translation, made by Claude, an AI model, and not checked by a scholar | CC BY-SA 4.0, as below |
 
 ## Who speaks, parallels and manuscripts
 

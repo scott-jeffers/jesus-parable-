@@ -6,6 +6,7 @@ Every verse of the New Testament where Jesus speaks, in English, Greek, Hebrew, 
 
 | Part | What is in it |
 |---|---|
+| **[The app](https://scott-jeffers.github.io/jesus-parable-/)** | Read and search everything on a phone or computer. Any Greek, Hebrew, Syriac, Latin or Coptic text has a “Convert to English” button |
 | **[The words of Jesus in the Bible](bible/README.md)** | 2,060 verses, book by book and chapter by chapter |
 | **[Sayings outside the Bible](outside-the-bible/README.md)** | The Gospel of Thomas, early Christian writers, and later books. Most historians think only a few of these sayings, if any, go back to Jesus himself |
 | **[One table of all 2,060 verses](data/words-of-jesus.csv)** | Download it and open it in Excel or Google Sheets |
@@ -30,7 +31,7 @@ The Greek is the oldest form we have. It is itself almost always a translation, 
 
 ## Our own translations
 
-For the Gospel of Thomas, the early writers and some later books, we found no good English version that was free to share. Claude, an AI model, translated those from the Greek, Coptic or Latin. They are marked **“Our own translation”** every time. No scholar of those languages has checked them yet, so compare the original text printed beside them before you rely on the wording.
+For the Gospel of Thomas, the early writers, some later books, and the Hebrew New Testament (shown in the app), we found no good English version that was free to share. Claude, an AI model, translated those from the Greek, Coptic, Latin or Hebrew, and three verses from the Syriac (John 8:7, 8:10 and 8:11). They are marked **“Our own translation”** on these pages, and as made by Claude in the app. No scholar of those languages has checked them yet, so compare the original text printed beside them before you rely on the wording.
 
 ## For people who work with data
 
@@ -42,7 +43,11 @@ python3 tools/build_bible.py
 python3 tools/build_reported.py
 python3 tools/build_table.py
 python3 tools/build_outside.py
+python3 tools/build_app.py        # the app's data, in app/data
+python3 tools/check_app.py        # checks that every text in the app has its English
 python3 tools/check.py            # compares the result with second copies and the sources
 ```
+
+The app is `index.html` and the [`app/`](app) folder. It is a plain web page with no build step, so GitHub Pages can serve this repository as it is. To try it on a computer, run `python3 -m http.server` here and open <http://localhost:8000>.
 
 The [`curated/`](curated) folder holds the parts made by hand: notes, our translations, and the first and last words of each passage taken from a source.

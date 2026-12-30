@@ -62,11 +62,12 @@ The list itself is not complete either. We drew it up from general knowledge of 
 - Almost every Bible verse in the eight English versions, the Byzantine Greek, the Latin and the Hebrew was compared by computer with another copy from eBible.org. The differences we looked at came from different editions or verse numbering. The Hebrew was taken from eBible.org itself, so that comparison is not independent. One wrong verse turned up in the source of the Open English Bible (John 7:38) and was put right.
 - The SBL Greek was compared with its own source file. We had no second copy of the Syriac.
 - Every passage outside the Bible was found again in its source file.
+- In the app, every text that is not in English was checked by computer to have an English translation beside it. The Syriac and Hebrew translations were also compared with the World English Bible to be sure each one sits at the right verse.
 - Every link inside this collection was tested. The links to outside websites were not.
 
 ## Mistakes to expect
 
-- Our own translations were made by Claude, an AI model, and no scholar has checked them. Damaged Coptic passages are the least certain.
+- Our own translations were made by Claude, an AI model, and no scholar has checked them. That includes the English of all 2,060 Hebrew New Testament verses in the app. The Hebrew copy also has a few spelling slips, which we translated by their plain meaning. Damaged Coptic passages are the least certain.
 - Some of the Greek, Latin, Coptic and older English came from scanned books, so small scanning errors remain. We did not correct the sources.
 - Greek accents and spelling follow each source.
 

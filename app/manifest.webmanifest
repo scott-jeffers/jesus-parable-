@@ -1,0 +1,13 @@
+{
+ "name": "The words of Jesus",
+ "short_name": "Words of Jesus",
+ "start_url": "../",
+ "scope": "../",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
+ "icons": [
+  {"src": "wood-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "wood-512.png", "sizes": "512x512", "type": "image/png"}
+ ]
+}
