@@ -25,6 +25,19 @@ The NIV, ESV and NASB belong to their publishers. The law treats a translation a
 - **Protected:** the English wording the translators chose.
 - **Not protected:** the ancient saying behind it. Anyone may make their own translation from the Greek.
 
+> **Our comment, not the law**
+>
+> Jesus: “Freely you received, so freely give.” ([Matthew 10:8](bible/matthew/10.md#v8))
+> <br>The NIV: up to 500 verses. After that, fill in a permission request form.
+>
+> Jesus: “What you hear whispered in the ear, proclaim on the housetops.” ([Matthew 10:27](bible/matthew/10.md#v27))
+> <br>The ESV: not if the housetop has a Creative Commons licence.
+>
+> Jesus: “Teaching them to observe all things that I commanded you.” ([Matthew 28:20](bible/matthew/28.md#v20))
+> <br>The NASB: all things, up to 1,000 verses.
+>
+> He put no limit on passing his words along. They did. [Read our full case](FREELY-GIVE.md).
+
 ## How much can be quoted
 
 Each publisher lets people quote a limited amount without asking, if the quotation carries its copyright notice. We read these rules on 30 December 2026.
@@ -43,4 +56,4 @@ This collection has 2,060 verses. Copying all of them from the NIV, ESV or NASB 
 
 So each verse links to those three Bibles, and the full text here comes from translations that are free to share.
 
-This page keeps to the facts. For this project's view of what the publishers should do, see [Freely give](FREELY-GIVE.md).
+Apart from the comment marked as ours, this page keeps to the facts. For this project's view of what the publishers should do, see [Freely give](FREELY-GIVE.md).
