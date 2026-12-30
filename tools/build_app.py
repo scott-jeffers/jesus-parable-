@@ -135,5 +135,6 @@ for w in ORDER:
     else: save(w + '.json', rows)
     works.append({'id': w, 'name': d['title'], 'date': d['date'], 'by': d['english_by'], 'count': len(rows), **({'chapters': [[c, len(x)] for c, x in ch.items()]} if ch else {})})
 save('index.json', {'books': books, 'works': works, 'manuscripts': load('curated/notes.json')['manuscript_names']}); save('search.json', search)
+import build_topics   # needs index.json
 if missing: raise SystemExit('No English for:\n' + '\n'.join(missing))
 print(f'{len(search)} passages; {sum(f.stat().st_size for f in OUT.rglob("*.json")) / 1e6:.1f} MB')

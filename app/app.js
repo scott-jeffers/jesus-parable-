@@ -39,12 +39,16 @@ const verses = n => `${number(n)} ${n === 1 ? 'verse' : 'verses'}`;
 /* runs of text: the 2nd, 4th... are words of Jesus */
 const words = (t, all) => Array.isArray(t) ? t.map((x, i) => i % 2 ? h('b', {}, x) : x) : all ? h('b', {}, t) : t;
 
+/* verses that are all his words in the World English Bible, while another version adds "he said" or someone else's words */
+const SHARED = ['matthew-11-21', 'mark-10-33', 'luke-7-31', 'luke-7-41', 'luke-9-44', 'luke-12-54', 'luke-13-24', 'luke-14-26', 'acts-9-6'];
+const allHis = (b, o) => o.all && !SHARED.includes(`${b.id}-${o.c}-${o.v}`);
+
 let index, books, lang = store.get('lang') || 'en', convertAll = false;
 
 /* a text in another language with its "Convert to English" button */
 function block(t, { all, work, title, extra, solid } = {}) {
   const p = h('p', { class: 'text' }), by = h('p', { class: 'by' });
-  const button = h('button', { type: 'button', class: solid ? 'solid' : null, onclick: () => show(!on) });
+  const button = h('button', { type: 'button', class: solid ? 'solid' : 'convert', onclick: () => show(!on) });
   const box = h('div', { class: 'block' }, title && h('h3', {}, title), p, by, h('div', { class: 'acts' }, button, extra));
   let on;
   function show(english) {
@@ -79,7 +83,7 @@ const list = (title, items) => items?.length ? h('details', {}, h('summary', {},
 
 /* language switch above a chapter */
 function bar(choices, current, pick) {
-  const convert = h('button', { type: 'button', onclick: () => {
+  const convert = h('button', { type: 'button', class: 'solid whole', onclick: () => {
     convertAll = !convertAll; label();
     main.querySelectorAll('.block').forEach(b => b.show(convertAll));
   } });
@@ -94,9 +98,16 @@ function pager(items, i, url, name) {
   return h('nav', { class: 'pager', 'aria-label': 'Chapters' }, link(i - 1, 'Previous'), link(i + 1, 'Next'));
 }
 
+/* on a wide screen, a list beside the text: the other chapters, books or topics */
+const beside = (label, list, ...text) => {
+  main.className = 'side';
+  return [h('nav', { class: 'aside', 'aria-label': label }, h('h2', {}, label), list), h('div', { class: 'column' }, text)];
+};
+const links = (items, now) => h('ul', {}, items.map(x => h('li', {}, h('a', { href: x.url, 'aria-current': x.id === now ? 'page' : null }, x.name))));
+
 /* pages: each returns [title, content...] */
 async function home() {
-  const last = store.get('last'), seven = (await load('matthew/7')).find(x => x.v === 7);
+  const last = store.get('last'), topics = await load('topics'), seven = (await load('matthew/7')).find(x => x.v === 7);
   const pick = { grc: 0, he: 0, syc: 0, la: 0 }, demo = h('div'), tabs = h('div', { class: 'tabs', role: 'group', 'aria-label': 'Language of the example' });
   const turn = l => {
     tabs.replaceChildren(...Object.keys(pick).map(k => h('button', { type: 'button', 'aria-pressed': String(k === l), onclick: () => turn(k) }, LANG[k])));
@@ -108,8 +119,10 @@ async function home() {
     h('p', { class: 'lead' }, 'Every verse of the New Testament where he speaks, and sayings from outside the Bible. Read them in the old languages, and convert any of them to English.'),
     h('section', { class: 'hero', 'aria-label': 'Example' }, tabs, demo),
     last && h('p', { style: 'margin:-1rem 0 2rem' }, h('a', { href: last[0] }, `Continue reading ${last[1]}`)),
+    h('section', { class: 'shelf topics' }, h('h2', {}, 'Find a teaching'), h('p', {}, 'What Jesus said about:'),
+      topicList(topics.filter(t => t.top)), h('p', {}, h('a', { class: 'all', href: '#topics' }, `See all ${topics.length} topics`))),
     h('div', { class: 'shelves' },
-      h('section', { class: 'shelf' }, h('h2', {}, 'In the Bible'), h('p', {}, 'Words of Jesus are in red.'),
+      h('section', { class: 'shelf' }, h('h2', {}, 'In the Bible'), h('p', {}, 'In the English and Greek, the words of Jesus are in red.'),
         h('ul', { class: 'rows' }, index.books.map(b => h('li', {}, h('a', { href: '#' + b.id }, h('b', {}, b.name), h('span', {}, verses(b.count))))),
           h('li', {}, h('a', { href: '#reported' }, h('b', {}, 'Reported by the apostles'), h('span', {}, '9 passages'))))),
       h('section', { class: 'shelf' }, h('h2', {}, 'Outside the Bible'), h('p', {}, 'Most historians think only a few of these sayings, if any, go back to Jesus himself.'),
@@ -117,24 +130,43 @@ async function home() {
     h('footer', {}, h('a', { href: '#about' }, 'About the texts and translations'), h('a', { href: 'https://github.com/scott-jeffers/jesus-parable-' }, 'The full collection on GitHub'))];
 }
 
-const grid = (b, items) => h('nav', { class: 'chapters', 'aria-label': 'Chapters' }, items.map(([c]) => h('a', { href: `#${b.id}-${c}`, 'aria-label': `Chapter ${c}` }, c)));
+const topicList = topics => h('ul', { class: 'cards' }, topics.map(t => h('li', {}, h('a', { href: '#topics/' + t.id }, t.name))));
+async function topicsPage(id) {
+  const topics = await load('topics'), t = topics.find(x => x.id === id);
+  if (!id) main.className = 'wide';
+  if (!id) return ['Topics', h('h1', {}, 'Topics'), h('p', { class: 'lead soft' }, 'Find what Jesus said about something. Claude, an AI model, chose the topics and passages, so these are not complete lists.'),
+    [...new Set(topics.map(x => x.group))].map(g => h('section', { class: 'shelf topics' }, h('h2', {}, g), topicList(topics.filter(x => x.group === g))))];
+  if (!t) return null;
+  const book = Object.fromEntries(index.books.map(b => [b.id, b])), cite = ([b, c, from, to]) => `${book[b].name} ${c}:${from}${to > from ? '-' + to : ''}`;
+  const place = at => `#${at[0]}-${at[1]}/${at[2]}`;
+  const texts = await Promise.all(t.passages.map(async ({ at: [b, c, from, to] }) => (await load(`${b}/${c}`)).filter(o => o.v >= from && o.v <= to)));
+  return [t.name, beside('Topics', links(topics.map(x => ({ id: x.id, name: x.name, url: '#topics/' + x.id })), id),
+    h('a', { class: 'back', href: '#topics' }, 'All topics'), h('h1', {}, t.name), h('p', { class: 'lead soft' }, `${t.about} Only the verses where Jesus speaks are shown.`),
+    t.passages.map((p, i) => h('article', { class: 'verse passage' }, h('h2', {}, p.t),
+      h('p', { class: 'text' }, texts[i].map(o => [h('sup', {}, o.v), words(o.en[0][1]), ' '])),
+      h('p', { class: 'by' }, h('a', { href: place(p.at), 'aria-label': `Read ${cite(p.at)} in its chapter` }, cite(p.at)), p.also && [' Also in ', p.also.map((x, j) => [j ? ', ' : '', h('a', { href: place(x) }, cite(x))])]))),
+    h('p', { class: 'by' }, `English: ${VERSIONS.web}. Open a passage to read it in Greek, Hebrew, Syriac or Latin.`))];
+}
+
+const grid = (b, items, now) => h('nav', { class: 'chapters', 'aria-label': 'Chapters' }, items.map(([c]) => h('a', { href: `#${b.id}-${c}`, 'aria-current': c === now ? 'page' : null, 'aria-label': `Chapter ${c}` }, c)));
 function bookPage(b) {
   return [b.name, h('h1', {}, b.name), h('p', { class: 'lead soft' }, `Jesus speaks in ${verses(b.count)} here. Choose a chapter.`), grid(b, b.chapters)];
 }
 
-async function chapter(b, c) {
+async function chapter(b, c, at) {
   const rows = await load(`${b.id}/${c}`), i = b.chapters.findIndex(x => x[0] === c), name = `${b.name} ${c}`;
   store.set('last', ['#' + b.id + '-' + c, name]);
   const current = ['grc', 'he', 'syc', 'la'].includes(lang) ? lang : 'en';
-  return [name, h('a', { class: 'back', href: '#' + b.id }, `All chapters of ${b.name}`), h('h1', {}, name),
+  return [name, beside(b.name, grid(b, b.chapters, c), h('a', { class: 'back', href: '#' + b.id }, `All chapters of ${b.name}`), h('h1', {}, name),
     bar([['en', 'English'], ['grc', 'Greek'], ['he', 'Hebrew'], ['syc', 'Syriac'], ['la', 'Latin']], current, k => { lang = k; store.set('lang', k); render(true); }),
+    ['he', 'syc', 'la'].includes(current) && h('p', { class: 'by' }, `The ${LANG[current]} does not mark who is speaking. A verse is red when all of it is the words of Jesus, and black when the story or another speaker shares the verse.`),
     rows.map(o => {
       const more = h('a', { href: `#${b.id}-${c}-${o.v}`, 'aria-label': `All texts and sources for ${name}:${o.v}` }, 'All texts and sources');
       const t = current !== 'en' && o.tx.find(x => x.l === current);
-      return h('article', { class: 'verse', id: `at-${o.v}` }, h('span', { class: 'name' }, `${c}:${o.v}`),
-        t ? block(t, { all: o.all, extra: more }) : [h('p', { class: 'text' }, words(o.en[0][1])), h('div', { class: 'acts' }, more)]);
+      return h('article', { class: 'verse' + (o.v === at ? ' here' : ''), id: `at-${o.v}` }, h('span', { class: 'name' }, `${c}:${o.v}`),
+        t ? block(t, { all: allHis(b, o), extra: more }) : [h('p', { class: 'text' }, words(o.en[0][1])), h('div', { class: 'acts' }, more)]);
     }),
-    pager(b.chapters, i, x => `#${b.id}-${x[0]}`, x => `${b.name} ${x[0]}`)];
+    pager(b.chapters, i, x => `#${b.id}-${x[0]}`, x => `${b.name} ${x[0]}`))];
 }
 
 const century = c => c ? c.split('-').map(x => x + (['', 'st', 'nd', 'rd'][x] || 'th')).join(' or ') + ' century' : '';
@@ -150,10 +182,10 @@ async function verse(b, c, v) {
     o.notes?.map(([k, t]) => h('p', { style: 'margin-top:1rem;max-width:42rem' }, h('strong', {}, k + ': '), t)),
     o.ar && h('section', { class: 'panel' }, h('h2', {}, 'His own words, kept in the Greek'), h('ul', {}, o.ar.map(([g, s, r, m]) =>
       h('li', {}, h('span', { lang: 'grc' }, g), s && [' is ', h('span', { lang: 'arc', dir: 'rtl' }, s)], `, said “${r}”. In English: “${m}”.`)))),
-    h('section', { class: 'panel' }, h('h2', {}, 'In the old languages'), h('div', { class: 'grid' }, tx.map(t => block(t, { all: o.all, title: sbl[t.n] || `${LANG[t.l]}, ${t.n}` })))),
+    h('section', { class: 'panel' }, h('h2', {}, 'In the old languages'), h('div', { class: 'grid' }, tx.map(t => block(t, { all: allHis(b, o), title: sbl[t.n] || `${LANG[t.l]}, ${t.n}` })))),
     o.ot && h('section', { class: 'panel' }, h('h2', {}, 'The Old Testament behind it'), h('div', { class: 'grid' }, o.ot.map(t => block(t, { title: `${t.r}, in ${LANG[t.l]}` })))),
     h('section', { class: 'panel' }, h('h2', {}, 'In other English Bibles'),
-      h('dl', { class: 'english' }, o.en.slice(1).map(([k, t]) => [h('dt', {}, VERSIONS[k]), h('dd', {}, words(t))])),
+      h('dl', { class: 'english' }, o.en.slice(1).map(([k, t]) => [h('dt', {}, VERSIONS[k]), h('dd', {}, words(t, allHis(b, o)))])),
       h('p', {}, 'Under copyright, so linked and not copied: ', [['NIV', `https://www.biblegateway.com/passage/?search=${place}&version=NIV`], ['ESV', `https://www.esv.org/${place}/`], ['NASB', `https://www.biblegateway.com/passage/?search=${place}&version=NASB`]]
         .map(([n, u], j) => [j ? ', ' : '', h('a', { href: u }, n)]), '.')),
     h('section', { class: 'panel' }, h('h2', {}, 'Sources'),
@@ -179,7 +211,7 @@ async function work(w, c, part) {
   store.set('last', [`#${w.id}${w.chapters ? '-' + c : ''}`, name]);
   const original = lang !== 'en', first = rows.find(o => o.tx.length).tx[0], own = rows.some(o => o.tx[0]?.own);
   const mixed = new Set(rows.flatMap(o => o.tx.slice(0, 1).map(t => t.l))).size > 1;
-  return [name, w.chapters && h('a', { class: 'back', href: '#' + w.id }, `All chapters of ${w.name}`), h('h1', {}, name),
+  return [name, beside(w.chapters ? w.name : 'Outside the Bible', w.chapters ? grid(w, w.chapters, c) : links(index.works.map(x => ({ id: x.id, name: x.name, url: '#' + x.id })), w.id), w.chapters && h('a', { class: 'back', href: '#' + w.id }, `All chapters of ${w.name}`), h('h1', {}, name),
     h('p', { class: 'lead soft' }, `${w.date[0].toUpperCase() + w.date.slice(1)}. ${own ? 'The English was made by Claude, an AI model, and no scholar has checked it yet.' : `English by ${w.by}.`}`),
     bar([['en', 'English'], ['orig', mixed ? 'Greek and Latin' : LANG[first.l]]], original ? 'orig' : 'en', k => { lang = k; store.set('lang', k); render(true); }),
     rows.map(o => h('article', { class: 'verse' + (String(part) === String(w.chapters ? o.h : o.id) ? ' here' : ''), id: `at-${w.chapters ? o.h : o.id}` },
@@ -188,11 +220,11 @@ async function work(w, c, part) {
       o.tx.slice(1).map(t => h('div', { style: 'margin-top:1rem' }, block(t, { title: t.n }))),
       o.note && h('p', { style: 'margin:.3rem 0' }, o.note),
       o.near && h('div', { class: 'near' }, 'Near in the Bible ', refs(o.near)))),
-    w.chapters && pager(w.chapters, i, x => `#${w.id}-${x[0]}`, x => `chapter ${x[0]}`)];
+    w.chapters && pager(w.chapters, i, x => `#${w.id}-${x[0]}`, x => `chapter ${x[0]}`))];
 }
 /* in English mode the original can be opened under the English */
 function peek(t, w) {
-  const b = h('button', { type: 'button', onclick: () => { const x = block(t, { work: w }); box.replaceChildren(x); } }, `Show the ${LANG[t.l]}`), box = h('div', { class: 'acts' }, b);
+  const b = h('button', { type: 'button', class: 'convert', onclick: () => { const x = block(t, { work: w }); box.replaceChildren(x); } }, `Show the ${LANG[t.l]}`), box = h('div', { class: 'acts' }, b);
   return box;
 }
 
@@ -248,7 +280,7 @@ function about() {
   const li = (...x) => h('li', { style: 'margin-top:.6rem' }, ...x);
   return ['About the texts and translations', h('div', { class: 'prose' }, h('h1', {}, 'About the texts and translations'),
     h('p', {}, 'The New Testament was written in Greek, so the Greek is the oldest form we have. Jesus probably spoke mostly Aramaic, and only a few of his Aramaic words were kept. The Hebrew, Syriac and Latin texts here are translations of the Greek.'),
-    h('p', {}, 'Words marked as spoken by Jesus are in red. The Hebrew, Syriac and Latin do not mark who speaks, so there a verse is red only when all of it is his words.'),
+    h('p', {}, 'Words marked as spoken by Jesus are in red. The Hebrew, Syriac and Latin do not mark who speaks, so there a verse is red only when all of it is his words. The same goes for the English versions that do not mark them.'),
     h('h2', {}, 'Where the English comes from'),
     h('p', {}, '“Convert to English” shows a translation of that same text, not one English Bible for everything.'),
     h('ul', {}, li(h('strong', {}, 'Greek: '), 'the World English Bible for the Byzantine text, the King James Version for the Textus Receptus, and the Berean Standard Bible (or the Open English Bible, where the Berean lacks the verse) for the SBL Greek New Testament.'),
@@ -256,6 +288,8 @@ function about() {
       li(h('strong', {}, 'Old Testament Hebrew and Aramaic: '), 'the Jewish Publication Society Bible of 1917.'),
       li(h('strong', {}, 'Hebrew New Testament: '), 'we found no English version of Franz Delitzsch’s Hebrew that is free to share, so Claude, an AI model, translated all 2,060 verses. No scholar has checked them yet.'),
       li(h('strong', {}, 'Outside the Bible: '), 'each text names its translator. Many were translated by Claude and are marked.')),
+    h('h2', {}, 'The topics'),
+    h('p', {}, 'Claude, an AI model, chose the topics and the passages under them, and wrote their headings. They are a way in, not a complete index.'),
     h('h2', {}, 'More'),
     h('ul', {}, li(h('a', { href: REPO + 'CREDITS.md' }, 'Credits and licences')), li(h('a', { href: REPO + 'COVERAGE.md' }, 'What is missing and why')), li(h('a', { href: REPO + 'FREELY-GIVE.md' }, 'Why the words of Jesus should be shared freely'))))];
 }
@@ -266,6 +300,7 @@ function route(hash) {
   if (!id) return home();
   if (id === 'search') return search(rest.join('/'));
   if (id === 'about') return about();
+  if (id === 'topics') return topicsPage(rest[0]);
   if (id === 'reported') return reported();
   const x = [...index.books, ...index.works].filter(k => id === k.id || id.startsWith(k.id + '-')).sort((a, b) => b.id.length - a.id.length)[0]; // longest: acts-of-john, not acts
   if (!x) return null;
@@ -274,7 +309,7 @@ function route(hash) {
   const [c, v] = parts.map(Number), ch = x.chapters.find(k => k[0] === c);
   if (!c) return bookPage(x);
   if (!ch || (v && !ch[1].includes(v))) return null;
-  return v ? verse(x, c, v) : chapter(x, c);
+  return v ? verse(x, c, v) : chapter(x, c, +rest[0]);
 }
 const scrolls = {};
 let current = null, clicked = false, turn = 0;
@@ -305,6 +340,8 @@ async function render(stay) {
   if (stay) scrollTo(0, y); else if (back) scrollTo(0, back); else if (here) here.scrollIntoView(); else scrollTo(0, 0);
   if (!stay && current === null && turn > 1) { const t = hash === 'search' ? main.querySelector('input') : main.querySelector('h1'); if (t) { if (t.tagName === 'H1') t.tabIndex = -1; t.focus({ preventScroll: true }); } }
   if (stay) main.querySelector('.tabs [aria-pressed=true]')?.focus({ preventScroll: true });
+  const now = main.querySelector('.aside [aria-current]'), aside = now?.closest('.aside');
+  if (aside) aside.scrollTop = now.offsetTop - aside.clientHeight / 2;
   main.querySelector('.bar [aria-pressed=true]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   current = hash;
 }

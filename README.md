@@ -6,7 +6,7 @@ Every verse of the New Testament where Jesus speaks, in English, Greek, Hebrew, 
 
 | Part | What is in it |
 |---|---|
-| **[The app](https://scott-jeffers.github.io/jesus-parable-/)** | Read and search everything on a phone or computer. Any Greek, Hebrew, Syriac, Latin or Coptic text has a “Convert to English” button |
+| **[The app](https://scott-jeffers.github.io/jesus-parable-/)** | Read and search everything on a phone or computer, or find a teaching by topic. Any Greek, Hebrew, Syriac, Latin or Coptic text has a “Convert to English” button |
 | **[The words of Jesus in the Bible](bible/README.md)** | 2,060 verses, book by book and chapter by chapter |
 | **[Sayings outside the Bible](outside-the-bible/README.md)** | The Gospel of Thomas, early Christian writers, and later books. Most historians think only a few of these sayings, if any, go back to Jesus himself |
 | **[One table of all 2,060 verses](data/words-of-jesus.csv)** | Download it and open it in Excel or Google Sheets |
@@ -44,10 +44,11 @@ python3 tools/build_reported.py
 python3 tools/build_table.py
 python3 tools/build_outside.py
 python3 tools/build_app.py        # the app's data, in app/data
+python3 tools/build_topics.py     # only the topics, after changing curated/topics.txt
 python3 tools/check_app.py        # checks that every text in the app has its English
 python3 tools/check.py            # compares the result with second copies and the sources
 ```
 
 The app is `index.html` and the [`app/`](app) folder. It is a plain web page with no build step, so nothing has to be compiled. GitHub Actions puts it on GitHub Pages each time `main` changes ([`pages.yml`](.github/workflows/pages.yml)). To try it on a computer, run `python3 -m http.server` here and open <http://localhost:8000>.
 
-The [`curated/`](curated) folder holds the parts made by hand: notes, our translations, and the first and last words of each passage taken from a source.
+The [`curated/`](curated) folder holds the parts made by hand: notes, our translations, the app's topics (`topics.txt`), and the first and last words of each passage taken from a source.
