@@ -3,10 +3,10 @@ MAT
 23:2 saying: On the seat of Moses the scribes and the Pharisees have sat down.
 23:3 So all things, whatever they tell you to keep, keep and do, but do not do according to their works; for they say, and do not do.
 23:4 For they bind burdens heavy and hard to carry and lay them on people's shoulders, but with their own finger they do not want to move them.
-23:5 And all their works they do to be seen by people. For they make their phylacteries broad and make the fringes of their cloaks large,
+23:5 And all their works they do to be seen by people. And they make their phylacteries broad and make the fringes of their cloaks large,
 23:6 and love the first couch at the dinners and the first seats in the synagogues
 23:7 and the greetings in the marketplaces and to be called by people, Rabbi, Rabbi.
-23:8 But you, do not be called Rabbi; for one is your teacher, the Christ, and you are all brothers.
+23:8 But you, do not be called Rabbi; for one is your leader, the Christ, and you are all brothers.
 23:9 And do not call anyone on the earth your father; for one is your Father, the one in the heavens.
 23:10 Nor be called guides; for one is your guide, the Christ.
 23:11 And the greatest of you will be your servant.
@@ -86,7 +86,7 @@ MAT
 24:46 Blessed is that slave whom his lord when he comes will find doing so.
 24:47 Amen I say to you that he will set him over all his belongings.
 24:48 But if that bad slave says in his heart, My lord is taking long to come,
-24:49 and begins to strike his fellow slaves, and eats and drinks with those who get drunk,
+24:49 and begins to strike his fellow slaves, and to eat and drink with those who get drunk,
 24:50 the lord of that slave will come on a day that he does not expect and in an hour that he does not know,
 24:51 and will cut him in two and put his share with the hypocrites; there will be the weeping and the grinding of teeth.
 25:1 Then the kingdom of the heavens will be likened to ten virgins, who took their lamps and went out to meet the bridegroom.
@@ -109,7 +109,7 @@ MAT
 25:18 But the one who had received the one went away and dug in the earth and hid his lord's silver.
 25:19 And after a long time the lord of those slaves comes and settles accounts with them.
 25:20 And the one who had received the five talents came up and brought another five talents, saying: Lord, you handed over to me five talents. See, I have gained another five talents besides them.
-25:21 His lord said to him: Well done, good and faithful slave! You were faithful over a few things, I will set you over many. Enter into the joy of your lord.
+25:21 And his lord said to him: Well done, good and faithful slave! You were faithful over a few things, I will set you over many. Enter into the joy of your lord.
 25:22 And the one who had received the two talents also came up and said: Lord, you handed over to me two talents. See, I have gained another two talents besides them.
 25:23 His lord said to him: Well done, good and faithful slave! You were faithful over a few things, I will set you over many. Enter into the joy of your lord.
 25:24 And the one who had received the one talent also came up and said: Lord, I knew you, that you are a hard man, reaping where you did not sow and gathering from where you did not scatter;
@@ -132,7 +132,7 @@ MAT
 25:41 Then he will say also to those at the left: Go from me, you cursed ones, into the everlasting fire prepared for the devil and his angels.
 25:42 For I was hungry, and you did not give me anything to eat; I was thirsty, and you did not give me drink;
 25:43 I was a stranger, and you did not take me in; naked, and you did not clothe me; sick and in prison, and you did not look after me.
-25:44 Then they also will answer him, saying: Lord, when did we see you hungry or thirsty or a stranger or naked or sick or in prison, and did not serve you?
+25:44 Then they also will answer, saying: Lord, when did we see you hungry or thirsty or a stranger or naked or sick or in prison, and did not serve you?
 25:45 Then he will answer them, saying: Amen I say to you, in so far as you did not do it to one of the least of these, neither did you do it to me.
 25:46 And these will go away to everlasting punishment, but the righteous to eternal life.
 26:1 And it came about, when Jesus had finished all these words, he said to his disciples:
@@ -143,13 +143,13 @@ MAT
 26:6 And when Jesus was in Bethany in the house of Simon the leper,
 26:7 a woman came up to him having an alabaster jar of very costly ointment, and she poured it on his head as he was reclining.
 26:8 And seeing it his disciples were indignant, saying: What is this waste for?
-26:9 For this ointment could have been sold for much and given to the poor.
+26:9 For this ointment could have been sold for much and given to poor people.
 26:10 But Jesus, knowing it, said to them: Why do you make trouble for the woman? For she has worked a good work on me.
 26:11 For the poor you always have with you, but me you do not always have.
 26:12 For in putting this ointment on my body she did it to prepare me for burial.
 26:13 Amen I say to you, wherever this good news is proclaimed in the whole world, what this woman did will also be spoken of, in memory of her.
-26:14 Then one of the twelve, the one called Judas Iscariot, went to the chief priests and said:
-26:15 What do you want to give me, and I will hand him over to you? And they weighed out for him thirty pieces of silver.
+26:14 Then one of the twelve, the one called Judas Iscariot, went to the chief priests
+26:15 and said: What do you want to give me, and I will hand him over to you? And they weighed out for him thirty pieces of silver.
 26:16 And from then he was seeking a good time to hand him over.
 26:17 And on the first day of the unleavened bread the disciples came up to Jesus, saying to him: Where do you want us to prepare for you to eat the Passover?
 26:18 And he said: Go into the city to a certain man and say to him: The teacher says, My time is near; with you I keep the Passover with my disciples.
@@ -164,8 +164,8 @@ MAT
 26:27 And he took the cup and gave thanks and gave it to them, saying: Drink from it, all of you,
 26:28 for this is my blood, the blood of the new covenant, poured out for many for forgiveness of sins.
 26:29 But I say to you that I will by no means drink from now on of this fruit of the vine until that day when I drink it new with you in the kingdom of my Father.
-26:30 And having sung a hymn they went out to the Mount of Olives. Then Jesus says to them:
-26:31 You will all be caused to stumble in me this night; for it is written: I will strike the shepherd, and the sheep of the flock will be scattered.
+26:30 And having sung a hymn they went out to the Mount of Olives.
+26:31 Then Jesus says to them: You will all be caused to stumble in me this night; for it is written: I will strike the shepherd, and the sheep of the flock will be scattered.
 26:32 But after I have been raised I will go ahead of you into Galilee.
 26:33 And answering Peter said to him: If all are caused to stumble in you, I will never be caused to stumble.
 26:34 Jesus said to him: Amen I say to you that this night, before the cock crows, you will deny me three times.
@@ -173,7 +173,7 @@ MAT
 26:36 Then Jesus comes with them to a place called Gethsemane, and he says to the disciples: Sit here while I go away and pray there.
 26:37 And taking with him Peter and the two sons of Zebedee he began to be grieved and distressed.
 26:38 Then Jesus says to them: My soul is deeply grieved, to death. Stay here and keep awake with me.
-26:39 And going forward a little he fell on his face, praying and saying: My Father, if it is possible, let this cup pass away from me; yet not as I want, but as you want.
+26:39 And coming up a little he fell on his face, praying and saying: My Father, if it is possible, let this cup pass away from me; yet not as I want, but as you want.
 26:40 And he comes to the disciples and finds them sleeping, and he says to Peter: So you were not strong enough to keep awake one hour with me!
 26:41 Keep awake and pray, so that you may not enter into temptation. The spirit is willing, but the flesh is weak.
 26:42 Again a second time he went away and prayed, saying: My Father, if this cup cannot pass away from me unless I drink it, let your will come about.
@@ -194,8 +194,8 @@ MAT
 26:57 And those who had seized Jesus led him away to Caiaphas the high priest, where the scribes and the elders had gathered.
 26:58 And Peter was following him from a distance as far as the courtyard of the high priest, and going inside he was sitting with the officers to see the end.
 26:59 And the chief priests and the elders and the whole council were seeking false testimony against Jesus so that they might put him to death,
-26:60 and they did not find it; and though many false witnesses came up, they did not find it. But afterwards two false witnesses came up
-26:61 and said: This one said, I am able to tear down the temple of God and to build it in three days.
+26:60 and they did not find it; and though many false witnesses came up, they did not find it.
+26:61 But afterwards two false witnesses came up and said: This one said, I am able to tear down the temple of God and to build it in three days.
 26:62 And standing up the high priest said to him: Do you answer nothing? What are these testifying against you?
 26:63 But Jesus was silent. And answering the high priest said to him: I put you on oath by the living God, that you tell us if you are the Christ, the Son of God.
 26:64 Jesus says to him: You have said it. But I say to you, from now on you will see the Son of Man sitting at the right of the Power and coming on the clouds of heaven.

@@ -35,7 +35,7 @@ LUK
 2:18 And all who heard it marvelled about the things spoken to them by the shepherds.
 2:19 But Mary was keeping all these words safe, putting them together in her heart.
 2:20 And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it had been spoken to them.
-2:21 And when eight days were filled for circumcising the child, his name was also called Jesus, the name called by the angel before he was conceived in the belly.
+2:21 And when eight days were filled for circumcising him, his name was also called Jesus, the name called by the angel before he was conceived in the belly.
 2:22 And when the days of their cleansing were filled according to the law of Moses, they brought him up to Jerusalem to present him to the Lord,
 2:23 as it is written in the law of the Lord: Every male opening the womb will be called holy to the Lord,
 2:24 and to give a sacrifice according to what is said in the law of the Lord, a pair of turtledoves or two young pigeons.
@@ -92,14 +92,14 @@ LUK
 3:23 And Jesus himself was beginning, about thirty years old, being, as was supposed, the son of Joseph, son of Heli,
 3:24 son of Matthat, son of Levi, son of Melchi, son of Janna, son of Joseph,
 3:25 son of Mattathias, son of Amos, son of Nahum, son of Esli, son of Naggai,
-3:26 son of Maath, son of Mattathias, son of Semein, son of Josech, son of Joda,
+3:26 son of Maath, son of Mattathias, son of Semei, son of Joseph, son of Judah,
 3:27 son of Joanan, son of Rhesa, son of Zerubbabel, son of Shealtiel, son of Neri,
 3:28 son of Melchi, son of Addi, son of Cosam, son of Elmodam, son of Er,
 3:29 son of Joses, son of Eliezer, son of Jorim, son of Matthat, son of Levi,
 3:30 son of Simeon, son of Judah, son of Joseph, son of Jonam, son of Eliakim,
 3:31 son of Melea, son of Menna, son of Mattatha, son of Nathan, son of David,
 3:32 son of Jesse, son of Obed, son of Boaz, son of Salmon, son of Nahshon,
-3:33 son of Amminadab, son of Aram, son of Joram, son of Hezron, son of Perez, son of Judah,
+3:33 son of Amminadab, son of Aram, son of Hezron, son of Perez, son of Judah,
 3:34 son of Jacob, son of Isaac, son of Abraham, son of Terah, son of Nahor,
 3:35 son of Serug, son of Reu, son of Peleg, son of Eber, son of Shelah,
 3:36 son of Cainan, son of Arphaxad, son of Shem, son of Noah, son of Lamech,
@@ -108,11 +108,11 @@ LUK
 4:1 And Jesus, full of the Holy Spirit, returned from the Jordan, and was led in the Spirit into the wilderness
 4:2 forty days, being tempted by the devil. And he ate nothing in those days, and when they were completed he was afterwards hungry.
 4:3 And the devil said to him: If you are the Son of God, say to this stone that it become bread.
-4:4 And Jesus answered him, saying: It is written: Not on bread alone will man live, but on every word going out through the mouth of God.
+4:4 And Jesus answered him, saying: It is written: Not on bread alone will man live, but on every word of God.
 4:5 And leading him up to a high mountain the devil showed him all the kingdoms of the inhabited world in a moment of time,
 4:6 and the devil said to him: To you I will give all this authority and their glory, for it has been handed over to me, and to whomever I want I give it.
 4:7 So if you bow down before me, it will all be yours.
-4:8 And answering him Jesus said: Go behind me, Satan, for it is written: To the Lord your God you shall bow down, and him alone you shall serve.
+4:8 And answering him Jesus said: Go behind me, Satan. It is written: To the Lord your God you shall bow down, and him alone you shall serve.
 4:9 And he led him to Jerusalem and stood him on the wing of the temple and said to him: If you are the Son of God, throw yourself down from here,
 4:10 for it is written: He will command his angels about you, to guard you,
 4:11 and: On their hands they will lift you, so that you will never strike your foot against a stone.
@@ -122,8 +122,8 @@ LUK
 4:15 And he was teaching in their synagogues, being glorified by all.
 4:16 And he came to Nazareth, where he had been brought up, and went according to his custom on the day of the sabbath into the synagogue, and stood up to read.
 4:17 And the book of Isaiah the prophet was handed to him, and unrolling the book he found the place where it was written:
-4:18 The Spirit of the Lord is on me, because he anointed me to tell good news to the poor; he has sent me to heal the broken in heart,
-4:19 to proclaim release to captives and seeing again to the blind, to send out the crushed in freedom, to proclaim the acceptable year of the Lord.
+4:18 The Spirit of the Lord is on me, because he anointed me to tell good news to the poor; he has sent me to heal the broken in heart, to proclaim release to captives and seeing again to the blind, to send out the crushed in freedom,
+4:19 to proclaim the acceptable year of the Lord.
 4:20 And rolling up the book and giving it back to the attendant he sat down, and the eyes of all in the synagogue were fixed on him.
 4:21 And he began to say to them: Today this scripture has been fulfilled in your ears.
 4:22 And all were testifying for him and marvelling at the words of grace going out of his mouth, and were saying: Is this not the son of Joseph?
@@ -145,7 +145,7 @@ LUK
 4:38 And rising from the synagogue he went into the house of Simon. And the mother-in-law of Simon was held by a great fever, and they asked him about her.
 4:39 And standing over her he rebuked the fever, and it left her; and at once she stood up and was serving them.
 4:40 And as the sun was setting all who had any sick with various diseases led them to him, and laying his hands on each one of them he healed them.
-4:41 And demons also were coming out of many, shouting and saying: You are the Christ, the Son of God! And rebuking them he did not let them speak, because they knew him to be the Christ.
+4:41 And demons also were coming out of many, crying out and saying: You are the Christ, the Son of God! And rebuking them he did not let them speak, because they knew him to be the Christ.
 4:42 And when day came he went out and went to a deserted place; and the crowds were seeking him, and came up to him and were holding him back from going away from them.
 4:43 But he said to them: To the other cities also I must tell the good news of the kingdom of God, for that is why I have been sent.
 4:44 And he was proclaiming in the synagogues of Galilee.
@@ -184,7 +184,7 @@ LUK
 5:33 And they said to him: Why do the disciples of John fast often and make petitions, likewise also those of the Pharisees, but yours eat and drink?
 5:34 And he said to them: Are you able to make the sons of the bridal chamber fast while the bridegroom is with them?
 5:35 But days will come; and when the bridegroom is taken away from them, then they will fast in those days.
-5:36 And he was also telling them a parable: No one puts a patch from a new garment on an old garment; otherwise he will both tear the new, and the patch from the new does not agree with the old.
+5:36 And he was also telling them a parable: No one puts a patch from a new garment on an old garment; otherwise he both tears the new, and what is from the new does not agree with the old.
 5:37 And no one puts new wine into old wineskins; otherwise the new wine will burst the wineskins, and it will be poured out and the wineskins will be destroyed.
 5:38 But new wine must be put into fresh wineskins, and both are kept safe.
 5:39 And no one who has drunk the old at once wants the new, for he says: The old is better.
@@ -197,7 +197,7 @@ LUK
 6:7 And the scribes and the Pharisees were watching closely whether he will heal on the sabbath, so that they might find an accusation against him.
 6:8 But he knew their reasonings, and said to the man having the withered hand: Rise and stand in the middle. And he rose and stood.
 6:9 So Jesus said to them: I will ask you something: Is it permitted on the sabbath to do good or to do evil, to save a life or to kill?
-6:10 And looking around at them all he said to him: Stretch out your hand. And he did so, and his hand was restored like the other.
+6:10 And looking around at them all he said to him: Stretch out your hand. And he did so, and his hand was restored, healthy like the other.
 6:11 But they were filled with madness, and were talking over with one another what they might do to Jesus.
 6:12 And it came about in these days that he went out to the mountain to pray, and was spending the whole night in prayer to God.
 6:13 And when day came he called his disciples, and chose from them twelve, whom he also named apostles:

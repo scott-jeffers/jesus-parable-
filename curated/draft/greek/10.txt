@@ -3,7 +3,7 @@ LUK
 6:23 Rejoice on that day and leap, for look, your reward is great in heaven; for their fathers were doing the same things to the prophets.
 6:24 But woe to you who are rich, for you have your comfort in full!
 6:25 Woe to you who are filled, for you will be hungry! Woe to you who laugh now, for you will mourn and weep!
-6:26 Woe when all people speak well of you, for their fathers were doing the same things to the false prophets!
+6:26 Woe when people speak well of you, for their fathers were doing the same things to the false prophets!
 6:27 But to you who hear I say: love your enemies, do good to those who hate you,
 6:28 bless those who curse you, pray for those who mistreat you.
 6:29 To the one who strikes you on the cheek offer the other also, and from the one who takes your cloak do not hold back your tunic either.
@@ -45,10 +45,10 @@ LUK
 7:16 And fear took them all, and they were glorifying God, saying: A great prophet has risen among us, and, God has visited his people.
 7:17 And this word about him went out in the whole of Judea and in all the surrounding country.
 7:18 And his disciples reported to John about all these things.
-7:19 And calling two of his disciples to him John sent to Jesus, saying: Are you the one who is coming, or are we to expect another?
-7:20 And arriving to him the men said: John the Immerser has sent us to you, saying: Are you the one who is coming, or are we to expect another?
+7:19 And calling two of his disciples to him John sent to Jesus, saying: Are you the one who is coming, or are we to expect some other?
+7:20 And arriving to him the men said: John the Immerser has sent us to you, saying: Are you the one who is coming, or are we to expect some other?
 7:21 And in that very hour he healed many of diseases and scourges and evil spirits, and to many blind he granted to see.
-7:22 And answering Jesus said to them: Go and report to John what you have seen and heard: the blind see again and the lame walk, lepers are cleansed, the deaf hear, the dead are raised, the poor are told good news.
+7:22 And answering Jesus said to them: Go and report to John what you have seen and heard: the blind see again the lame walk, lepers are cleansed, the deaf hear, the dead are raised, the poor are told good news.
 7:23 And blessed is whoever is not caused to stumble in me.
 7:24 And when the messengers of John had gone away he began to speak to the crowds about John: What have you gone out into the wilderness to look at? A reed shaken by the wind?
 7:25 But what have you gone out to see? A man dressed in soft clothes? Look, those in splendid clothing and luxury are in the royal houses.
@@ -78,8 +78,8 @@ LUK
 7:49 And those reclining with him began to say among themselves: Who is this, who even forgives sins?
 7:50 And he said to the woman: Your faith has saved you; go in peace.
 8:1 And it came about afterwards that he was travelling through city and village, proclaiming and telling the good news of the kingdom of God, and the twelve with him,
-8:2 and certain women who had been healed of diseases and scourges and evil spirits and weaknesses: Mary called the Magdalene, from whom seven demons had gone out,
-8:3 and Joanna the wife of Chuza, Herod's steward, and Susanna, and many others, who were serving him out of their belongings.
+8:2 and certain women who had been healed of evil spirits and weaknesses: Mary called the Magdalene, from whom seven demons had gone out,
+8:3 and Joanna the wife of Chuza, Herod's steward, and Susanna, and many others, who were serving them out of their belongings.
 8:4 And as a large crowd was coming together, and people from city after city were making their way to him, he spoke through a parable:
 8:5 The sower went out to sow his seed. And as he sowed some fell by the road, and it was trampled, and the birds of heaven ate it up.
 8:6 And other fell on the rock, and when it grew up it withered because of not having moisture.
@@ -88,7 +88,7 @@ LUK
 8:9 And his disciples were questioning him, saying: What might this parable be?
 8:10 And he said: To you it has been given to know the mysteries of the kingdom of God, but to the rest in parables, so that seeing they may not see and hearing they may not understand.
 8:11 And the parable is this: The seed is the word of God.
-8:12 And those by the road are the ones who have heard; then the devil comes and takes away the word from their heart, so that they may not believe and be saved.
+8:12 And those by the road are the ones who hear; then the devil comes and takes away the word from their heart, so that they may not believe and be saved.
 8:13 And those on the rock are the ones who, when they hear, receive the word with joy, and these do not have a root; they believe for a time and in a time of temptation fall away.
 8:14 And what fell into the thorns, these are the ones who have heard, and as they go they are choked by the anxieties and riches and pleasures of life, and do not bring fruit to ripeness.
 8:15 And what is in the good earth, these are the ones who, having heard the word in a noble and good heart, hold it fast and bear fruit in endurance.
@@ -133,18 +133,18 @@ LUK
 8:54 But he put them all outside, and taking hold of her hand he called, saying: Girl, rise.
 8:55 And her spirit returned, and she stood up at once, and he ordered that something be given her to eat.
 8:56 And her parents were beside themselves. And he instructed them to tell no one what had come about.
-9:1 And calling together his twelve disciples he gave them power and authority over all the demons, and to heal diseases,
+9:1 And calling together the twelve he gave them power and authority over all the demons, and to heal diseases,
 9:2 and he sent them to proclaim the kingdom of God and to cure the sick,
 9:3 and said to them: Take nothing for the road, neither staffs nor bag nor bread nor silver, nor have two tunics each.
 9:4 And into whatever house you go, stay there and go out from there.
 9:5 And as many as do not receive you, as you go out from that city shake off even the dust from your feet for a testimony against them.
 9:6 And going out they were going through the villages, telling the good news and healing everywhere.
 9:7 And Herod the tetrarch heard all the things coming about by him, and was much perplexed, because it was said by some that John has been raised from the dead,
-9:8 and by some that Elijah had appeared, and by others that some prophet of the ancient ones had risen.
+9:8 and by some that Elijah had appeared, and by others that one prophet of the ancient ones had risen.
 9:9 And Herod said: John I beheaded; but who is this about whom I hear such things? And he was seeking to see him.
 9:10 And the apostles returned and told him what great things they had done. And he took them and withdrew by themselves to a deserted place of a city called Bethsaida.
 9:11 And the crowds, knowing it, followed him; and receiving them he was speaking to them about the kingdom of God, and was curing those who had need of healing.
-9:12 And the day began to decline; and the twelve came up and said to him: Release the crowd, so that they may go into the villages and the fields around and lodge and find provisions, for here we are in a deserted place.
+9:12 And the day began to decline; and the twelve came up and said to him: Release the crowd, so that they may go away into the villages and the fields around and lodge and find provisions, for here we are in a deserted place.
 9:13 But he said to them: You give them something to eat. And they said: We have no more than five loaves and two fish, unless we go and buy food for all this people.
 9:14 For there were about five thousand men. And he said to his disciples: Make them recline in groups of fifty each.
 9:15 And they did so and made them all recline.
@@ -154,8 +154,8 @@ LUK
 9:19 And answering they said: John the Immerser; and others Elijah; and others that some prophet of the ancient ones has risen.
 9:20 And he said to them: But you, who do you say that I am? And answering Peter said: The Christ of God.
 9:21 But he, rebuking them, instructed them to say this to no one,
-9:22 saying: The Son of Man must suffer many things and be rejected by the elders and chief priests and scribes, and be killed, and on the third day be raised.
-9:23 And he was saying to all: If anyone wants to come after me, let him deny himself and take up his cross day by day and follow me.
+9:22 saying: The Son of Man must suffer many things and be rejected by the elders and chief priests and scribes, and be killed, and on the third day rise.
+9:23 And he was saying to all: If anyone wants to come after me, let him deny himself and take up his cross and follow me.
 9:24 For whoever wants to save his life will lose it, but whoever loses his life because of me, this one will save it.
 9:25 For what is a person helped if he has gained the whole world but lost or forfeited himself?
 9:26 For whoever is ashamed of me and my words, of him the Son of Man will be ashamed when he comes in his glory and that of the Father and of the holy angels.
@@ -182,7 +182,7 @@ LUK
 9:47 And Jesus, seeing the reasoning of their heart, took hold of a child, stood it beside himself,
 9:48 and said to them: Whoever receives this child in my name receives me, and whoever receives me receives the one who sent me out. For the one who is lesser among you all, this one is great.
 9:49 And answering John said: Master, we saw someone casting out demons in your name, and we prevented him, because he does not follow with us.
-9:50 And Jesus said to him: Do not prevent him, for he is not against you; for whoever is not against you is for you.
+9:50 And Jesus said to him: Do not prevent him, for whoever is not against you is for you.
 9:51 And it came about, as the days of his being taken up were being filled, that he set his face to go to Jerusalem,
 9:52 and sent messengers before his face. And they went and entered a village of Samaritans, so as to prepare for him.
 9:53 And they did not receive him, because his face was going to Jerusalem.
@@ -205,7 +205,7 @@ LUK
 10:8 And into whatever city you go and they receive you, eat the things set before you,
 10:9 and heal the sick who are in it, and say to them: The kingdom of God has come near to you.
 10:10 But into whatever city you go and they do not receive you, go out into its broad streets and say:
-10:11 Even the dust that clings to us from your city, to our feet, we wipe off against you; but know this, that the kingdom of God has come near to you.
-10:12 And I say to you that it will be more bearable for Sodom on that day than for that city.
+10:11 Even the dust that clings to us from your city we wipe off against you; but know this, that the kingdom of God has come near to you.
+10:12 I say to you that it will be more bearable for Sodom on that day than for that city.
 10:13 Woe to you, Chorazin! Woe to you, Bethsaida! For if the works of power that came about in you had come about in Tyre and Sidon, they would long ago have repented, sitting in sackcloth and ashes.
 10:14 But it will be more bearable for Tyre and Sidon in the judgement than for you.

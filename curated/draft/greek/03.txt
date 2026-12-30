@@ -9,8 +9,8 @@ MAT
 17:11 And Jesus answering said to them: Elijah does come first and will restore all things;
 17:12 but I say to you that Elijah has already come, and they did not recognise him, but did with him as much as they wanted. So also the Son of Man is about to suffer by them.
 17:13 Then the disciples understood that he had spoken to them about John the Immerser.
-17:14 And when they had come to the crowd a man came up to him, kneeling to him and saying:
-17:15 Lord, have mercy on my son, for he is moonstruck and suffers badly; for often he falls into the fire and often into the water.
+17:14 And when they had come to the crowd a man came up to him, kneeling to him
+17:15 and saying: Lord, have mercy on my son, for he is moonstruck and suffers badly; for often he falls into the fire and often into the water.
 17:16 And I brought him to your disciples, and they were not able to heal him.
 17:17 And answering Jesus said: O unbelieving and twisted generation! Until when will I be with you? Until when will I bear with you? Bring him here to me.
 17:18 And Jesus rebuked it, and the demon came out from him, and the boy was healed from that hour.
@@ -24,8 +24,8 @@ MAT
 17:26 Peter says to him: From the strangers. Jesus said to him: Then the sons are free.
 17:27 But so that we do not cause them to stumble, go to the sea, throw in a hook, and take the first fish that comes up, and opening its mouth you will find a stater. Take that and give it to them for me and you.
 18:1 In that hour the disciples came up to Jesus, saying: Who then is greatest in the kingdom of the heavens?
-18:2 And calling a child to him Jesus stood it in the middle of them and said:
-18:3 Amen I say to you, unless you turn and become as the children, you will by no means enter the kingdom of the heavens.
+18:2 And calling a child to him Jesus stood it in the middle of them
+18:3 and said: Amen I say to you, unless you turn and become as the children, you will by no means enter the kingdom of the heavens.
 18:4 So whoever will humble himself as this child, this one is the greatest in the kingdom of the heavens.
 18:5 And whoever receives one such child in my name receives me;
 18:6 but whoever causes one of these little ones who believe in me to stumble, it would be better for him that a donkey's millstone be hung on his neck and he be drowned in the depth of the sea.
@@ -61,8 +61,8 @@ MAT
 19:1 And it came about, when Jesus had finished these words, he went away from Galilee and came into the borders of Judea beyond the Jordan.
 19:2 And large crowds followed him, and he healed them there.
 19:3 And the Pharisees came up to him, testing him and saying to him: Is it permitted for a man to release his wife for every cause?
-19:4 And answering he said to them: Have you not read that the one who made them from the beginning made them male and female, and said,
-19:5 Because of this a man will leave his father and mother and will be joined to his wife, and the two will become one flesh?
+19:4 And answering he said to them: Have you not read that the one who made them from the beginning made them male and female,
+19:5 and said: Because of this a man will leave his father and mother and will be joined to his wife, and the two will become one flesh?
 19:6 So they are no longer two but one flesh. What therefore God has yoked together, let no human being separate.
 19:7 They say to him: Why then did Moses command to give a certificate of divorce and release her?
 19:8 He says to them: Moses because of your hardness of heart permitted you to release your wives, but from the beginning it has not been so.
@@ -113,8 +113,8 @@ MAT
 20:23 And he says to them: You will drink my cup, and with the immersion that I am immersed with you will be immersed; but to sit at my right and at my left is not mine to give, but is for those for whom it has been prepared by my Father.
 20:24 And hearing it the ten were indignant about the two brothers.
 20:25 But Jesus called them to him and said: You know that the rulers of the nations lord it over them, and the great ones exercise authority over them.
-20:26 It will not be so among you, but whoever wants to become great among you will be your servant,
-20:27 and whoever wants to be first among you will be your slave,
+20:26 But it will not be so among you; but whoever wants to become great among you will be your servant,
+20:27 and whoever wants to be first among you let him be your slave,
 20:28 just as the Son of Man did not come to be served but to serve, and to give his life a ransom for many.
 20:29 And as they were going out from Jericho a large crowd followed him.
 20:30 And look, two blind men sitting by the road, hearing that Jesus is passing by, cried out, saying: Have mercy on us, Lord, son of David!

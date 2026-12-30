@@ -54,7 +54,7 @@ MAT
 27:52 and the tombs were opened, and many bodies of the holy ones who had fallen asleep rose,
 27:53 and coming out of the tombs after his rising they went into the holy city and appeared to many.
 27:54 And the centurion and those with him guarding Jesus, seeing the earthquake and the things that had come about, were very afraid, saying: Truly this was the Son of God.
-27:55 And there were there also many women looking on from a distance, who had followed Jesus from Galilee, serving him,
+27:55 And there were there many women looking on from a distance, who had followed Jesus from Galilee, serving him,
 27:56 among whom was Mary the Magdalene, and Mary the mother of James and Joses, and the mother of the sons of Zebedee.
 27:57 And when evening came, a rich man from Arimathea came, by name Joseph, who also himself had been a disciple of Jesus.
 27:58 This man came up to Pilate and asked for the body of Jesus. Then Pilate ordered the body to be given up.
@@ -64,7 +64,7 @@ MAT
 27:62 And the next day, which is after the Preparation, the chief priests and the Pharisees gathered to Pilate,
 27:63 saying: Lord, we have remembered that that deceiver said while still living: After three days I am raised.
 27:64 So order the grave to be made secure until the third day, lest his disciples come by night and steal him and say to the people, He has been raised from the dead; and the last deception will be worse than the first.
-27:65 Pilate said to them: You have a guard. Go, make it as secure as you know how.
+27:65 And Pilate said to them: You have a guard. Go, make it as secure as you know how.
 27:66 And they went and made the grave secure, sealing the stone, with the guard.
 28:1 And after the sabbath, as it was dawning into the first day of the week, Mary the Magdalene and the other Mary came to look at the grave.
 28:2 And look, a great earthquake came about, for an angel of the Lord coming down from heaven came up and rolled away the stone from the door, and was sitting on it.
@@ -120,7 +120,7 @@ MRK
 1:31 And coming up he raised her, taking hold of her hand, and the fever left her at once, and she was serving them.
 1:32 And when evening came, when the sun had set, they were bringing to him all who were ill and those who were demon-possessed,
 1:33 and the whole city was gathered at the door.
-1:34 And he healed many who were ill with various diseases, and cast out many demons, and was not allowing the demons to speak, because they knew him to be Christ.
+1:34 And he healed many who were ill with various diseases, and cast out many demons, and was not allowing the demons to speak, because they knew him.
 1:35 And in the morning, while it was still deep night, he rose and went out and went away to a deserted place, and there he was praying.
 1:36 And Simon and those with him hunted for him,
 1:37 and finding him they say to him: All are seeking you.
@@ -129,8 +129,8 @@ MRK
 1:40 And a leper comes to him, appealing to him and kneeling to him and saying to him: If you want, you are able to cleanse me.
 1:41 And Jesus, moved with pity, stretched out his hand and touched him and says to him: I want to; be cleansed.
 1:42 And when he had said it at once the leprosy went away from him, and he was cleansed.
-1:43 And sternly charging him he at once sent him out, and says to him:
-1:44 See that you say nothing to anyone, but go, show yourself to the priest and offer for your cleansing the things that Moses ordered, for a testimony to them.
+1:43 And sternly charging him he at once sent him out,
+1:44 and says to him: See that you say nothing to anyone, but go, show yourself to the priest and offer for your cleansing the things that Moses ordered, for a testimony to them.
 1:45 But he went out and began to proclaim it much and to spread the word, so that Jesus was no longer able to go openly into a city, but was outside in deserted places; and they were coming to him from everywhere.
 2:1 And again he went into Capernaum after some days, and it was heard that he is in a house.
 2:2 And at once many gathered, so that there was no longer room, not even at the door, and he was speaking the word to them.
@@ -152,7 +152,7 @@ MRK
 2:18 And the disciples of John and those of the Pharisees were fasting. And they come and say to him: Why do the disciples of John and those of the Pharisees fast, but your disciples do not fast?
 2:19 And Jesus said to them: Are the sons of the bridal chamber able to fast while the bridegroom is with them? As long as they have the bridegroom with them they are not able to fast.
 2:20 But days will come when the bridegroom is taken away from them, and then they will fast in those days.
-2:21 No one sews a patch of unshrunk cloth on an old garment; otherwise its fullness, the new, takes away from the old, and a worse tear comes about.
+2:21 No one sews a patch of unshrunk cloth on an old garment; otherwise its new fullness takes away from the old, and a worse tear comes about.
 2:22 And no one puts new wine into old wineskins; otherwise the new wine bursts the wineskins, and the wine is poured out and the wineskins will be destroyed. But new wine must be put into fresh wineskins.
 2:23 And it came about that he was passing along on the sabbath through the grainfields, and his disciples began to make their way plucking the ears of grain.
 2:24 And the Pharisees were saying to him: See, why are they doing on the sabbath what is not permitted?
@@ -166,8 +166,8 @@ MRK
 3:4 And he says to them: Is it permitted on the sabbath to do good or to do evil, to save a life or to kill? But they were silent.
 3:5 And looking around at them with anger, grieved at the hardening of their heart, he says to the man: Stretch out your hand. And he stretched it out, and his hand was restored, healthy like the other.
 3:6 And the Pharisees went out and at once were making counsel with the Herodians against him, how they might destroy him.
-3:7 And Jesus withdrew with his disciples to the sea, and a large multitude from Galilee followed him,
-3:8 and from Judea and from Jerusalem and from Idumea and beyond the Jordan, and those around Tyre and Sidon, a large multitude, hearing what great things he was doing, came to him.
+3:7 And Jesus withdrew with his disciples to the sea, and a large multitude from Galilee followed him, and from Judea
+3:8 and from Jerusalem and from Idumea and beyond the Jordan, and those around Tyre and Sidon, a large multitude, hearing what great things he was doing, came to him.
 3:9 And he told his disciples that a small boat should wait on him because of the crowd, so that they might not press on him;
 3:10 for he had healed many, so that as many as had scourges were falling on him to touch him.
 3:11 And the unclean spirits, whenever they saw him, were falling before him and crying out, saying: You are the Son of God.
@@ -178,8 +178,8 @@ MRK
 3:16 And to Simon he gave the name Peter;
 3:17 and James the son of Zebedee and John the brother of James, and to them he gave the names Boanerges, which is Sons of Thunder;
 3:18 and Andrew and Philip and Bartholomew and Matthew and Thomas and James the son of Alphaeus and Thaddaeus and Simon the Kananite
-3:19 and Judas Iscariot, who also handed him over.
-3:20 And they come into a house; and a crowd comes together again, so that they were not able even to eat bread.
+3:19 and Judas Iscariot, who also handed him over. And they come into a house;
+3:20 and a crowd comes together again, so that they were not able even to eat bread.
 3:21 And hearing it his own people went out to seize him, for they were saying: He is beside himself.
 3:22 And the scribes who had come down from Jerusalem were saying: He has Beelzebul, and, By the ruler of the demons he casts out the demons.
 3:23 And calling them to him he was saying to them in parables: How is Satan able to cast out Satan?
@@ -190,22 +190,22 @@ MRK
 3:28 Amen I say to you that all sins will be forgiven the sons of men, and the blasphemies, as many as they blaspheme;
 3:29 but whoever blasphemes against the Holy Spirit does not have forgiveness to the age, but is liable to eternal judgement.
 3:30 Because they were saying: He has an unclean spirit.
-3:31 So his mother and his brothers come, and standing outside they sent to him, calling him.
-3:32 And a crowd was sitting around him, and they said to him: Look, your mother and your brothers outside are seeking you.
+3:31 So his brothers and his mother come, and standing outside they sent to him, calling him.
+3:32 And a crowd was sitting around him, and they said to him: Look, your mother and your brothers and your sisters outside are seeking you.
 3:33 And he answered them, saying: Who is my mother or my brothers?
 3:34 And looking around at those sitting around him in a circle he says: See, my mother and my brothers!
 3:35 For whoever does the will of God, this one is my brother and my sister and mother.
 4:1 And again he began to teach by the sea, and a large crowd was gathered to him, so that he got into the boat and sat in the sea, and all the crowd was by the sea on the land.
 4:2 And he was teaching them many things in parables, and was saying to them in his teaching:
 4:3 Hear! Look, the sower went out to sow.
-4:4 And it came about, as he sowed, that some fell on the road, and the birds came and ate it up.
+4:4 And it came about, as he sowed, that some fell by the road, and the birds came and ate it up.
 4:5 And other fell on the rocky ground, where it did not have much earth, and at once it sprang up because of not having depth of earth;
 4:6 but when the sun rose it was scorched, and because of not having root it withered.
 4:7 And other fell into the thorns, and the thorns came up and choked it, and it did not give fruit.
 4:8 And other fell into the good earth and was giving fruit, coming up and growing, and was bearing thirtyfold and sixtyfold and a hundredfold.
-4:9 And he was saying to them: The one who has ears to hear, let him hear.
+4:9 And he was saying: The one who has ears to hear, let him hear.
 4:10 And when he was alone, those around him with the twelve asked him about the parable.
-4:11 And he was saying to them: To you it has been given to know the mysteries of the kingdom of God; but to those outside all things come in parables,
+4:11 And he was saying to them: To you it has been given to know the mystery of the kingdom of God; but to those outside all things come in parables,
 4:12 so that seeing they may see and not perceive, and hearing they may hear and not understand, lest they turn back and their sins be forgiven them.
 4:13 And he says to them: Do you not know this parable? And how will you know all the parables?
 4:14 The sower sows the word.

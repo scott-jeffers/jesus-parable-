@@ -13,7 +13,7 @@ LUK
 15:16 And he was longing to fill his belly with the pods that the pigs were eating, and no one was giving him any.
 15:17 But coming to himself he said: How many hired men of my father have more than enough bread, and I am perishing with famine!
 15:18 I will rise and go to my father and say to him: Father, I have sinned against heaven and before you.
-15:19 I am no longer worthy to be called your son. Make me as one of your hired men.
+15:19 And I am no longer worthy to be called your son. Make me as one of your hired men.
 15:20 And he rose and came to his father. And while he was still far away his father saw him and was moved with pity, and ran and fell on his neck and kissed him.
 15:21 And the son said to him: Father, I have sinned against heaven and before you, and I am no longer worthy to be called your son.
 15:22 But the father said to his slaves: Bring out the first robe and put it on him, and give him a ring for his hand and sandals for his feet,
@@ -58,10 +58,10 @@ LUK
 16:29 Abraham says to him: They have Moses and the prophets; let them hear them.
 16:30 But he said: No, father Abraham; but if someone goes to them from the dead they will repent.
 16:31 But he said to him: If they do not hear Moses and the prophets, neither will they be persuaded if someone rises from the dead.
-17:1 And he was saying also to his disciples: It is impossible for the causes of stumbling not to come; but woe to the one through whom they come!
-17:2 It is worth more to him if a millstone lies around his neck and he has been hurled into the sea, than that he should cause one of these little ones to stumble.
+17:1 And he said to the disciples: It is impossible for the causes of stumbling not to come; but woe to the one through whom they come!
+17:2 It is worth more to him if a donkey's millstone lies around his neck and he has been hurled into the sea, than that he should cause one of these little ones to stumble.
 17:3 Watch yourselves. And if your brother sins against you, rebuke him; and if he repents, forgive him.
-17:4 And if seven times in the day he sins against you and seven times in the day turns back to you, saying, I repent, you shall forgive him.
+17:4 And if seven times in the day he sins against you and seven times in the day turns back, saying, I repent, you shall forgive him.
 17:5 And the apostles said to the Lord: Add faith to us.
 17:6 And the Lord said: If you have faith as a grain of mustard, you would say to this mulberry tree, Be uprooted and planted in the sea, and it would obey you.
 17:7 And which of you, having a slave ploughing or shepherding, will say to him when he has come in from the field: Come up at once and recline?
@@ -80,8 +80,8 @@ LUK
 17:20 And being questioned by the Pharisees when the kingdom of God comes, he answered them and said: The kingdom of God does not come with close watching,
 17:21 nor will they say, Look, here! or, Look, there! For look, the kingdom of God is inside you.
 17:22 And he said to the disciples: Days will come when you will desire to see one of the days of the Son of Man, and you will not see it.
-17:23 And they will say to you, Look, here! Look, there! Do not go away nor pursue it.
-17:24 For as the lightning that flashes out of the one part under heaven shines to the other part under heaven, so will be also the Son of Man in his day.
+17:23 And they will say to you, Look, here! or, Look, there! Do not go away nor pursue it.
+17:24 For as the lightning that flashes out of the one part under heaven shines to the other part under heaven, so will be the Son of Man in his day.
 17:25 But first he must suffer many things and be rejected by this generation.
 17:26 And as it came about in the days of Noah, so it will be also in the days of the Son of Man:
 17:27 they were eating, drinking, marrying, being given in marriage, until the day that Noah went into the ark, and the flood came and destroyed them all.
@@ -93,9 +93,8 @@ LUK
 17:33 Whoever seeks to save his life will lose it, and whoever loses it will preserve it alive.
 17:34 I say to you, on this night there will be two on one bed: the one will be taken and the other will be left.
 17:35 Two women will be grinding together: one will be taken and the other will be left.
-17:36 Two will be in the field: the one will be taken and the other will be left.
-17:37 And answering they say to him: Where, Lord? And he said to them: Where the body is, there the eagles also will be gathered.
-18:1 And he was telling them also a parable, that they must always pray and not lose heart,
+17:37 And answering they say to him: Where, Lord? And he said to them: Where the body is, there the eagles will be gathered.
+18:1 And he was telling them also a parable, that one must always pray and not lose heart,
 18:2 saying: There was a certain judge in a certain city, not fearing God and not respecting anyone.
 18:3 And there was a widow in that city, and she was coming to him, saying: Do me justice against my opponent.
 18:4 And for a time he did not want to; but after these things he said in himself: Even if I do not fear God and do not respect anyone,
@@ -103,7 +102,7 @@ LUK
 18:6 And the Lord said: Hear what the unrighteous judge says.
 18:7 And will not God do justice for his chosen, who cry to him day and night, though he is patient over them?
 18:8 I say to you that he will do justice for them quickly. But when the Son of Man comes, will he then find faith on the earth?
-18:9 And he told also this parable to some who trusted in themselves that they are righteous and treated the rest as nothing:
+18:9 And he told this parable to some who trusted in themselves that they are righteous and treated the rest as nothing:
 18:10 Two men went up into the temple to pray, the one a Pharisee and the other a tax collector.
 18:11 The Pharisee, standing, was praying these things to himself: God, I thank you that I am not as the rest of people, plunderers, unrighteous, adulterers, or even as this tax collector.
 18:12 I fast twice in the week, I tithe all that I get.
@@ -158,8 +157,8 @@ LUK
 19:18 And the second came, saying: Lord, your mina has made five minas.
 19:19 And he said to this one also: And you, be over five cities.
 19:20 And another came, saying: Lord, look, your mina, which I had laid away in a cloth.
-19:21 For I was afraid of you, because you are a harsh man; you take up what you did not lay down, and reap what you did not sow, and gather from where you did not scatter.
-19:22 He says to him: Out of your own mouth I judge you, evil slave. You knew that I am a harsh man, taking up what I did not lay down and reaping what I did not sow and gathering from where I did not scatter.
+19:21 For I was afraid of you, because you are a harsh man; you take up what you did not lay down, and reap what you did not sow.
+19:22 He says to him: Out of your own mouth I judge you, evil slave. You knew that I am a harsh man, taking up what I did not lay down and reaping what I did not sow.
 19:23 And why did you not give my silver to the bank, and I when I came would have collected it with interest?
 19:24 And he said to those standing by: Take the mina from him and give it to the one who has the ten minas.
 19:25 And they said to him: Lord, he has ten minas.
@@ -169,7 +168,7 @@ LUK
 19:29 And it came about, when he came near to Bethphage and Bethany at the mount called of Olives, that he sent two of his disciples,
 19:30 saying: Go into the village opposite, in which as you go in you will find a colt tied, on which no human being has ever sat. Untie it and bring it.
 19:31 And if anyone asks you, Why do you untie it? so you will say to him: Because the Lord has need of it.
-19:32 And those who had been sent went away and found it as he had told them, the colt standing.
+19:32 And those who had been sent went away and found it as he had told them.
 19:33 And as they were untying the colt its lords said to them: Why do you untie the colt?
 19:34 And they said: The Lord has need of it.
 19:35 And they led it to Jesus, and throwing their own cloaks on the colt they set Jesus on it.
@@ -190,11 +189,11 @@ LUK
 20:2 and said to him, saying: Tell us by what authority you do these things, or who is the one who gave you this authority?
 20:3 And answering he said to them: I too will ask you one thing, and tell me:
 20:4 The immersion of John, was it from heaven or from human beings?
-20:5 And they reasoned together among themselves, saying: If we say, From heaven, he will say, Why then did you not believe him?
+20:5 And they reasoned together among themselves, saying: If we say, From heaven, he will say, Why did you not believe him?
 20:6 But if we say, From human beings, all the people will stone us, for they are persuaded that John was a prophet.
 20:7 And they answered that they did not know from where.
 20:8 And Jesus said to them: Neither do I tell you by what authority I do these things.
-20:9 And he began to tell the people this parable: A certain man planted a vineyard, and let it out to farmers and went abroad for a long time.
+20:9 And he began to tell the people this parable: A man planted a vineyard, and let it out to farmers and went abroad for a long time.
 20:10 And at the time he sent a slave to the farmers, so that they might give him of the fruit of the vineyard; but the farmers beat him and sent him away empty.
 20:11 And he went on to send another slave; and that one also they beat and dishonoured and sent away empty.
 20:12 And he went on to send a third; and this one also they wounded and threw out.
@@ -204,7 +203,7 @@ LUK
 20:16 He will come and destroy these farmers, and will give the vineyard to others. And hearing it they said: May it not come about!
 20:17 But he, looking at them, said: What then is this that is written: The stone that the builders rejected, this has become the head of the corner?
 20:18 Everyone who falls on that stone will be shattered; and on whomever it falls, it will grind that one to dust.
-20:19 And the chief priests and the scribes sought to lay hands on him in that very hour, and they were afraid of the people; for they knew that he was telling the parables against them.
+20:19 And the chief priests and the scribes sought to lay hands on him in that very hour, and they were afraid; for they knew that he had told this parable against them.
 20:20 And watching him closely they sent spies, pretending to be righteous, so that they might take hold of a word of his so as to hand him over to the rule and the authority of the governor.
 20:21 And they questioned him, saying: Teacher, we know that you speak and teach rightly, and do not show partiality, but in truth teach the way of God.
 20:22 Is it permitted for us to give tribute to Caesar or not?
@@ -212,7 +211,7 @@ LUK
 20:24 Show me a denarius. Whose image and inscription does it have? And answering they said: Caesar's.
 20:25 And he said to them: So then give back to Caesar the things of Caesar, and to God the things of God.
 20:26 And they were not strong enough to take hold of his word before the people, and marvelling at his answer they were silent.
-20:27 And some of the Sadducees came up, those who say that there is no resurrection, and questioned him,
+20:27 And some of the Sadducees came up, those who speak against there being a resurrection, and questioned him,
 20:28 saying: Teacher, Moses wrote for us: If anyone's brother dies having a wife, and he dies childless, his brother should take the wife and raise up seed for his brother.
 20:29 There were then seven brothers; and the first took a wife and died childless,
 20:30 and the second took the wife, and he died childless,

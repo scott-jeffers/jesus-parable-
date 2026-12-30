@@ -57,7 +57,7 @@ MAT
 3:8 So make fruit worthy of repentance,
 3:9 and do not think to say among yourselves, We have Abraham as father; for I say to you that God is able from these stones to raise up children to Abraham.
 3:10 And already the axe is laid to the root of the trees; so every tree not making good fruit is cut out and thrown into the fire.
-3:11 I immerse you in water for repentance, but the one coming after me is stronger than I, whose sandals I am not fit to carry. He will immerse you in the Holy Spirit and fire.
+3:11 I immerse you in water for repentance, but the one coming after me is stronger than I, whose sandals I am not fit to carry. He will immerse you in the Holy Spirit.
 3:12 His winnowing shovel is in his hand, and he will clear his threshing floor and will gather his wheat into the storehouse, but the chaff he will burn up with fire that cannot be put out.
 3:13 Then Jesus arrives from Galilee at the Jordan, to John, to be immersed by him.
 3:14 But John was preventing him, saying: I have need to be immersed by you, and you come to me?
@@ -114,12 +114,12 @@ MAT
 5:23 So if you are offering your gift at the altar and there remember that your brother has something against you,
 5:24 leave your gift there before the altar and go, first be reconciled to your brother, and then come and offer your gift.
 5:25 Be on good terms with your opponent quickly, while you are with him on the way, or the opponent may hand you over to the judge, and the judge hand you over to the officer, and you be thrown into prison.
-5:26 Amen I say to you, you will by no means come out from there until you have paid the last quadrans.
-5:27 You have heard that it was said to those of old: You shall not commit adultery.
+5:26 Amen I say to you, you will by no means come out from there until you pay the last quadrans.
+5:27 You have heard that it was said: You shall not commit adultery.
 5:28 But I say to you that everyone who looks at a woman to desire her has already committed adultery with her in his heart.
 5:29 And if your right eye causes you to stumble, take it out and throw it from you; for it is better for you that one of your members be destroyed and not your whole body be thrown into Gehenna.
 5:30 And if your right hand causes you to stumble, cut it off and throw it from you; for it is better for you that one of your members be destroyed and not your whole body be thrown into Gehenna.
-5:31 And it was said: Whoever releases his wife, let him give her a certificate of divorce.
+5:31 And it was said that whoever releases his wife, let him give her a certificate of divorce.
 5:32 But I say to you that whoever releases his wife, apart from a matter of sexual immorality, makes her commit adultery, and whoever marries one who has been released commits adultery.
 5:33 Again you have heard that it was said to those of old: You shall not swear falsely, but you shall pay your oaths to the Lord.
 5:34 But I say to you not to swear at all: neither by heaven, for it is God's throne,
@@ -133,14 +133,14 @@ MAT
 5:42 Give to the one who asks you, and do not turn away from the one who wants to borrow from you.
 5:43 You have heard that it was said: You shall love your neighbour and hate your enemy.
 5:44 But I say to you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you,
-5:45 so that you may become sons of your Father who is in the heavens, for he makes his sun rise on evil and good and sends rain on righteous and unrighteous.
+5:45 so that you may become sons of your Father who is in the heavens, because he makes his sun rise on evil and good and sends rain on righteous and unrighteous.
 5:46 For if you love those who love you, what reward do you have? Do not the tax collectors also do the same?
 5:47 And if you greet only your friends, what more are you doing? Do not the tax collectors also do so?
 5:48 So you shall be perfect, as your Father who is in the heavens is perfect.
 6:1 Take care not to do your almsgiving before people to be seen by them; otherwise you have no reward with your Father who is in the heavens.
 6:2 So when you do almsgiving, do not sound a trumpet before you, as the hypocrites do in the synagogues and in the streets, so that they may be glorified by people. Amen I say to you, they have their reward in full.
 6:3 But when you do almsgiving, do not let your left hand know what your right hand is doing,
-6:4 so that your almsgiving may be in secret, and your Father who sees in secret will repay you in the open.
+6:4 so that your almsgiving may be in secret, and your Father who sees in secret will himself repay you in the open.
 6:5 And when you pray, you shall not be as the hypocrites, for they love to stand in the synagogues and on the corners of the broad streets and pray, so that they may be seen by people. Amen I say to you that they have their reward in full.
 6:6 But you, when you pray, go into your inner room, and shutting your door pray to your Father who is in secret, and your Father who sees in secret will repay you in the open.
 6:7 And when praying do not babble as the gentiles do, for they think that they will be heard in their many words.
@@ -154,7 +154,7 @@ MAT
 6:15 but if you do not forgive people their offences, neither will your Father forgive your offences.
 6:16 And when you fast, do not become gloomy as the hypocrites, for they disfigure their faces so that they may be seen by people to be fasting. Amen I say to you that they have their reward in full.
 6:17 But you, when fasting, anoint your head and wash your face,
-6:18 so that you may not be seen by people to be fasting but by your Father who is in secret, and your Father who sees in secret will repay you in the open.
+6:18 so that you may not be seen by people to be fasting but by your Father who is in secret, and your Father who sees in secret will repay you.
 6:19 Do not store up for yourselves treasures on the earth, where moth and rust destroy, and where thieves dig through and steal;
 6:20 but store up for yourselves treasures in heaven, where neither moth nor rust destroys, and where thieves do not dig through or steal.
 6:21 For where your treasure is, there your heart will be also.
@@ -204,8 +204,8 @@ MAT
 8:2 And look, a leper came and was bowing down to him, saying: Lord, if you want, you are able to cleanse me.
 8:3 And stretching out his hand Jesus touched him, saying: I want to; be cleansed. And at once his leprosy was cleansed.
 8:4 And Jesus says to him: See that you tell no one, but go, show yourself to the priest and offer the gift that Moses ordered, for a testimony to them.
-8:5 And when he had entered Capernaum a centurion came up to him, appealing to him and saying:
-8:6 Lord, my boy is laid up in the house a paralytic, terribly tormented.
+8:5 And when he had entered Capernaum a centurion came up to him, appealing to him
+8:6 and saying: Lord, my boy is laid up in the house a paralytic, terribly tormented.
 8:7 And Jesus says to him: I will come and heal him.
 8:8 And answering the centurion said: Lord, I am not fit for you to enter under my roof; but only say it with a word, and my boy will be healed.
 8:9 For I too am a man under authority, having soldiers under me, and I say to this one, Go, and he goes, and to another, Come, and he comes, and to my slave, Do this, and he does it.
@@ -224,7 +224,7 @@ MAT
 8:22 But Jesus said to him: Follow me, and leave the dead to bury their own dead.
 8:23 And when he had got into the boat his disciples followed him.
 8:24 And look, a great shaking came about in the sea, so that the boat was being covered by the waves; but he was sleeping.
-8:25 And his disciples came up and woke him, saying: Lord, save us, we are perishing.
+8:25 And the disciples came up and woke him, saying: Lord, save us, we are perishing.
 8:26 And he says to them: Why are you cowardly, you of little faith? Then rising he rebuked the winds and the sea, and a great calm came about.
 8:27 And the people marvelled, saying: What kind of man is this, that even the winds and the sea obey him?
 8:28 And when he had come to the other side, into the country of the Gergesenes, two demon-possessed met him, coming out of the tombs, very fierce, so that no one was strong enough to pass by through that way.
@@ -234,7 +234,7 @@ MAT
 8:32 And he said to them: Go. And they came out and went away into the herd of pigs, and look, the whole herd of pigs rushed down the steep bank into the sea and died in the waters.
 8:33 And those feeding them fled, and going away into the city they reported everything, and the matter of the demon-possessed.
 8:34 And look, all the city came out to meet Jesus, and seeing him they appealed to him to move on from their borders.
-9:1 And getting into a boat he crossed over and came into his own city.
+9:1 And getting into the boat he crossed over and came into his own city.
 9:2 And look, they were bringing to him a paralytic laid on a bed. And seeing their faith Jesus said to the paralytic: Take courage, child, your sins have been forgiven you.
 9:3 And look, some of the scribes said among themselves: This one blasphemes.
 9:4 And seeing their thoughts Jesus said: Why do you think evil things in your hearts?
@@ -251,13 +251,13 @@ MAT
 9:15 And Jesus said to them: Are the sons of the bridal chamber able to mourn as long as the bridegroom is with them? But days will come when the bridegroom is taken away from them, and then they will fast.
 9:16 And no one puts a patch of unshrunk cloth on an old garment, for its fullness takes away from the garment, and a worse tear comes about.
 9:17 Nor do they put new wine into old wineskins; otherwise the wineskins burst, and the wine is poured out and the wineskins will be destroyed. But they put new wine into fresh wineskins, and both are kept safe.
-9:18 As he was speaking these things to them, look, a ruler came up and was bowing down to him, saying: My daughter has just now died, but come and lay your hand on her and she will live.
+9:18 As he was speaking these things to them, look, a ruler came and was bowing down to him, saying: My daughter has just now died, but come and lay your hand on her and she will live.
 9:19 And rising Jesus followed him, and his disciples.
 9:20 And look, a woman with a flow of blood for twelve years came up behind and touched the fringe of his cloak.
 9:21 For she was saying in herself: If I only touch his cloak I will be saved.
 9:22 And Jesus turned and saw her and said: Take courage, daughter, your faith has saved you. And the woman was saved from that hour.
-9:23 And coming into the ruler's house and seeing the flute players and the crowd in an uproar, Jesus says to them:
-9:24 Withdraw, for the girl has not died but is sleeping. And they were laughing at him.
+9:23 And Jesus, coming into the ruler's house and seeing the flute players and the crowd in an uproar,
+9:24 says to them: Withdraw, for the girl has not died but is sleeping. And they were laughing at him.
 9:25 And when the crowd had been put out he went in and took hold of her hand, and the girl rose.
 9:26 And this report went out into all that land.
 9:27 And as Jesus was passing on from there two blind men followed him, crying out and saying: Have mercy on us, son of David.
@@ -269,7 +269,7 @@ MAT
 9:33 And when the demon had been cast out the mute man spoke, and the crowds marvelled, saying: Never has such a thing appeared in Israel.
 9:34 But the Pharisees were saying: By the ruler of the demons he casts out the demons.
 9:35 And Jesus was going around all the cities and the villages, teaching in their synagogues and proclaiming the good news of the kingdom and healing every disease and every weakness among the people.
-9:36 And seeing the crowds he was moved with pity for them, because they were worn out and thrown down like sheep not having a shepherd.
+9:36 And seeing the crowds he was moved with pity for them, because they were harassed and thrown down like sheep not having a shepherd.
 9:37 Then he says to his disciples: The harvest is great but the workers few.
 9:38 So beg the Lord of the harvest to send out workers into his harvest.
 10:1 And calling to him his twelve disciples he gave them authority over unclean spirits, to cast them out and to heal every disease and every weakness.
@@ -279,11 +279,11 @@ MAT
 10:5 These twelve Jesus sent out, instructing them, saying: Do not go off on a road of the gentiles, and do not enter a city of Samaritans,
 10:6 but go rather to the lost sheep of the house of Israel.
 10:7 And as you go proclaim, saying: The kingdom of the heavens has come near.
-10:8 Heal the sick, cleanse lepers, raise the dead, cast out demons. Freely you received, freely give.
+10:8 Heal the sick, cleanse lepers, cast out demons. Freely you received, freely give.
 10:9 Do not get gold or silver or copper for your belts,
-10:10 nor a bag for the road, nor two tunics, nor sandals, nor a staff, for the worker is worthy of his food.
+10:10 nor a bag for the road, nor two tunics, nor sandals, nor staffs, for the worker is worthy of his food.
 10:11 And into whatever city or village you enter, search out who in it is worthy, and stay there until you go out.
-10:12 And as you enter the house greet it, saying: Peace to this house.
+10:12 And as you enter the house greet it.
 10:13 And if the house is worthy, let your peace come on it; but if it is not worthy, let your peace return to you.
 10:14 And whoever does not receive you or hear your words, as you go out of that house or city shake off the dust of your feet.
 10:15 Amen I say to you, it will be more bearable for the land of Sodom and Gomorrah on the day of judgement than for that city.
@@ -329,12 +329,12 @@ MAT
 11:13 For all the prophets and the law prophesied until John,
 11:14 and if you are willing to receive it, he is Elijah who is to come.
 11:15 The one who has ears to hear, let him hear.
-11:16 But to what shall I liken this generation? It is like children sitting in the marketplaces, who call to their companions and say:
-11:17 We played the flute for you, and you did not dance; we lamented for you, and you did not beat your breasts.
+11:16 But to what shall I liken this generation? It is like children sitting in the marketplaces and calling to their companions
+11:17 and saying: We played the flute for you, and you did not dance; we lamented for you, and you did not beat your breasts.
 11:18 For John came neither eating nor drinking, and they say, He has a demon.
 11:19 The Son of Man came eating and drinking, and they say, Look, a glutton and a drinker of wine, a friend of tax collectors and sinners. And wisdom has been declared righteous by her children.
 11:20 Then he began to reproach the cities in which most of his works of power had come about, because they did not repent:
-11:21 Woe to you, Chorazin! Woe to you, Bethsaida! For if the works of power that came about in you had come about in Tyre and Sidon, they would long ago have repented, sitting in sackcloth and ashes.
+11:21 Woe to you, Chorazin! Woe to you, Bethsaida! For if the works of power that came about in you had come about in Tyre and Sidon, they would long ago have repented in sackcloth and ashes.
 11:22 But I say to you, it will be more bearable for Tyre and Sidon on the day of judgement than for you.
 11:23 And you, Capernaum, who have been raised as high as heaven, will be brought down as far as Hades; for if the works of power that came about in you had come about in Sodom, it would have remained until today.
 11:24 But I say to you that it will be more bearable for the land of Sodom on the day of judgement than for you.
