@@ -11,6 +11,8 @@ Every verse of the New Testament where Jesus speaks, in English, Greek, Hebrew, 
 | **[One table of all 2,060 verses](data/words-of-jesus.csv)** | Download it and open it in Excel or Google Sheets |
 | **[What is missing and why](COVERAGE.md)** | Known gaps, choices we made, and how far to trust each part |
 | **[Credits](CREDITS.md)** | Who made each text and what you may do with it |
+| **[Copyright and the words of Jesus](COPYRIGHT.md)** | Why some Bibles are copied here in full and others are only linked |
+| **[Freely give](FREELY-GIVE.md)** | Our argument that publishers should let the words of Jesus be shared freely |
 
 ## What each Bible verse shows
 
@@ -20,7 +22,7 @@ Every verse of the New Testament where Jesus speaks, in English, Greek, Hebrew, 
 - **Hebrew.** No early Hebrew New Testament survives, so the Hebrew here is a **translation** by Franz Delitzsch, first published in 1877. Where Jesus quotes the Old Testament, the original Hebrew (or Aramaic, for Daniel) is given too.
 - **Syriac and Latin.** These are old translations: the Peshitta and the Vulgate.
 - **Sources.** Each verse can list its parallels in other Gospels, the Old Testament passage quoted, the early manuscripts that contain it, and early Christian writers who quote it.
-- **NIV, ESV and NASB.** These are under copyright, so each verse links to them and does not copy them. [Credits](CREDITS.md#niv-esv-and-nasb) says what their publishers allow.
+- **NIV, ESV and NASB.** These are under copyright, so each verse links to them and does not copy them. [This page](COPYRIGHT.md) explains why, and what their publishers allow.
 
 ## What the original words are
 
