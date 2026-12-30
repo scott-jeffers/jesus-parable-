@@ -71,16 +71,6 @@ for t in load('app/data/topics.json'):
     for x in t['passages']:
         for b, c, a, z in [x['at'], *x.get('also', [])]:
             if not {f'{b}-{c}-{a}', f'{b}-{c}-{z}'} <= pages: bad.append(f'topic {t["name"]}: {b} {c}:{a}-{z} is not in the collection')
-# the compared sayings: each text must be in the collection, word for word, and each address must exist
-for x in load('app/data/compare.json'):
-    b, c, a, z = x['at']; rows = [o for o in load(f'app/data/{b}/{c}.json') if a <= o['v'] <= z]; flat = lambda s: re.sub(r'\s+', ' ', s).strip()
-    if not {f'{b}-{c}-{a}', f'{b}-{c}-{z}'} <= pages or len(rows) != z - a + 1: bad.append(f'compare {x["id"]}: not in the collection')
-    for l, t in [(t['l'], t['t']) for t in x['tx']] + x['en']:
-        have = [flat(plain(q['t'])) for o in rows for q in o['tx'] if q['l'] == l] + [flat(plain(q)) for o in rows for k, q in o['en'] if k == l]
-        words_of = flat(t.replace('*', '')); one = any(words_of in q for q in have)
-        if not one and not (z > a and all(any(part in q for q in have) for part in re.split(r'(?<=[.;׃܀:·]) ', words_of))): bad.append(f'compare {x["id"]}: the {l} differs from the collection')
-    for t in x['tx']:
-        if FOREIGN.search(t['e']) or len(t['e']) < 10: bad.append(f'compare {x["id"]}: no English for the {t["l"]}')
 print(f'{n} texts that are not in English, each with its English; {len(S)} passages in search')
 print(f'{len(far)} translations whose words differ a lot from the other English versions of that verse')
 if '-v' in sys.argv: print('\n'.join(far))

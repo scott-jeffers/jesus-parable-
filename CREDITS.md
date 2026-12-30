@@ -22,7 +22,6 @@ Everything here comes from texts that are out of copyright or that their owners 
 | English of the Syriac (in the app) | J. W. Etheridge, 1846 to 1849, from peshito.com through [gratis-bible](https://github.com/gratis-bible/bible) | Public domain |
 | English of the Old Testament Hebrew (in the app) | Jewish Publication Society, 1917, from eBible.org through BibleNLP/ebible, and two verses through gratis-bible | Public domain |
 | New English translation of the whole Greek New Testament (in the app) | Our own translation of the Byzantine text, made by Claude, an AI model, and not checked by a scholar | CC BY-SA 4.0, as below |
-| English of the Syriac and Latin on the app's “Compare translations” pages | Our own translation, made by Claude, an AI model, and not checked by a scholar | CC BY-SA 4.0, as below |
 | English of the Hebrew New Testament, and of John 8:7, 8:10 and 8:11 in Syriac (in the app) | Our own translation, made by Claude, an AI model, and not checked by a scholar | CC BY-SA 4.0, as below |
 
 ## Who speaks, parallels and manuscripts
@@ -63,4 +62,4 @@ The public domain texts are free for anyone to use. Each other text keeps its ow
 
 ## NIV, ESV and NASB
 
-These three belong to their publishers, so each verse links to them and does not copy them. The app's “Compare translations” pages treat the New American Bible and the New World Translation of Jehovah's Witnesses the same way: they say in our own words how each one reads the verse, and link to it. [Copyright and the words of Jesus](COPYRIGHT.md) explains why, and what each publisher allows.
+These three belong to their publishers, so each verse links to them and does not copy them. [Copyright and the words of Jesus](COPYRIGHT.md) explains why, and what each publisher allows.
