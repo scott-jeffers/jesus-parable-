@@ -1,0 +1,46 @@
+# The words of Jesus
+
+Every verse of the New Testament where Jesus speaks, in English, Greek, Hebrew, Latin and Syriac, with sources for each one. A separate section holds sayings credited to him outside the Bible.
+
+## Start here
+
+| Part | What is in it |
+|---|---|
+| **[The words of Jesus in the Bible](bible/README.md)** | 2,060 verses, book by book and chapter by chapter |
+| **[Sayings outside the Bible](outside-the-bible/README.md)** | The Gospel of Thomas, early Christian writers, and later books. Most historians think only a few of these sayings, if any, go back to Jesus himself |
+| **[One table of all 2,060 verses](data/words-of-jesus.csv)** | Download it and open it in Excel or Google Sheets |
+| **[What is missing and why](COVERAGE.md)** | Known gaps, choices we made, and how far to trust each part |
+| **[Credits](CREDITS.md)** | Who made each text and what you may do with it |
+
+## What each Bible verse shows
+
+- **English.** The World English Bible comes first, with the words of Jesus in bold. Seven more versions are under “Other translations and sources”: King James, American Standard, Berean Standard, Douay-Rheims, Darby, Bible in Basic English and Open English Bible. Some of them leave out a few verses that the oldest Greek copies lack.
+- **Greek.** This is the language the New Testament was written in. Two editions are given, the Byzantine text and the SBL Greek New Testament, with the words of Jesus in bold.
+- **Aramaic.** Jesus probably taught mostly in Aramaic. The few Aramaic words that the Greek text keeps, such as *Talitha koumi*, are marked and explained.
+- **Hebrew.** No early Hebrew New Testament survives, so the Hebrew here is a **translation** by Franz Delitzsch, first published in 1877. Where Jesus quotes the Old Testament, the original Hebrew (or Aramaic, for Daniel) is given too.
+- **Syriac and Latin.** These are old translations: the Peshitta and the Vulgate.
+- **Sources.** Each verse can list its parallels in other Gospels, the Old Testament passage quoted, the early manuscripts that contain it, and early Christian writers who quote it.
+- **NIV, ESV and NASB.** These are under copyright, so each verse links to them and does not copy them. [Credits](CREDITS.md#niv-esv-and-nasb) says what their publishers allow.
+
+## What the original words are
+
+The Greek is the oldest form we have. It is itself almost always a translation, because Jesus probably spoke mostly Aramaic. No recording or first copy of anything he said exists. The oldest pieces of manuscript used here are from about the 2nd and 3rd centuries.
+
+## Our own translations
+
+For the Gospel of Thomas, the early writers and some later books, we found no good English version that was free to share. Claude, an AI model, translated those from the Greek, Coptic or Latin. They are marked **“Our own translation”** every time. No scholar of those languages has checked them yet, so compare the original text printed beside them before you rely on the wording.
+
+## For people who work with data
+
+The same content is in [`data/`](data) as JSON, one file per book or text. To rebuild everything from the sources, with Python 3.9 or later and git:
+
+```
+python3 tools/fetch_sources.py    # downloads the source texts (large)
+python3 tools/build_bible.py
+python3 tools/build_reported.py
+python3 tools/build_table.py
+python3 tools/build_outside.py
+python3 tools/check.py            # compares the result with second copies and the sources
+```
+
+The [`curated/`](curated) folder holds the parts made by hand: notes, our translations, and the first and last words of each passage taken from a source.

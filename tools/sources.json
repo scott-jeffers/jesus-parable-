@@ -1,0 +1,17 @@
+{
+ "First1KGreek": ["https://github.com/OpenGreekAndLatin/First1KGreek", "7d1ceb0a8849a07f79705836bd573917432bd173"],
+ "apostolic-fathers": ["https://github.com/jtauber/apostolic-fathers", "a07f9207902d2a7a88aa3e7c8fb3671d7ef6f0ff"],
+ "bible_databases": ["https://github.com/scrollmapper/bible_databases", "59b18c5af5845728c275d5b7178ad0d024172b1f"],
+ "byzantine-majority-text": ["https://github.com/byztxt/byzantine-majority-text", "ec71074459e13b7ef9c3831fcc804d5e364f2dfc"],
+ "canonical-greekLit": ["https://github.com/PerseusDL/canonical-greekLit", "7d430e754771db61a4ae6dc3e79965bf937623e9"],
+ "canonical-latinLit": ["https://github.com/PerseusDL/canonical-latinLit", "b90cd90b1721c76bbf692540a9d006a2373c1e8a"],
+ "cntr": ["https://github.com/Center-for-New-Testament-Restoration/transcriptions", "97ed2359ff0dd785641ff013f1481117d1b77105"],
+ "coptic-corpora": ["https://github.com/CopticScriptorium/corpora", "6fb51458e7156dd5387c2b2dca207aac1692e4d0"],
+ "csel-dev": ["https://github.com/OpenGreekAndLatin/csel-dev", "2813e3a52b4206df0324299e5110e5bd0d95cee4"],
+ "ebible": ["https://github.com/BibleNLP/ebible", "2bde52b4c2cfd7056cf4ed07c48969647df79744"],
+ "idp.data": ["https://github.com/papyri/idp.data", "9a67344ce1a229ae35cd16bd204d4e82514f63de"],
+ "morphhb": ["https://github.com/openscriptures/morphhb", "db6c5c9b46b8f39346f10915ddb1a70dcd429901"],
+ "open-bibles": ["https://github.com/seven1m/open-bibles", "3c3298f0e12b14f279c3080851e07745d8403d0a"],
+ "sblgnt": ["https://github.com/LogosBible/sblgnt", "489e9591fcb25c7d13c953247376aec4e3b5f431"],
+ "speaker-quotations": ["https://github.com/Clear-Bible/speaker-quotations", "b09e308a3a1aafdb7d6c75baf0fe2a31d61601da"]
+}

@@ -38,7 +38,7 @@ def passages():
                 if 'near_bible' in i: o.append(f'- **Compare in the Bible**: {i["near_bible"]}')
                 if 'note' in i: o.append(f'- **Note**: {i["note"]}')
                 o.append(''); recs.append(i)
-        save(pg['name'], pg['title'], '', 'Greek' + (' and Latin' if 'church' in pg['name'] else ''), o, recs, OURS)
+        save(pg['name'], pg['title'], {'acts-of-philip': 'probably 4th century', 'apostolic-fathers': 'about AD 95 to 150'}.get(pg['name'], '2nd to 5th century'), 'Greek' + (' and Latin' if 'church' in pg['name'] else ''), o, recs, OURS)
 
 def thomas():
     path = 'thomas-gospel/thomas.gospel_TT/thomas_gospel.tt'; _, segs = coptic(path); cop = {}
@@ -88,7 +88,7 @@ def variants():
         recs.append({'work': v['manuscript'], 'ref': v['title'], 'original': t, 'english': v['english'], 'near_bible': v['near'], 'note': v['about'], 'source_file': f'cntr/manuscripts/{v["file"]}.txt'})
     save('manuscript-additions', 'Sayings found only in some New Testament manuscripts', '4th and 5th century copies', 'Greek', o, recs, OURS)
 
-def long_coptic(name, title, date, about, files, english):
+def long_coptic(name, title, date, about, files, english, who):
     d = OUT / name; d.mkdir(exist_ok=True); ch = {}; order = []
     for f in files:
         for c, v, e, t in coptic(f)[1]:
@@ -97,12 +97,12 @@ def long_coptic(name, title, date, about, files, english):
             ch[c].append((v, e, t, f))
     recs = []; o = head(title, about); links = []
     for c in order:
-        safe = re.sub(r'\D', '', c).zfill(3) + ('' if c.isdigit() else '-end'); lab = f'Chapter {c}' if c.isdigit() else 'Closing words'
-        p = [f'# {title}: {lab.lower()}', '', f'[All chapters](README.md) · [Sayings outside the Bible](../README.md) · [Credits](../../CREDITS.md)', '', f'English: {english}. Jesus is the main speaker, but the text also has narration and questions from his disciples.', '']
+        safe = re.sub(r'\D', '', c).zfill(3) + ('' if c.isdigit() else '-end'); lab = f'Chapter {c}' if c.isdigit() else f'Note after chapter {re.sub(chr(92) + "D", "", c)}'
+        p = [f'# {title}: {lab.lower()}', '', f'[All chapters](README.md) · [Sayings outside the Bible](../README.md) · [Credits](../../CREDITS.md)', '', f'English: {english}. {who}', '']
         for v, e, t, f in ch[c]:
             p += ([f'> **{v}** {esc(e)}', ''] if e and e != '...' else []) + ([f'{"" if e else "**" + str(v) + "** "}{esc(t)}', ''] if t else [])
             recs.append({'chapter': c, 'part': v, 'english': e, 'coptic': t, 'source_file': 'coptic-corpora/' + f})
-        (d / f'{safe}.md').write_text('\n'.join(p).rstrip() + '\n', encoding='utf8'); links.append(f'[{c if c.isdigit() else "end"}]({safe}.md)')
+        (d / f'{safe}.md').write_text('\n'.join(p).rstrip() + '\n', encoding='utf8'); links.append(f'[{c if c.isdigit() else "note after " + links[-1].split("]")[0][1:]}]({safe}.md)')
     o = [x.replace('(README.md)', '(../README.md)').replace('(../CREDITS', '(../../CREDITS').replace('· [Main page](../README.md)', '· [Main page](../../README.md)') if x.startswith('[Sayings') else x for x in o]
     (d / 'README.md').write_text('\n'.join(o + ['Chapters: ' + ' · '.join(links), '']), encoding='utf8')
     (DATA / f'{name}.json').write_text(json.dumps({'title': title, 'date': date, 'english_by': english, 'passages': recs}, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
@@ -111,12 +111,12 @@ def long_coptic(name, title, date, about, files, english):
 if __name__ == '__main__':
     OUT.mkdir(exist_ok=True); DATA.mkdir(parents=True, exist_ok=True)
     thomas(); variants(); passages(); acts()
-    fs = git('coptic-corpora', '').split('\n') if False else subprocess.run(['git', '-C', str((SRC / 'coptic-corpora').resolve()), 'ls-tree', '-r', '--name-only', 'HEAD'], capture_output=True, text=True).stdout.split('\n')
+    fs = subprocess.run(['git', '-C', str((SRC / 'coptic-corpora').resolve()), 'ls-tree', '-r', '--name-only', 'HEAD'], capture_output=True, text=True).stdout.split('\n')
     ps = sorted((f for f in fs if re.search(r'pistis\.sophia_book.*\.tt$', f)), key=lambda f: [int(x) for x in re.findall(r'\d+', f)]) + [f for f in fs if f.endswith('Postscript_part1.tt')]
-    long_coptic('pistis-sophia', 'Pistis Sophia', '3rd or 4th century', 'A long book in Coptic in which the risen Jesus answers his disciples over many years. It comes from a group later called Gnostic. The Coptic is from the Askew Codex in the British Library (4th or 5th century). The English comes with the Coptic file, which credits G. R. S. Mead (1896) and G. Horner (1924).', ps, 'G. R. S. Mead (1896) and G. Horner (1924), as supplied with the Coptic text')
-    long_coptic('mysteries-of-john', 'The Mysteries of John', 'copy dated 1005; the text is older', 'A Coptic text in which Jesus sends the apostle John to heaven to learn its secrets. Jesus speaks in the opening part; an angel answers most of the questions after that. The English is by E. A. Wallis Budge (1913).', [f for f in fs if re.search(r'mysteries\.john\.\d+\.tt$', f)], 'E. A. Wallis Budge (1913)')
-    import build_later; build_later.run(INDEX, coptic, head, save, long_coptic)
-    order = ['gospel-of-thomas', 'manuscript-additions', 'apostolic-fathers', 'church-fathers', 'acts-of-john', 'acts-of-thomas', 'acts-of-philip', 'pistis-sophia/README', 'mysteries-of-john/README']
+    long_coptic('pistis-sophia', 'Pistis Sophia', '3rd or 4th century', 'A long book in Coptic in which the risen Jesus answers his disciples over many years. It comes from a group later called Gnostic. The Coptic is from the Askew Codex in the British Library (4th or 5th century). The English comes with the Coptic file, which credits G. R. S. Mead (1896) and G. Horner (1924).', ps, 'G. R. S. Mead (1896) and G. Horner (1924), as supplied with the Coptic text', 'Jesus is the main speaker, but the text also has narration and questions from his disciples.')
+    long_coptic('mysteries-of-john', 'The Mysteries of John', 'copy dated 1005; the text is older', 'A Coptic text in which Jesus sends the apostle John to heaven to learn its secrets. Jesus speaks in the opening part; an angel answers most of the questions after that. The English is by E. A. Wallis Budge (1913).', [f for f in fs if re.search(r'mysteries\.john\.\d+\.tt$', f)], 'E. A. Wallis Budge (1913)', 'Jesus speaks in the opening part. After that an angel answers most of the questions.')
+    import build_later; build_later.run(coptic, head, save, esc, squash)
+    order = ['gospel-of-thomas', 'manuscript-additions', 'apostolic-fathers', 'church-fathers', 'acts-of-john', 'acts-of-thomas', 'acts-of-philip', 'pistis-sophia/README', 'mysteries-of-john/README', 'acts-of-pilate', 'book-of-bartholomew']
     INDEX.sort(key=lambda x: order.index(x[0]) if x[0] in order else 99)
     o = ['# Sayings of Jesus outside the Bible', '', '[Main page](../README.md) · [What is missing and why](../COVERAGE.md) · [Credits](../CREDITS.md)', '', DIR + ' They are kept apart from the Bible pages, with the date and source of each.', '', '| Text | Date | Language | Passages | English |', '|---|---|---|---|---|']
     o += [f'| [{t}]({n}.md) | {d or "see page"} | {l} | {c:,} | {e} |' for n, t, d, l, c, e in INDEX]

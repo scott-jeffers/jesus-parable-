@@ -70,7 +70,10 @@ def hebrew_nt():
 def syriac():
     names = {'Matthew': 'MAT', 'Mark': 'MRK', 'Luke': 'LUK', 'John': 'JHN', 'Acts': 'ACT', 'I Corinthians': '1CO', 'II Corinthians': '2CO', 'I Timothy': '1TI', 'Revelation of John': 'REV'}
     d = json.loads(git('bible_databases', 'sources/syr/Peshitta/Peshitta.json'))
-    return {(names[b['name']], c['chapter'], str(v['verse'])): squash(v['text']) for b in d['books'] if b['name'] in names for c in b['chapters'] for v in c['verses']}
+    out = {(names[b['name']], c['chapter'], str(v['verse'])): squash(v['text']) for b in d['books'] if b['name'] in names for c in b['chapters'] for v in c['verses']}
+    x, y = out[('MRK', 9, '49')].split(' 50 ')  # the source file runs these two verses together
+    out[('MRK', 9, '49')], out[('MRK', 9, '50')] = x, y
+    return out
 
 def vulgate_key(k):
     b, c, v = k; v = int(v)
@@ -165,6 +168,9 @@ def build():
     WEB, wnotes = usfx('eng-web.usfx.xml'); B = byzantine(); S = sblgnt(); C = clear_depths()
     plain = lambda V: {k: squash(''.join(x for _, x in r)) for k, r in V.items()}
     red = {'web': {k: merge(r) for k, r in WEB.items()}, 'kjv': {k: merge(r) for k, r in osis('eng-kjv.osis.xml').items()}, 'oeb': {k: merge(r) for k, r in osis('eng-us-oeb.osis.xml').items()}}
+    # The Open English Bible file repeats John 8:38 at John 7:38 by mistake; eBible's copy has the right words.
+    line = git('ebible', 'metadata/vref.txt').split('\n').index('JHN 7:38')
+    red['oeb'][('JHN', 7, '38')] = [(True, git('ebible', 'corpus/eng-engoebus.txt').split('\n')[line].strip())]
     E = {'asv': zefania('eng-asv.zefania.xml'), 'darby': zefania('eng-darby.zefania.xml'), 'bsb': plain(usfx('eng-bsb.usfx.xml')[0]), 'dra': plain(usfx('eng-dra.usfx.xml')[0]), 'bbe': plain(usfx('eng-bbe.usfx.xml')[0])}
     LAT = plain(usfx('lat-clementine.usfx.xml')[0]); SYR = syriac(); HEB, hspan = hebrew_nt(); OT, omap = wlc()
     MS = cntr('manuscripts'); QU = cntr('quotations'); KJTR = {}

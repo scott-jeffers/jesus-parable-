@@ -18445,7 +18445,7 @@
   "hebrew_nt": {
    "text": "כי כל איש באש ימלח וכל קרבן במלח ימלח׃"
   },
-  "syriac": "ܟܠ ܓܝܪ ܒܢܘܪܐ ܢܬܡܠܚ ܘܟܠ ܕܒܚܬܐ ܒܡܠܚܐ ܬܬܡܠܚ ܀ 50 ܫܦܝܪܐ ܗܝ ܡܠܚܐ ܐܢ ܕܝܢ ܡܠܚܐ ܬܦܟܗ ܒܡܢܐ ܬܬܡܠܚ ܬܗܘܐ ܒܟܘܢ ܡܠܚܐ ܘܒܫܝܢܐ ܗܘܘ ܚܕ ܥܡ ܚܕ ܀",
+  "syriac": "ܟܠ ܓܝܪ ܒܢܘܪܐ ܢܬܡܠܚ ܘܟܠ ܕܒܚܬܐ ܒܡܠܚܐ ܬܬܡܠܚ ܀",
   "latin": "Omnis enim igne salietur, et omnis victima sale salietur.",
   "parallels": [],
   "cross_references": [
@@ -18541,6 +18541,7 @@
   "hebrew_nt": {
    "text": "טוב המלח ואם המלח יהיה תפל במה תתקנו אותו יהי לכם מלח בקרבכם ויהי שלום ביניכם׃"
   },
+  "syriac": "ܫܦܝܪܐ ܗܝ ܡܠܚܐ ܐܢ ܕܝܢ ܡܠܚܐ ܬܦܟܗ ܒܡܢܐ ܬܬܡܠܚ ܬܗܘܐ ܒܟܘܢ ܡܠܚܐ ܘܒܫܝܢܐ ܗܘܘ ܚܕ ܥܡ ܚܕ ܀",
   "latin": "Bonum est sal : quod si sal insulsum fuerit, in quo illud condietis ? Habete in vobis sal, et pacem habete inter vos.",
   "parallels": [
    "Luke 14:34"
