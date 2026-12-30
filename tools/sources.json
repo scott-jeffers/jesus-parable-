@@ -9,6 +9,7 @@
  "coptic-corpora": ["https://github.com/CopticScriptorium/corpora", "6fb51458e7156dd5387c2b2dca207aac1692e4d0"],
  "csel-dev": ["https://github.com/OpenGreekAndLatin/csel-dev", "2813e3a52b4206df0324299e5110e5bd0d95cee4"],
  "ebible": ["https://github.com/BibleNLP/ebible", "2bde52b4c2cfd7056cf4ed07c48969647df79744"],
+ "gratis-bible": ["https://github.com/gratis-bible/bible", "252c53a7e51916f6f2bf329b477f1ca6f2016b15"],
  "idp.data": ["https://github.com/papyri/idp.data", "9a67344ce1a229ae35cd16bd204d4e82514f63de"],
  "morphhb": ["https://github.com/openscriptures/morphhb", "db6c5c9b46b8f39346f10915ddb1a70dcd429901"],
  "open-bibles": ["https://github.com/seven1m/open-bibles", "3c3298f0e12b14f279c3080851e07745d8403d0a"],
