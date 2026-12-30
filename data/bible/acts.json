@@ -1,0 +1,3768 @@
+[
+ {
+  "ref": "Acts 1:4",
+  "id": "ACT.1.4",
+  "book": "ACT",
+  "chapter": 1,
+  "verse": 4,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "Being assembled together with them, he commanded them, "
+    },
+    {
+     "jesus": true,
+     "text": "“Don’t depart from Jerusalem, but wait for the promise of the Father, which you heard from me. "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And, being assembled together with them, commanded them that they should not depart from Jerusalem, but "
+    },
+    {
+     "jesus": true,
+     "text": "wait for the promise of the Father, which, saith he, ye have heard of me. "
+    }
+   ],
+   "asv": "and, being assembled together with them, he charged them not to depart from Jerusalem, but to wait for the promise of the Father, which, [said he], ye heard from me:",
+   "bsb": "And while they were gathered together, He commanded them: “Do not leave Jerusalem, but wait for the gift the Father promised, which you have heard Me discuss.",
+   "dra": "And eating together with them, he commanded them, that they should not depart from Jerusalem, but should wait for the promise of the Father, which you have heard (saith he) by my mouth.",
+   "darby": "and, being assembled with [them], commanded them not to depart from Jerusalem, but to await the promise of the Father, which [said he] ye have heard of me.",
+   "bbe": "And when they were all together, with him, he gave them orders not to go away from Jerusalem, but to keep there, waiting till the word of the Father was put into effect, of which, he said, I have given you knowledge:",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "And once, when he had gathered them together, he charged them not to leave Jerusalem, but to wait there for the fulfillment of the Father’s promise – "
+    },
+    {
+     "jesus": true,
+     "text": "“that promise,”"
+    },
+    {
+     "jesus": false,
+     "text": " he said, "
+    },
+    {
+     "jesus": true,
+     "text": "“of which you have heard me speak; "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Καὶ συναλιζόμενος παρήγγειλεν αὐτοῖς "
+    },
+    {
+     "jesus": true,
+     "text": "ἀπὸ Ἱεροσολύμων μὴ χωρίζεσθαι, ἀλλὰ περιμένειν τὴν ἐπαγγελίαν τοῦ πατρός, Ἣν ἠκούσατέ μου· "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "καὶ συναλιζόμενος παρήγγειλεν αὐτοῖς "
+    },
+    {
+     "jesus": true,
+     "text": "ἀπὸ Ἱεροσολύμων μὴ χωρίζεσθαι, ἀλλὰ περιμένειν τὴν ἐπαγγελίαν τοῦ πατρὸς ἣν ἠκούσατέ μου· "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "ובאכלו לחם עמהם צוה אתם לבלתי סור מירושלים כי אם להוחיל להבטחת האב אשר שמעתם ממני׃"
+  },
+  "syriac": "ܘܟܕ ܐܟܠ ܥܡܗܘܢ ܠܚܡܐ ܦܩܕ ܐܢܘܢ ܕܡܢ ܐܘܪܫܠܡ ܠܐ ܢܦܪܩܘܢ ܐܠܐ ܕܢܩܘܘܢ ܠܫܘܘܕܝܗ ܕܐܒܐ ܗܘ ܕܫܡܥܬܘܢ ܡܢܝ ܀",
+  "latin": "Et convescens, præcepit eis ab Jerosolymis ne discederent, sed exspectarent promissionem Patris, quam audistis (inquit) per os meum :",
+  "parallels": [],
+  "cross_references": [
+   "Luke 24:49",
+   "John 14:16",
+   "John 15:26",
+   "John 14:26-28",
+   "Luke 12:12",
+   "John 7:39",
+   "Acts 2:33",
+   "John 20:22",
+   "John 16:7-15",
+   "Luke 11:13"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Epiphanius (c. 377)",
+    "work": "Ancoratus",
+    "places": [
+     {
+      "ref": "69.8",
+      "words": 7
+     }
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "kind": "Who is speaking",
+    "text": "The Greek slides from reported speech into direct speech in the middle of the sentence. The direct words begin at “which you heard from me”."
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+1%3A4&version=NIV",
+   "ESV": "https://www.esv.org/Acts+1:4/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+1%3A4&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 1:5",
+  "id": "ACT.1.5",
+  "book": "ACT",
+  "chapter": 1,
+  "verse": 5,
+  "all_jesus": true,
+  "english": {
+   "web": [
+    {
+     "jesus": true,
+     "text": "For John indeed baptized in water, but you will be baptized in the Holy Spirit not many days from now.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": true,
+     "text": "For John truly baptized with water; but ye shall be baptized with the Holy Ghost not many days hence. "
+    }
+   ],
+   "asv": "For John indeed baptized with water; but ye shall be baptized in the Holy Spirit not many days hence.",
+   "bsb": "For John baptized with water, but in a few days you will be baptized with the Holy Spirit.”",
+   "dra": "For John indeed baptized with water, but you shall be baptized with the Holy Ghost, not many days hence.",
+   "darby": "For John indeed baptised with water, but *ye* shall be baptised with the Holy Spirit after now not many days.",
+   "bbe": "For the baptism of John was with water, but you will have baptism with the Holy Spirit, after a little time.",
+   "oeb": [
+    {
+     "jesus": true,
+     "text": "for, while John baptized with water, you will be baptized with the Holy Spirit before many days have passed.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": true,
+     "text": "ὅτι Ἰωάννης μὲν ἐβάπτισεν ὕδατι, ὑμεῖς δὲ βαπτισθήσεσθε ἐν πνεύματι ἁγίῳ οὐ μετὰ πολλὰς ταύτας ἡμέρας. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": true,
+     "text": "ὅτι Ἰωάννης μὲν ἐβάπτισεν ὕδατι, ὑμεῖς δὲ ἐν πνεύματι βαπτισθήσεσθε ἁγίῳ οὐ μετὰ πολλὰς ταύτας ἡμέρας. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "כי יוחנן הטביל במים ואתם תטבלו ברוח הקדש בקרוב אחרי הימים האלה׃"
+  },
+  "syriac": "ܕܝܘܚܢܢ ܐܥܡܕ ܒܡܝܐ ܘܐܢܬܘܢ ܬܥܡܕܘܢ ܒܪܘܚܐ ܕܩܘܕܫܐ ܠܐ ܒܬܪ ܝܘܡܬܐ ܤܓܝܐܐ ܀",
+  "latin": "quia Joannes quidem baptizavit aqua, vos autem baptizabimini Spiritu Sancto non post multos hos dies.",
+  "parallels": [
+   "Matthew 3:11",
+   "Mark 1:8",
+   "Luke 3:16"
+  ],
+  "cross_references": [
+   "Matthew 3:11",
+   "Acts 11:15-16",
+   "Luke 3:16",
+   "1 Corinthians 12:13",
+   "Titus 3:5",
+   "Mark 1:8",
+   "Acts 2:1-4",
+   "Acts 19:4",
+   "Acts 10:45",
+   "John 1:31"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Origen (c. 230)",
+    "work": "Contra Celsum",
+    "places": [
+     {
+      "ref": "7.51",
+      "words": 9
+     }
+    ]
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+1%3A5&version=NIV",
+   "ESV": "https://www.esv.org/Acts+1:5/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+1%3A5&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 1:7",
+  "id": "ACT.1.7",
+  "book": "ACT",
+  "chapter": 1,
+  "verse": 7,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "He said to them, "
+    },
+    {
+     "jesus": true,
+     "text": "“It isn’t for you to know times or seasons which the Father has set within his own authority. "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And he said unto them, "
+    },
+    {
+     "jesus": true,
+     "text": "It is not for you to know the times or the seasons, which the Father hath put in his own power. "
+    }
+   ],
+   "asv": "And he said unto them, It is not for you to know times or seasons, which the Father hath set within His own authority.",
+   "bsb": "Jesus replied, “It is not for you to know times or seasons that the Father has fixed by His own authority.",
+   "dra": "But he said to them: It is not for you to know the times or moments, which the Father hath put in his own power:",
+   "darby": "And he said to them, It is not yours to know times or seasons, which the Father has placed in his own authority;",
+   "bbe": "And he said to them, It is not for you to have knowledge of the time and the order of events which the Father has kept in his control.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "His answer was, "
+    },
+    {
+     "jesus": true,
+     "text": "“It is not for you to know times or hours, for the Father has reserved these for his own decision; "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Εἶπεν δὲ πρὸς αὐτούς, "
+    },
+    {
+     "jesus": true,
+     "text": "Οὐχ ὑμῶν ἐστιν γνῶναι χρόνους ἢ καιροὺς οὓς ὁ πατὴρ ἔθετο ἐν τῇ ἰδίᾳ ἐξουσίᾳ. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "εἶπεν δὲ πρὸς αὐτούς· "
+    },
+    {
+     "jesus": true,
+     "text": "Οὐχ ὑμῶν ἐστιν γνῶναι χρόνους ἢ καιροὺς οὓς ὁ πατὴρ ἔθετο ἐν τῇ ἰδίᾳ ἐξουσίᾳ, "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "ויאמר אליהם לא לכם לדעת העתים והזמנים אשר יעד האב בשלטנו׃"
+  },
+  "syriac": "ܐܡܪ ܠܗܘܢ ܗܘ ܠܐ ܗܘܬ ܕܝܠܟܘܢ ܗܕܐ ܠܡܕܥ ܙܒܢܐ ܐܘ ܙܒܢܐ ܐܝܠܝܢ ܕܐܒܐ ܤܡ ܐܢܘܢ ܒܫܘܠܛܢܐ ܕܢܦܫܗ ܀",
+  "latin": "Dixit autem eis : Non est vestrum nosse tempora vel momenta quæ Pater posuit in sua potestate :",
+  "parallels": [],
+  "cross_references": [
+   "Matthew 24:36",
+   "1 Thessalonians 5:1-2",
+   "Mark 13:32",
+   "Mark 10:40",
+   "Deuteronomy 29:29",
+   "Daniel 2:21",
+   "Luke 21:24",
+   "Ephesians 1:10",
+   "Matthew 20:23",
+   "Acts 17:26"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Clement of Alexandria (c. 200)",
+    "work": "Stromata",
+    "places": [
+     {
+      "ref": "3.6.49",
+      "words": 8
+     }
+    ]
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+1%3A7&version=NIV",
+   "ESV": "https://www.esv.org/Acts+1:7/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+1%3A7&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 1:8",
+  "id": "ACT.1.8",
+  "book": "ACT",
+  "chapter": 1,
+  "verse": 8,
+  "all_jesus": true,
+  "english": {
+   "web": [
+    {
+     "jesus": true,
+     "text": "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": true,
+     "text": "But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth. "
+    }
+   ],
+   "asv": "But ye shall receive power, when the Holy Spirit is come upon you: and ye shall be my witnesses both in Jerusalem, and in all Judaea and Samaria, and unto the uttermost part of the earth.",
+   "bsb": "But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”",
+   "dra": "But you shall receive the power of the Holy Ghost coming upon you, and you shall be witnesses unto me in Jerusalem, and in all Judea, and Samaria, and even to the uttermost part of the earth.",
+   "darby": "but ye will receive power, the Holy Spirit having come upon you, and ye shall be my witnesses both in Jerusalem, and in all Judaea and Samaria, and to the end of the earth.",
+   "bbe": "But you will have power, when the Holy Spirit has come on you; and you will be my witnesses in Jerusalem and all Judaea and Samaria, and to the ends of the earth.",
+   "oeb": [
+    {
+     "jesus": true,
+     "text": "but you will receive power, when the Holy Spirit will have descended on you, and will be witnesses for me not only in Jerusalem, but throughout Judea and Samaria, and to the ends of the earth.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": true,
+     "text": "Ἀλλὰ λήψεσθε δύναμιν, ἐπελθόντος τοῦ ἁγίου πνεύματος ἐφ’ ὑμᾶς· καὶ ἔσεσθέ μοι μάρτυρες ἔν τε Ἱερουσαλήμ, καὶ ἐν πάσῃ τῇ Ἰουδαίᾳ καὶ Σαμαρείᾳ, καὶ ἕως ἐσχάτου τῆς γῆς. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": true,
+     "text": "ἀλλὰ λήμψεσθε δύναμιν ἐπελθόντος τοῦ ἁγίου πνεύματος ἐφʼ ὑμᾶς, καὶ ἔσεσθέ μου μάρτυρες ἔν τε Ἰερουσαλὴμ καὶ ἐν πάσῃ τῇ Ἰουδαίᾳ καὶ Σαμαρείᾳ καὶ ἕως ἐσχάτου τῆς γῆς. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "אבל תקבלו גבורה בבוא עליכם רוח הקדש והייתם עדי בירושלים ובכל יהודה ובשמרון ועד קצה הארץ׃"
+  },
+  "syriac": "ܐܠܐ ܟܕ ܬܐܬܐ ܪܘܚܐ ܕܩܘܕܫܐ ܥܠܝܟܘܢ ܬܩܒܠܘܢ ܚܝܠܐ ܘܬܗܘܘܢ ܠܝ ܤܗܕܐ ܒܐܘܪܫܠܡ ܘܒܟܠܗ ܝܗܘܕ ܘܐܦ ܒܝܬ ܫܡܪܝܐ ܘܥܕܡܐ ܠܤܘܦܝܗ ܕܐܪܥܐ ܀",
+  "latin": "sed accipietis virtutem supervenientis Spiritus Sancti in vos, et eritis mihi testes in Jerusalem, et in omni Judæa, et Samaria, et usque ad ultimum terræ.",
+  "parallels": [
+   "Luke 24:49"
+  ],
+  "cross_references": [
+   "Matthew 28:19",
+   "Mark 16:15",
+   "Romans 15:19",
+   "Acts 5:32",
+   "Acts 4:33",
+   "Acts 6:8",
+   "Luke 24:46-49",
+   "Acts 10:38-41",
+   "Acts 2:1-4",
+   "Romans 10:18"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Eusebius of Caesarea (c. 320)",
+    "work": "De Ecclesiastica Theologia",
+    "places": [
+     {
+      "ref": "3.5.14",
+      "words": 7
+     }
+    ]
+   },
+   {
+    "author": "Origen (c. 230)",
+    "work": "Commentarii In Evangelium Joannis",
+    "places": [
+     {
+      "ref": "2.211",
+      "words": 16
+     }
+    ]
+   },
+   {
+    "author": "Origen (c. 230)",
+    "work": "Commentarium In Evangelium Matthaei (Lib. 10-11)",
+    "places": [
+     {
+      "ref": "10.18",
+      "words": 10
+     }
+    ]
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+1%3A8&version=NIV",
+   "ESV": "https://www.esv.org/Acts+1:8/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+1%3A8&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 9:4",
+  "id": "ACT.9.4",
+  "book": "ACT",
+  "chapter": 9,
+  "verse": 4,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "He fell on the earth, and heard a voice saying to him, "
+    },
+    {
+     "jesus": true,
+     "text": "“Saul, Saul, why do you persecute me?” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And he fell to the earth, and heard a voice saying unto him, "
+    },
+    {
+     "jesus": true,
+     "text": "Saul, Saul, why persecutest thou me? "
+    }
+   ],
+   "asv": "and he fell upon the earth, and heard a voice saying unto him, Saul, Saul, why persecutest thou me?",
+   "bsb": "He fell to the ground and heard a voice say to him, “Saul, Saul, why do you persecute Me?”",
+   "dra": "And falling on the ground, he heard a voice saying to him: Saul, Saul, why persecutest thou me?",
+   "darby": "and falling on the earth he heard a voice saying to him, Saul, Saul, why dost thou persecute me?",
+   "bbe": "And he went down on the earth, and a voice said to him, Saul, Saul, why are you attacking me so cruelly?",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "He fell to the ground and heard a voice saying to him – "
+    },
+    {
+     "jesus": true,
+     "text": "“Saul, Saul, why are you persecuting me?” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "καὶ πεσὼν ἐπὶ τὴν γῆν, ἤκουσεν φωνὴν λέγουσαν αὐτῷ, "
+    },
+    {
+     "jesus": true,
+     "text": "Σαούλ, Σαούλ, τί με διώκεις; "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "καὶ πεσὼν ἐπὶ τὴν γῆν ἤκουσεν φωνὴν λέγουσαν αὐτῷ "
+    },
+    {
+     "jesus": true,
+     "text": "Σαοὺλ Σαούλ, τί με διώκεις; "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "ויפל ארצה וישמע קול מדבר אליו שאול שאול למה תרדפני׃"
+  },
+  "syriac": "ܘܢܦܠ ܥܠ ܐܪܥܐ ܘܫܡܥ ܩܠܐ ܕܐܡܪ ܠܗ ܫܐܘܠ ܫܐܘܠ ܡܢܐ ܪܕܦ ܐܢܬ ܠܝ ܩܫܐ ܗܘ ܠܟ ܠܡܒܥܛܘ ܠܥܘܩܤܐ ܀",
+  "latin": "Et cadens in terram audivit vocem dicentem sibi : Saule, Saule, quid me persequeris ?",
+  "parallels": [],
+  "cross_references": [
+   "Zechariah 2:8",
+   "Romans 11:22",
+   "Isaiah 63:9",
+   "Acts 26:14-15",
+   "1 Corinthians 12:12",
+   "Genesis 22:11",
+   "Genesis 16:8",
+   "Acts 22:7-8",
+   "Matthew 25:40",
+   "John 21:15"
+  ],
+  "manuscripts": [
+   {
+    "id": "P45",
+    "century": "3",
+    "extent": "part"
+   },
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Origen (c. 230)",
+    "work": "Commentarii In Evangelium Joannis",
+    "places": [
+     {
+      "ref": "1.71",
+      "words": 5
+     }
+    ]
+   },
+   {
+    "author": "Origen (c. 230)",
+    "work": "Commentarii in evangelium Joannis (lib. 19, 20, 28, 32)",
+    "places": [
+     {
+      "ref": "20.17.136",
+      "words": 5
+     }
+    ]
+   },
+   {
+    "author": "Epiphanius (c. 377)",
+    "work": "Ancoratus",
+    "places": [
+     {
+      "ref": "11.4",
+      "words": 5
+     }
+    ]
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+9%3A4&version=NIV",
+   "ESV": "https://www.esv.org/Acts+9:4/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+9%3A4&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 9:5",
+  "id": "ACT.9.5",
+  "book": "ACT",
+  "chapter": 9,
+  "verse": 5,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "He said, “Who are you, Lord?” The Lord said, "
+    },
+    {
+     "jesus": true,
+     "text": "“I am Jesus, whom you are persecuting. "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And he said, Who art thou, Lord? And the Lord said, "
+    },
+    {
+     "jesus": true,
+     "text": "I am Jesus whom thou persecutest: it is hard for thee to kick against the pricks. "
+    }
+   ],
+   "asv": "And he said, Who art thou, Lord? And he [said], I am Jesus whom thou persecutest:",
+   "bsb": "“Who are You, Lord?” Saul asked. “I am Jesus, whom you are persecuting,” He replied.",
+   "dra": "Who said: Who art thou, Lord? And he: I am Jesus whom thou persecutest. It is hard for thee to kick against the goad.",
+   "darby": "And he said, Who art thou, Lord? And he [said], *I* am Jesus, whom *thou* persecutest.",
+   "bbe": "And he said, Who are you, Lord? And he said, I am Jesus, whom you are attacking:",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "“Who are you, Lord?” he asked. "
+    },
+    {
+     "jesus": true,
+     "text": "“I am Jesus, whom you are persecuting,”"
+    },
+    {
+     "jesus": false,
+     "text": " the voice answered; "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Εἶπεν δέ, Τίς εἶ, κύριε; Ὁ δὲ κύριος εἶπεν, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις· "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "εἶπεν δέ· Τίς εἶ, κύριε; ὁ δέ· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις· "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ויאמר מי אתה אדני ויאמר האדון אנכי ישוע אשר אתה רודף קשה לך לבעט בדרבנות׃"
+  },
+  "syriac": "ܥܢܐ ܗܘ ܘܐܡܪ ܡܢ ܐܢܬ ܡܪܝ ܘܡܪܢ ܐܡܪ ܐܢܐ ܐܢܐ ܝܫܘܥ ܢܨܪܝܐ ܗܘ ܕܐܢܬ ܪܕܦ ܐܢܬ ܀",
+  "latin": "Qui dixit : Quis es, domine ? Et ille : Ego sum Jesus, quem tu persequeris : durum est tibi contra stimulum calcitrare.",
+  "parallels": [],
+  "cross_references": [
+   "1 Timothy 1:13",
+   "1 Samuel 3:4-10",
+   "Job 9:4",
+   "Job 40:9-10",
+   "Isaiah 45:9",
+   "Acts 26:9",
+   "Psalm 2:12",
+   "Deuteronomy 32:15",
+   "Acts 5:39",
+   "1 Corinthians 10:22"
+  ],
+  "manuscripts": [
+   {
+    "id": "P45",
+    "century": "3",
+    "extent": "part"
+   },
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "most"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "most"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Origen (c. 230)",
+    "work": "Commentarii In Evangelium Joannis",
+    "places": [
+     {
+      "ref": "1.71",
+      "words": 6
+     }
+    ]
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+9%3A5&version=NIV",
+   "ESV": "https://www.esv.org/Acts+9:5/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+9%3A5&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 9:6",
+  "id": "ACT.9.6",
+  "book": "ACT",
+  "chapter": 9,
+  "verse": 6,
+  "all_jesus": true,
+  "english": {
+   "web": [
+    {
+     "jesus": true,
+     "text": "But rise up, and enter into the city, and you will be told what you must do.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And he trembling and astonished said, Lord, what wilt thou have me to do? And the Lord said unto him, "
+    },
+    {
+     "jesus": true,
+     "text": "Arise, and go into the city, and it shall be told thee what thou must do. "
+    }
+   ],
+   "asv": "but rise, and enter into the city, and it shall be told thee what thou must do.",
+   "bsb": "“Now get up and go into the city, and you will be told what you must do.”",
+   "dra": "And he trembling and astonished, said: Lord, what wilt thou have me to do?",
+   "darby": "But rise up and enter into the city, and it shall be told thee what thou must do.",
+   "bbe": "But get up, and go into the town, and it will be made clear to you what you have to do.",
+   "oeb": [
+    {
+     "jesus": true,
+     "text": "“Yet stand up and go into the city, and you will be told what you must do.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": true,
+     "text": "ἀλλὰ ἀνάστηθι καὶ εἴσελθε εἰς τὴν πόλιν, καὶ λαληθήσεταί σοι τί σε δεῖ ποιεῖν. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": true,
+     "text": "ἀλλὰ ἀνάστηθι καὶ εἴσελθε εἰς τὴν πόλιν, καὶ λαληθήσεταί σοι ὅ τί σε δεῖ ποιεῖν. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "והוא חרד ונבעת ויאמר אדני מה תחפץ ואעשה ויען האדון קום לך העירה ויאמר לך את אשר עליך לעשות׃"
+  },
+  "syriac": "ܐܠܐ ܩܘܡ ܥܘܠ ܠܡܕܝܢܬܐ ܘܬܡܢ ܢܬܡܠܠ ܥܡܟ ܥܠ ܡܐ ܕܘܠܐ ܠܟ ܠܡܥܒܕ ܀",
+  "latin": "Et tremens ac stupens dixit : Domine, quid me vis facere ?",
+  "parallels": [],
+  "cross_references": [
+   "Acts 22:10",
+   "Acts 26:16",
+   "1 Timothy 1:14-16",
+   "Romans 9:15-24",
+   "Romans 7:9",
+   "Romans 5:20",
+   "Romans 10:3",
+   "Romans 10:20",
+   "Philippians 2:12",
+   "Galatians 1:15-16"
+  ],
+  "manuscripts": [
+   {
+    "id": "P45",
+    "century": "3",
+    "extent": "part"
+   },
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Epiphanius (c. 377)",
+    "work": "Ancoratus",
+    "places": [
+     {
+      "ref": "68.3",
+      "words": 6
+     }
+    ]
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+9%3A6&version=NIV",
+   "ESV": "https://www.esv.org/Acts+9:6/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+9%3A6&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 9:10",
+  "id": "ACT.9.10",
+  "book": "ACT",
+  "chapter": 9,
+  "verse": 10,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "Now there was a certain disciple at Damascus named Ananias. The Lord said to him in a vision, "
+    },
+    {
+     "jesus": true,
+     "text": "“Ananias!” "
+    },
+    {
+     "jesus": false,
+     "text": "He said, “Behold, it’s me, Lord.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And there was a certain disciple at Damascus, named Ananias; and to him said the Lord in a vision, "
+    },
+    {
+     "jesus": true,
+     "text": "Ananias."
+    },
+    {
+     "jesus": false,
+     "text": " And he said, Behold, I am here, Lord. "
+    }
+   ],
+   "asv": "Now there was a certain disciple at Damascus, named Ananias; and the Lord said unto him in a vision, Ananias. And he said, Behold, I [am here], Lord.",
+   "bsb": "In Damascus there was a disciple named Ananias. The Lord spoke to him in a vision, “Ananias!” “Here I am, Lord,” he answered.",
+   "dra": "Now there was a certain disciple at Damascus, named Ananias. And the Lord said to him in a vision: Ananias. And he said: Behold I am here, Lord.",
+   "darby": "And there was a certain disciple in Damascus by name Ananias. And the Lord said to him in a vision, Ananias. And he said, Behold, [here am] I, Lord.",
+   "bbe": "Now there was a certain disciple at Damascus, named Ananias; and the Lord said to him in a vision, Ananias! and he said, Here I am, Lord.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "Now there was at Damascus a disciple named Ananias, to whom, in a vision, the Lord said, "
+    },
+    {
+     "jesus": true,
+     "text": "“Ananias.” "
+    },
+    {
+     "jesus": false,
+     "text": " “Yes, Lord,” he answered. "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Ἦν δέ τις μαθητὴς ἐν Δαμασκῷ ὀνόματι Ἀνανίας, καὶ εἶπεν πρὸς αὐτὸν ὁ κύριος ἐν ὁράματι, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἀνανία. "
+    },
+    {
+     "jesus": false,
+     "text": "Ὁ δὲ εἶπεν, Ἰδοὺ ἐγώ, κύριε. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "Ἦν δέ τις μαθητὴς ἐν Δαμασκῷ ὀνόματι Ἁνανίας, καὶ εἶπεν πρὸς αὐτὸν ἐν ὁράματι ὁ κύριος· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἁνανία. "
+    },
+    {
+     "jesus": false,
+     "text": "ὁ δὲ εἶπεν· Ἰδοὺ ἐγώ, κύριε. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ותלמיד אחד היה בדמשק חנניה שמו ויאמר אליו האדון במחזה חנניה ויאמר הנני אדני׃"
+  },
+  "syriac": "ܐܝܬ ܗܘܐ ܕܝܢ ܒܗ ܒܕܪܡܤܘܩ ܬܠܡܝܕܐ ܚܕ ܕܫܡܗ ܗܘܐ ܚܢܢܝܐ ܘܡܪܝܐ ܐܡܪ ܠܗ ܒܚܙܘܐ ܚܢܢܝܐ ܘܐܡܪ ܗܐ ܐܢܐ ܡܪܝ ܀",
+  "latin": "Erat autem quidam discipulus Damasci, nomine Ananias : et dixit ad illum in visu Dominus : Anania. At ille ait : Ecce ego, Domine.",
+  "parallels": [],
+  "cross_references": [
+   "Genesis 22:1",
+   "Acts 22:12",
+   "Acts 10:3",
+   "Isaiah 6:8",
+   "Genesis 31:11",
+   "Exodus 3:4",
+   "Acts 10:17-20",
+   "1 Samuel 3:8-10",
+   "1 Samuel 3:4",
+   "Numbers 12:6"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+9%3A10&version=NIV",
+   "ESV": "https://www.esv.org/Acts+9:10/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+9%3A10&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 9:11",
+  "id": "ACT.9.11",
+  "book": "ACT",
+  "chapter": 9,
+  "verse": 11,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "The Lord said to him, "
+    },
+    {
+     "jesus": true,
+     "text": "“Arise, and go to the street which is called Straight, and inquire in the house of Judah for one named Saul, a man of Tarsus. For behold, he is praying, "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And the Lord said unto him, "
+    },
+    {
+     "jesus": true,
+     "text": "Arise, and go into the street which is called Straight, and enquire in the house of Judas for one called Saul, of Tarsus: for, behold, he prayeth, "
+    }
+   ],
+   "asv": "And the Lord [said] unto him, Arise, and go to the street which is called Straight, and inquire in the house of Judas for one named Saul, a man of Tarsus: for behold, he prayeth;",
+   "bsb": "“Get up!” the Lord told him. “Go to the house of Judas on Straight Street and ask for a man from Tarsus named Saul, for he is praying.",
+   "dra": "And the Lord said to him: Arise, and go into the street that is called Stait, and seek in the house of Judas, one named Saul of Tarsus. For behold he prayeth.",
+   "darby": "And the Lord [said] to him, Rise up and go into the street which is called Straight, and seek in the house of Judas one by name Saul, [he is] of Tarsus: for, behold, he is praying,",
+   "bbe": "And the Lord said to him, Get up, and go to the street which is named Straight, and make search at the house of Judas for one named Saul of Tarsus: for he is at prayer;",
+   "oeb": [
+    {
+     "jesus": true,
+     "text": "“Go at once,”"
+    },
+    {
+     "jesus": false,
+     "text": " said the Lord, "
+    },
+    {
+     "jesus": true,
+     "text": "“to the Straight Street, and ask at Judas’s house for a man named Saul, from Tarsus. He is at this moment praying, "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Ὁ δὲ κύριος πρὸς αὐτόν, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἀναστὰς πορεύθητι ἐπὶ τὴν ῥύμην τὴν καλουμένην Εὐθεῖαν, καὶ ζήτησον ἐν οἰκίᾳ Ἰούδα Σαῦλον ὀνόματι, Ταρσέα· ἰδοὺ γὰρ προσεύχεται, "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "ὁ δὲ κύριος πρὸς αὐτόν· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἀναστὰς πορεύθητι ἐπὶ τὴν ῥύμην τὴν καλουμένην Εὐθεῖαν καὶ ζήτησον ἐν οἰκίᾳ Ἰούδα Σαῦλον ὀνόματι Ταρσέα, ἰδοὺ γὰρ προσεύχεται, "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "ויאמר אליו האדון קום לך אל הרחוב הנקרא הישר ושאל בבית יהודה לאיש טרסי ושמו שאול כי הנה הוא מתפלל׃"
+  },
+  "syriac": "ܘܡܪܢ ܐܡܪ ܠܗ ܩܘܡ ܙܠ ܠܫܘܩܐ ܕܡܬܩܪܐ ܬܪܝܨܐ ܘܒܥܝ ܒܒܝܬܐ ܕܝܗܘܕܐ ܠܫܐܘܠ ܕܐܝܬܘܗܝ ܡܢ ܛܪܤܘܤ ܡܕܝܢܬܐ ܗܐ ܓܝܪ ܟܕ ܗܘ ܡܨܠܐ ܀",
+  "latin": "Et Dominus ad eum : Surge, et vade in vicum qui vocatur Rectus : et quære in domo Judæ Saulum nomine Tarsensem : ecce enim orat.",
+  "parallels": [],
+  "cross_references": [
+   "Acts 9:30",
+   "Acts 22:3",
+   "Acts 21:39",
+   "Acts 11:25",
+   "Luke 11:9-10",
+   "Zechariah 12:10",
+   "Psalm 50:15",
+   "Matthew 7:7-8",
+   "Luke 18:7-14",
+   "Jeremiah 31:18-20"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+9%3A11&version=NIV",
+   "ESV": "https://www.esv.org/Acts+9:11/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+9%3A11&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 9:12",
+  "id": "ACT.9.12",
+  "book": "ACT",
+  "chapter": 9,
+  "verse": 12,
+  "all_jesus": true,
+  "english": {
+   "web": [
+    {
+     "jesus": true,
+     "text": "and in a vision he has seen a man named Ananias coming in, and laying his hands on him, that he might receive his sight.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": true,
+     "text": "And hath seen in a vision a man named Ananias coming in, and putting his hand on him, that he might receive his sight. "
+    }
+   ],
+   "asv": "and he hath seen a man named Ananias coming in, and laying his hands on him, that he might receive his sight.",
+   "bsb": "In a vision he has seen a man named Ananias come and place his hands on him to restore his sight.”",
+   "dra": "(And he saw a man named Ananias coming in, and putting his hands upon him, that he might receive his sight.)",
+   "darby": "and has seen [in a vision] a man by name Ananias coming in and putting his hand on him, so that he should see.",
+   "bbe": "And he has seen a man named Ananias coming in and putting his hands on him, so that he may be able to see.",
+   "oeb": [
+    {
+     "jesus": true,
+     "text": "and he has seen, in a vision, a man named Ananias coming in and placing his hands on him, so that he may recover his sight.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": true,
+     "text": "καὶ εἶδεν ἐν ὁράματι ἄνδρα ὀνόματι Ἀνανίαν εἰσελθόντα καὶ ἐπιθέντα αὐτῷ χεῖρα, ὅπως ἀναβλέψῃ. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": true,
+     "text": "καὶ εἶδεν ἄνδρα ἐν ὁράματι Ἁνανίαν ὀνόματι εἰσελθόντα καὶ ἐπιθέντα αὐτῷ χεῖρας ὅπως ἀναβλέψῃ. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "וירא במחזה והנה איש ושמו חנניה בא החדרה ושם עליו את ידו למען ישוב ויראה׃"
+  },
+  "syriac": "ܚܙܐ ܒܚܙܘܐ ܠܓܒܪܐ ܕܫܡܗ ܚܢܢܝܐ ܕܥܠ ܘܤܡ ܥܠܘܗܝ ܐܝܕܐ ܐܝܟ ܕܢܬܦܬܚܢ ܥܝܢܘܗܝ ܀",
+  "latin": "(Et vidit virum Ananiam nomine, introëuntem, et imponentem sibi manus ut visum recipiat.)",
+  "parallels": [],
+  "cross_references": [
+   "Mark 5:23",
+   "Acts 9:17-18",
+   "Acts 9:10"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "most"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "most"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+9%3A12&version=NIV",
+   "ESV": "https://www.esv.org/Acts+9:12/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+9%3A12&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 9:15",
+  "id": "ACT.9.15",
+  "book": "ACT",
+  "chapter": 9,
+  "verse": 15,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "But the Lord said to him, "
+    },
+    {
+     "jesus": true,
+     "text": "“Go your way, for he is my chosen vessel to bear my name before the nations and kings, and the children of Israel. "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "But the Lord said unto him, "
+    },
+    {
+     "jesus": true,
+     "text": "Go thy way: for he is a chosen vessel unto me, to bear my name before the Gentiles, and kings, and the children of Israel: "
+    }
+   ],
+   "asv": "But the Lord said unto him, Go thy way: for he is a chosen vessel unto me, to bear my name before the Gentiles and kings, and the children of Israel:",
+   "bsb": "“Go!” said the Lord. “This man is My chosen instrument to carry My name before the Gentiles and their kings, and before the people of Israel.",
+   "dra": "And the Lord said to him: Go thy way; for this man is to me a vessel of election, to carry my name before the Gentiles, and kings, and the children of Israel.",
+   "darby": "And the Lord said to him, Go, for this [man] is an elect vessel to me, to bear my name before both nations and kings and [the] sons of Israel:",
+   "bbe": "But the Lord said, Go without fear: for he is a special vessel for me, to give to the Gentiles and kings and to the children of Israel the knowledge of my name:",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "But the Lord said to him, "
+    },
+    {
+     "jesus": true,
+     "text": "“Go, for this man is my chosen instrument to uphold my name before the Gentiles and their kings, and the people of Israel. "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Εἶπεν δὲ πρὸς αὐτὸν ὁ κύριος, "
+    },
+    {
+     "jesus": true,
+     "text": "Πορεύου, ὅτι σκεῦος ἐκλογῆς μοι ἐστὶν οὗτος, τοῦ βαστάσαι τὸ ὄνομά μου ἐνώπιον ἐθνῶν καὶ βασιλέων, υἱῶν τε Ἰσραήλ· "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "εἶπεν δὲ πρὸς αὐτὸν ὁ κύριος· "
+    },
+    {
+     "jesus": true,
+     "text": "Πορεύου, ὅτι σκεῦος ἐκλογῆς ἐστίν μοι οὗτος τοῦ βαστάσαι τὸ ὄνομά μου ἐνώπιον ἐθνῶν τε καὶ βασιλέων υἱῶν τε Ἰσραήλ, "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ויאמר אליו האדון לך כי כלי חפץ הוא לי לשאת את שמי לפני גוים ומלכים ולפני בני ישראל׃"
+  },
+  "syriac": "ܘܐܡܪ ܠܗ ܡܪܝܐ ܩܘܡ ܙܠ ܡܛܠ ܕܡܐܢܐ ܗܘ ܠܝ ܓܒܝܐ ܕܢܫܩܘܠ ܫܡܝ ܒܥܡܡܐ ܘܒܡܠܟܐ ܘܒܝܬ ܒܢܝ ܐܝܤܪܝܠ ܀",
+  "latin": "Dixit autem ad eum Dominus : Vade, quoniam vas electionis est mihi iste, ut portet nomen meum coram gentibus, et regibus, et filiis Israël.",
+  "parallels": [],
+  "cross_references": [
+   "Galatians 1:15-16",
+   "Ephesians 3:7-8",
+   "2 Timothy 4:16-17",
+   "Romans 11:13",
+   "Romans 1:5",
+   "Acts 26:17-20",
+   "Jeremiah 1:5",
+   "1 Timothy 2:7",
+   "John 15:16",
+   "Acts 22:21"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+9%3A15&version=NIV",
+   "ESV": "https://www.esv.org/Acts+9:15/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+9%3A15&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 9:16",
+  "id": "ACT.9.16",
+  "book": "ACT",
+  "chapter": 9,
+  "verse": 16,
+  "all_jesus": true,
+  "english": {
+   "web": [
+    {
+     "jesus": true,
+     "text": "For I will show him how many things he must suffer for my name’s sake.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": true,
+     "text": "For I will shew him how great things he must suffer for my name’s sake. "
+    }
+   ],
+   "asv": "for I will show him how many things he must suffer for my name`s sake.",
+   "bsb": "I will show him how much he must suffer for My name.”",
+   "dra": "For I will shew him how great things he must suffer for my name’s sake.",
+   "darby": "for *I* will shew to him how much he must suffer for my name.",
+   "bbe": "For I will make clear to him what troubles he will have to undergo for me.",
+   "oeb": [
+    {
+     "jesus": true,
+     "text": "I will myself show him all that he has to suffer for my name.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": true,
+     "text": "ἐγὼ γὰρ ὑποδείξω αὐτῷ ὅσα δεῖ αὐτὸν ὑπὲρ τοῦ ὀνόματός μου παθεῖν. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": true,
+     "text": "ἐγὼ γὰρ ὑποδείξω αὐτῷ ὅσα δεῖ αὐτὸν ὑπὲρ τοῦ ὀνόματός μου παθεῖν. "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "כי אני אראהו כמה יש לו לסבל למען שמי׃"
+  },
+  "syriac": "ܐܢܐ ܓܝܪ ܐܚܘܝܘܗܝ ܟܡܐ ܥܬܝܕ ܠܡܚܫ ܡܛܠ ܫܡܝ ܀",
+  "latin": "Ego enim ostendam illi quanta oporteat eum pro nomine meo pati.",
+  "parallels": [],
+  "cross_references": [
+   "1 Thessalonians 3:3",
+   "Acts 21:11",
+   "John 15:20",
+   "2 Corinthians 6:4",
+   "2 Timothy 1:12",
+   "1 Peter 4:14",
+   "Matthew 5:11",
+   "2 Timothy 2:9-10",
+   "2 Corinthians 11:23-27",
+   "Matthew 24:9"
+  ],
+  "manuscripts": [
+   {
+    "id": "P45",
+    "century": "3",
+    "extent": "part"
+   },
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+9%3A16&version=NIV",
+   "ESV": "https://www.esv.org/Acts+9:16/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+9%3A16&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 10:13",
+  "id": "ACT.10.13",
+  "book": "ACT",
+  "chapter": 10,
+  "verse": 13,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "A voice came to him, "
+    },
+    {
+     "jesus": true,
+     "text": "“Rise, Peter, kill and eat!” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And there came a voice to him, "
+    },
+    {
+     "jesus": true,
+     "text": "Rise, Peter; kill, and eat. "
+    }
+   ],
+   "asv": "And there came a voice to him, Rise, Peter; kill and eat.",
+   "bsb": "Then a voice said to him: “Get up, Peter, kill and eat!”",
+   "dra": "And there came a voice to him: Arise, Peter; kill and eat.",
+   "darby": "And there was a voice to him, Rise, Peter, slay and eat.",
+   "bbe": "And a voice came to him, saying, Come, Peter; take them for food.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "Then he was aware of a voice which said – "
+    },
+    {
+     "jesus": true,
+     "text": "“Stand up, Peter, kill something, and eat.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Καὶ ἐγένετο φωνὴ πρὸς αὐτόν, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἀναστάς, Πέτρε, θῦσον καὶ φάγε. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "καὶ ἐγένετο φωνὴ πρὸς αὐτόν· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἀναστάς, Πέτρε, θῦσον καὶ φάγε. "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "ויהי קול אליו לאמר קום פטרוס זבח ואכל׃"
+  },
+  "syriac": "ܘܩܠܐ ܐܬܐ ܠܗ ܕܐܡܪ ܫܡܥܘܢ ܩܘܡ ܟܘܤ ܘܐܟܘܠ ܀",
+  "latin": "Et facta est vox ad eum : Surge, Petre : occide, et manduca.",
+  "parallels": [],
+  "cross_references": [
+   "John 4:31-34",
+   "Jeremiah 35:2-5",
+   "Acts 10:10"
+  ],
+  "manuscripts": [
+   {
+    "id": "P45",
+    "century": "3",
+    "extent": "most"
+   },
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Origen (c. 230)",
+    "work": "Contra Celsum",
+    "places": [
+     {
+      "ref": "2.1",
+      "words": 5
+     },
+     {
+      "ref": "2.2",
+      "words": 5
+     }
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "kind": "Who is speaking",
+    "text": "The text says only “a voice”. Peter calls the speaker “Lord”."
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+10%3A13&version=NIV",
+   "ESV": "https://www.esv.org/Acts+10:13/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+10%3A13&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 10:15",
+  "id": "ACT.10.15",
+  "book": "ACT",
+  "chapter": 10,
+  "verse": 15,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "A voice came to him again the second time, "
+    },
+    {
+     "jesus": true,
+     "text": "“What God has cleansed, you must not call unclean.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And the voice spake unto him again the second time, "
+    },
+    {
+     "jesus": true,
+     "text": "What God hath cleansed, that call not thou common. "
+    }
+   ],
+   "asv": "And a voice [came] unto him again the second time, What God hath cleansed, make not thou common.",
+   "bsb": "The voice spoke to him a second time: “Do not call anything impure that God has made clean.”",
+   "dra": "And the voice spoke to him again the second time: That which God hath cleansed, do not thou call common.",
+   "darby": "And [there was] a voice again the second time to him, What God has cleansed, do not *thou* make common.",
+   "bbe": "And the voice came to him a second time, What God has made clean, do not you make common.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "Again he was aware of a voice which said – "
+    },
+    {
+     "jesus": true,
+     "text": "“What God has pronounced clean, do not regard as defiled.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Καὶ φωνὴ πάλιν ἐκ δευτέρου πρὸς αὐτόν, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἃ ὁ θεὸς ἐκαθάρισεν, σὺ μὴ κοίνου. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "καὶ φωνὴ πάλιν ἐκ δευτέρου πρὸς αὐτόν· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἃ ὁ θεὸς ἐκαθάρισεν σὺ μὴ κοίνου. "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "ויהי עוד קול אליו פעם שנית לאמר את אשר טהר האלהים אתה אל תטמאנו׃"
+  },
+  "syriac": "ܘܬܘܒ ܕܬܪܬܝܢ ܙܒܢܝܢ ܩܠܐ ܗܘܐ ܠܘܬܗ ܐܝܠܝܢ ܕܐܠܗܐ ܕܟܝ ܐܢܬ ܠܐ ܬܤܝܒ ܀",
+  "latin": "Et vox iterum secundo ad eum : Quod Deus purificavit, tu commune ne dixeris.",
+  "parallels": [],
+  "cross_references": [
+   "1 Corinthians 10:25",
+   "Matthew 15:11",
+   "Titus 1:15",
+   "Mark 7:19",
+   "Romans 14:14",
+   "1 Timothy 4:3-5",
+   "Acts 10:28",
+   "Acts 11:9",
+   "Romans 14:20",
+   "Acts 15:9"
+  ],
+  "manuscripts": [
+   {
+    "id": "P45",
+    "century": "3",
+    "extent": "most"
+   },
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Clement of Alexandria (c. 200)",
+    "work": "Paedagogus",
+    "places": [
+     {
+      "ref": "2.1",
+      "words": 7
+     }
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "kind": "Who is speaking",
+    "text": "The text says only “a voice”. Peter calls the speaker “Lord”."
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+10%3A15&version=NIV",
+   "ESV": "https://www.esv.org/Acts+10:15/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+10%3A15&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 11:7",
+  "id": "ACT.11.7",
+  "book": "ACT",
+  "chapter": 11,
+  "verse": 7,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "I also heard a voice saying to me, "
+    },
+    {
+     "jesus": true,
+     "text": "‘Rise, Peter, kill and eat!’ "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And I heard a voice saying unto me, "
+    },
+    {
+     "jesus": true,
+     "text": "Arise, Peter; slay and eat. "
+    }
+   ],
+   "asv": "And I heard also a voice saying unto me, Rise, Peter; kill and eat.",
+   "bsb": "Then I heard a voice saying to me, ‘Get up, Peter, kill and eat.’",
+   "dra": "And I heard also a voice saying to me: Arise, Peter; kill and eat.",
+   "darby": "And I heard also a voice saying to me, Rise up, Peter, slay and eat.",
+   "bbe": "And a voice came to my ears saying, Come, Peter; take them for food.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "and I also heard a voice saying to me – "
+    },
+    {
+     "jesus": true,
+     "text": "‘Stand up, Peter, kill something and eat.’ "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Ἤκουσα δὲ φωνῆς λεγούσης μοι, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἀναστάς, Πέτρε, θῦσον καὶ φάγε. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "ἤκουσα δὲ καὶ φωνῆς λεγούσης μοι· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἀναστάς, Πέτρε, θῦσον καὶ φάγε. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ואשמע גם קול האמר אלי קום פטרוס זבח ואכל׃"
+  },
+  "syriac": "ܘܫܡܥܬ ܗܘܝܬ ܩܠܐ ܕܐܡܪ ܗܘܐ ܠܝ ܫܡܥܘܢ ܩܘܡ ܟܘܤ ܘܐܟܘܠ ܀",
+  "latin": "Audivi autem et vocem dicentem mihi : Surge, Petre : occide, et manduca.",
+  "parallels": [],
+  "cross_references": [],
+  "manuscripts": [
+   {
+    "id": "P45",
+    "century": "3",
+    "extent": "most"
+   },
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Origen (c. 230)",
+    "work": "Contra Celsum",
+    "places": [
+     {
+      "ref": "2.1",
+      "words": 5
+     },
+     {
+      "ref": "2.2",
+      "words": 5
+     }
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "kind": "Who is speaking",
+    "text": "The text says only “a voice”. Peter calls the speaker “Lord”."
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+11%3A7&version=NIV",
+   "ESV": "https://www.esv.org/Acts+11:7/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+11%3A7&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 11:9",
+  "id": "ACT.11.9",
+  "book": "ACT",
+  "chapter": 11,
+  "verse": 9,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "But a voice answered me the second time out of heaven, "
+    },
+    {
+     "jesus": true,
+     "text": "‘What God has cleansed, don’t you call unclean.’ "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "But the voice answered me again from heaven, "
+    },
+    {
+     "jesus": true,
+     "text": "What God hath cleansed, that call not thou common. "
+    }
+   ],
+   "asv": "But a voice answered the second time out of heaven, What God hath cleansed, make not thou common.",
+   "bsb": "But the voice spoke from heaven a second time, ‘Do not call anything impure that God has made clean.’",
+   "dra": "And the voice answered again from heaven: What God hath made clean, do not thou call common.",
+   "darby": "And a voice answered the second time out of heaven, What God has cleansed, do not *thou* make common.",
+   "bbe": "But the voice, coming a second time from heaven, said, What God has made clean, do not you make common.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "Then a second time there came a voice from the heavens. "
+    },
+    {
+     "jesus": true,
+     "text": "‘What God has pronounced clean’,"
+    },
+    {
+     "jesus": false,
+     "text": " it said, "
+    },
+    {
+     "jesus": true,
+     "text": "‘you must not call defiled.’ "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Ἀπεκρίθη δέ μοι φωνὴ ἐκ δευτέρου ἐκ τοῦ οὐρανοῦ, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἃ ὁ θεὸς ἐκαθάρισεν, σὺ μὴ κοίνου. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "ἀπεκρίθη δὲ φωνὴ ἐκ δευτέρου ἐκ τοῦ οὐρανοῦ· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἃ ὁ θεὸς ἐκαθάρισεν σὺ μὴ κοίνου. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ויענני הקול שנית מן השמים ויאמר את אשר טהר האלהים אתה אל תטמאנו׃"
+  },
+  "syriac": "ܘܬܘܒ ܩܠܐ ܐܡܪ ܠܝ ܡܢ ܫܡܝܐ ܕܡܕܡ ܕܐܠܗܐ ܕܟܝ ܐܢܬ ܠܐ ܬܤܝܒ ܀",
+  "latin": "Respondit autem vox secundo de cælo : Quæ Deus mundavit, tu ne commune dixeris.",
+  "parallels": [],
+  "cross_references": [
+   "Acts 15:9",
+   "Hebrews 9:13-14",
+   "Acts 10:34-35",
+   "Acts 10:28",
+   "Acts 10:15",
+   "1 Timothy 4:5"
+  ],
+  "manuscripts": [
+   {
+    "id": "P45",
+    "century": "3",
+    "extent": "most"
+   },
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "most"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Clement of Alexandria (c. 200)",
+    "work": "Paedagogus",
+    "places": [
+     {
+      "ref": "2.1",
+      "words": 7
+     }
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "kind": "Who is speaking",
+    "text": "The text says only “a voice”. Peter calls the speaker “Lord”."
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+11%3A9&version=NIV",
+   "ESV": "https://www.esv.org/Acts+11:9/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+11%3A9&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 11:16",
+  "id": "ACT.11.16",
+  "book": "ACT",
+  "chapter": 11,
+  "verse": 16,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "I remembered the word of the Lord, how he said, "
+    },
+    {
+     "jesus": true,
+     "text": "‘John indeed baptized in water, but you will be baptized in the Holy Spirit.’ "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "Then remembered I the word of the Lord, how that he said, "
+    },
+    {
+     "jesus": true,
+     "text": "John indeed baptized with water; but ye shall be baptized with the Holy Ghost. "
+    }
+   ],
+   "asv": "And I remembered the word of the Lord, how he said, John indeed baptized with water; but ye shall be baptized in the Holy Spirit.",
+   "bsb": "Then I remembered the word of the Lord, as He used to say, ‘John baptized with water, but you will be baptized with the Holy Spirit.’",
+   "dra": "And I remembered the word of the Lord, how that he said: John indeed baptized with water, but you shall be baptized with the Holy Ghost.",
+   "darby": "And I remembered the word of the Lord, how he said, John baptised with water, but *ye* shall be baptised with [the] Holy Spirit.",
+   "bbe": "And the words of the Lord came into my mind, how he said, The baptism of John was with water, but you will have baptism with the Holy Spirit.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "and I recalled the saying of the Master – "
+    },
+    {
+     "jesus": true,
+     "text": "‘John baptized with water, but you will be baptized with the Holy Spirit.’ "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Ἐμνήσθην δὲ τοῦ ῥήματος κυρίου, ὡς ἔλεγεν, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἰωάννης μὲν ἐβάπτισεν ὕδατι, ὑμεῖς δὲ βαπτισθήσεσθε ἐν πνεύματι ἁγίῳ. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "ἐμνήσθην δὲ τοῦ ῥήματος τοῦ κυρίου ὡς ἔλεγεν· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἰωάννης μὲν ἐβάπτισεν ὕδατι, ὑμεῖς δὲ βαπτισθήσεσθε ἐν πνεύματι ἁγίῳ. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ואזכר את דבר האדון אשר אמר יוחנן הטביל במים ואתם תטבלו ברוח הקדש׃"
+  },
+  "syriac": "ܘܐܬܕܟܪܬ ܡܠܬܗ ܕܡܪܢ ܕܐܡܪ ܗܘܐ ܕܝܘܚܢܢ ܐܥܡܕ ܒܡܝܐ ܐܢܬܘܢ ܕܝܢ ܬܥܡܕܘܢ ܒܪܘܚܐ ܕܩܘܕܫܐ ܀",
+  "latin": "Recordatus sum autem verbi Domini, sicut dicebat : Joannes quidem baptizavit aqua, vos autem baptizabimini Spiritu Sancto.",
+  "parallels": [
+   "Matthew 3:11",
+   "Mark 1:8",
+   "Luke 3:16",
+   "Luke 24:8"
+  ],
+  "cross_references": [
+   "Acts 1:5",
+   "Mark 1:8",
+   "Proverbs 1:23",
+   "Matthew 3:11",
+   "Luke 3:16",
+   "John 14:26",
+   "John 16:4",
+   "John 1:33",
+   "John 1:26",
+   "Joel 3:18"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "notes": [
+   {
+    "kind": "Repeated by someone else",
+    "text": "Peter remembering Jesus' words."
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+11%3A16&version=NIV",
+   "ESV": "https://www.esv.org/Acts+11:16/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+11%3A16&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 18:9",
+  "id": "ACT.18.9",
+  "book": "ACT",
+  "chapter": 18,
+  "verse": 9,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "The Lord said to Paul in the night by a vision, "
+    },
+    {
+     "jesus": true,
+     "text": "“Don’t be afraid, but speak and don’t be silent; "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "Then spake the Lord to Paul in the night by a vision, "
+    },
+    {
+     "jesus": true,
+     "text": "Be not afraid, but speak, and hold not thy peace: "
+    }
+   ],
+   "asv": "And the Lord said unto Paul in the night by a vision, Be not afraid, but speak and hold not thy peace:",
+   "bsb": "One night the Lord spoke to Paul in a vision: “Do not be afraid; keep on speaking; do not be silent.",
+   "dra": "And the Lord said to Paul in the nights, by a vision: Do not fear, but speak; and hold not thy peace,",
+   "darby": "And the Lord said by vision in [the] night to Paul, Fear not, but speak and be not silent;",
+   "bbe": "And the Lord said to Paul in the night, in a vision, Have no fear and go on preaching:",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "One night the Lord said to Paul, in a vision, "
+    },
+    {
+     "jesus": true,
+     "text": "“Have no fear, but continue to speak, and refuse to be silenced; "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Εἶπεν δὲ ὁ κύριος δι’ ὁράματος ἐν νυκτὶ τῷ Παύλῳ, "
+    },
+    {
+     "jesus": true,
+     "text": "Μὴ φοβοῦ, ἀλλὰ λάλει καὶ μὴ σιωπήσῃς· "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "εἶπεν δὲ ὁ κύριος ἐν νυκτὶ διʼ ὁράματος τῷ Παύλῳ· "
+    },
+    {
+     "jesus": true,
+     "text": "Μὴ φοβοῦ, ἀλλὰ λάλει καὶ μὴ σιωπήσῃς, "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ודבר האדון היה אל פולוס במחזה בלילה לאמר אל תירא כי אם דבר ואל תחשה׃"
+  },
+  "syriac": "ܘܐܡܪ ܡܪܝܐ ܒܚܙܘܐ ܠܦܘܠܘܤ ܠܐ ܬܕܚܠ ܐܠܐ ܡܠܠ ܘܠܐ ܬܫܬܘܩ ܀",
+  "latin": "Dixit autem Dominus nocte per visionem Paulo : Noli timere, sed loquere, et ne taceas :",
+  "parallels": [],
+  "cross_references": [
+   "Acts 23:11",
+   "Ezekiel 2:6-8",
+   "Ephesians 6:19-20",
+   "Acts 27:23-25",
+   "Acts 16:9",
+   "2 Corinthians 12:1-3",
+   "Micah 3:8",
+   "Jeremiah 1:17",
+   "1 Thessalonians 2:2",
+   "Jonah 3:2"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "most"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+18%3A9&version=NIV",
+   "ESV": "https://www.esv.org/Acts+18:9/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+18%3A9&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 18:10",
+  "id": "ACT.18.10",
+  "book": "ACT",
+  "chapter": 18,
+  "verse": 10,
+  "all_jesus": true,
+  "english": {
+   "web": [
+    {
+     "jesus": true,
+     "text": "for I am with you, and no one will attack you to harm you, for I have many people in this city.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": true,
+     "text": "For I am with thee, and no man shall set on thee to hurt thee: for I have much people in this city. "
+    }
+   ],
+   "asv": "for I am with thee, and no man shall set on thee to harm thee: for I have much people in this city.",
+   "bsb": "For I am with you and no one will lay a hand on you, because I have many people in this city.”",
+   "dra": "Because I am with thee: and no man shall set upon thee, to hurt thee; for I have much people in this city.",
+   "darby": "because *I* am with thee, and no one shall set upon thee to injure thee; because I have much people in this city.",
+   "bbe": "For I am with you, and no one will make an attack on you to do you damage: for I have a number of people in this town.",
+   "oeb": [
+    {
+     "jesus": true,
+     "text": "for I am with you, and no one will do you harm, for I have many people in this city.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": true,
+     "text": "διότι ἐγώ εἰμι μετὰ σοῦ, καὶ οὐδεὶς ἐπιθήσεταί σοι τοῦ κακῶσαί σε· διότι λαός ἐστίν μοι πολὺς ἐν τῇ πόλει ταύτῃ. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": true,
+     "text": "διότι ἐγώ εἰμι μετὰ σοῦ καὶ οὐδεὶς ἐπιθήσεταί σοι τοῦ κακῶσαί σε, διότι λαός ἐστί μοι πολὺς ἐν τῇ πόλει ταύτῃ. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "כי עמך אנכי ואיש אל יגע בך להרע לך כי גוי גדול לי בעיר הזאת׃"
+  },
+  "syriac": "ܡܛܠ ܕܐܢܐ ܥܡܟ ܐܢܐ ܘܐܢܫ ܠܐ ܡܫܟܚ ܠܡܗܪܘܬܟ ܘܥܡܐ ܤܓܝܐܐ ܐܝܬ ܠܝ ܒܡܕܝܢܬܐ ܗܕܐ ܀",
+  "latin": "propter quod ego sum tecum, et nemo apponetur tibi ut noceat te : quoniam populus est mihi multus in hac civitate.",
+  "parallels": [],
+  "cross_references": [
+   "2 Corinthians 12:9",
+   "Matthew 28:20",
+   "Isaiah 41:10",
+   "Exodus 4:12",
+   "Romans 8:31",
+   "John 10:16",
+   "Jeremiah 15:20-21",
+   "2 Timothy 4:22",
+   "Isaiah 54:17",
+   "Romans 10:20-21"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+18%3A10&version=NIV",
+   "ESV": "https://www.esv.org/Acts+18:10/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+18%3A10&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 20:35",
+  "id": "ACT.20.35",
+  "book": "ACT",
+  "chapter": 20,
+  "verse": 35,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "In all things I gave you an example, that so laboring you ought to help the weak, and to remember the words of the Lord Jesus, that he himself said, "
+    },
+    {
+     "jesus": true,
+     "text": "‘It is more blessed to give than to receive.’"
+    },
+    {
+     "jesus": false,
+     "text": "” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "I have shewed you all things, how that so labouring ye ought to support the weak, and to remember the words of the Lord Jesus, how he said, "
+    },
+    {
+     "jesus": true,
+     "text": "It is more blessed to give than to receive."
+    }
+   ],
+   "asv": "In all things I gave you an example, that so laboring ye ought to help the weak, and to remember the words of the Lord Jesus, that he himself said, It is more blessed to give than to receive.",
+   "bsb": "In everything, I showed you that by this kind of hard work we must help the weak, remembering the words of the Lord Jesus Himself: ‘It is more blessed to give than to receive.’”",
+   "dra": "I have shewed you all things, how that so labouring you ought to support the weak, and to remember the word of the Lord Jesus, how he said: It is a more blessed thing to give, rather than to receive.",
+   "darby": "I have shewed you all things, that thus labouring [we] ought to come in aid of the weak, and to remember the words of the Lord Jesus, that he himself said, It is more blessed to give than to receive.",
+   "bbe": "In all things I was an example to you of how, in your lives, you are to give help to the feeble, and keep in memory the words of the Lord Jesus, how he himself said, There is a greater blessing in giving than in getting.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "I left nothing undone to show you that, laboring as I labored, you ought to help the weak, and to remember the words of the Lord Jesus, how he said himself – "
+    },
+    {
+     "jesus": true,
+     "text": "‘It is more blessed to give than to receive.’” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Πάντα ὑπέδειξα ὑμῖν, ὅτι οὕτως κοπιῶντας δεῖ ἀντιλαμβάνεσθαι τῶν ἀσθενούντων, μνημονεύειν τε τῶν λόγων τοῦ κυρίου Ἰησοῦ, ὅτι αὐτὸς εἶπεν, "
+    },
+    {
+     "jesus": true,
+     "text": "Μακάριόν ἐστιν μᾶλλον διδόναι ἢ λαμβάνειν. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "πάντα ὑπέδειξα ὑμῖν ὅτι οὕτως κοπιῶντας δεῖ ἀντιλαμβάνεσθαι τῶν ἀσθενούντων, μνημονεύειν τε τῶν λόγων τοῦ κυρίου Ἰησοῦ ὅτι αὐτὸς εἶπεν "
+    },
+    {
+     "jesus": true,
+     "text": "Μακάριόν ἐστιν μᾶλλον διδόναι ἢ λαμβάνειν. "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "ובכל הראיתי אתכם כי כן עלינו לעמל ולתמך את החלשים ולזכר את דברי האדון ישוע כי הוא אמר טוב אשר תתן משתקח׃"
+  },
+  "syriac": "ܘܟܠܡܕܡ ܚܘܝܬܟܘܢ ܕܗܟܢܐ ܘܠܐ ܠܡܠܐܐ ܘܠܡܐܨܦ ܕܐܝܠܝܢ ܕܟܪܝܗܝܢ ܘܠܡܥܗܕܘ ܡܠܘܗܝ ܕܡܪܢ ܝܫܘܥ ܡܛܠ ܕܗܘ ܐܡܪ ܕܛܘܒܘܗܝ ܠܐܝܢܐ ܕܝܗܒ ܝܬܝܪ ܡܢ ܐܝܢܐ ܕܢܤܒ ܀",
+  "latin": "Omnia ostendi vobis, quoniam sic laborantes, oportet suscipere infirmos ac meminisse verbi Domini Jesu : quoniam ipse dixit : Beatius est magis dare, quam accipere.",
+  "parallels": [],
+  "cross_references": [
+   "Hebrews 13:16",
+   "2 Corinthians 9:6-12",
+   "Proverbs 19:17",
+   "Luke 14:12-14",
+   "Matthew 10:8",
+   "2 Corinthians 8:9",
+   "Isaiah 58:7-12",
+   "1 Thessalonians 5:14",
+   "Matthew 25:34-40",
+   "Romans 15:1"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "notes": [
+   {
+    "kind": "Repeated by someone else",
+    "text": "Paul quoting a saying of Jesus that is not in the four Gospels."
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+20%3A35&version=NIV",
+   "ESV": "https://www.esv.org/Acts+20:35/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+20%3A35&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 22:7",
+  "id": "ACT.22.7",
+  "book": "ACT",
+  "chapter": 22,
+  "verse": 7,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "I fell to the ground, and heard a voice saying to me, "
+    },
+    {
+     "jesus": true,
+     "text": "‘Saul, Saul, why are you persecuting me?’ "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And I fell unto the ground, and heard a voice saying unto me, "
+    },
+    {
+     "jesus": true,
+     "text": "Saul, Saul, why persecutest thou me?"
+    }
+   ],
+   "asv": "And I fell unto the ground, and heard a voice saying unto me, Saul, Saul, why persecutest thou me?",
+   "bsb": "I fell to the ground and heard a voice say to me, ‘Saul, Saul, why do you persecute Me?’",
+   "dra": "And falling on the ground, I heard a voice saying to me: Saul, Saul, why persecutest thou me?",
+   "darby": "And I fell to the ground, and heard a voice saying to me, Saul, Saul, why persecutest thou me?",
+   "bbe": "And when I went down on the earth, a voice came to my ears saying to me, Saul, Saul, why are you attacking me so cruelly?",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "I fell to the ground, and heard a voice saying to me "
+    },
+    {
+     "jesus": true,
+     "text": "‘Saul, Saul, why are you persecuting me?’ "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Ἔπεσά τε εἰς τὸ ἔδαφος, καὶ ἤκουσα φωνῆς λεγούσης μοι, "
+    },
+    {
+     "jesus": true,
+     "text": "Σαούλ, Σαούλ, τί με διώκεις; "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "ἔπεσά τε εἰς τὸ ἔδαφος καὶ ἤκουσα φωνῆς λεγούσης μοι· "
+    },
+    {
+     "jesus": true,
+     "text": "Σαοὺλ Σαούλ, τί με διώκεις; "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "ואפל ארצה ואשמע קול מדבר אלי שאול שאול למה תרדפני׃"
+  },
+  "syriac": "ܘܢܦܠܬ ܥܠ ܐܪܥܐ ܘܫܡܥܬ ܩܠܐ ܕܐܡܪ ܗܘܐ ܠܝ ܫܐܘܠ ܫܐܘܠ ܡܢܐ ܪܕܦ ܐܢܬ ܠܝ ܀",
+  "latin": "et decidens in terram, audivi vocem dicentem mihi : Saule, Saule, quid me persequeris ?",
+  "parallels": [],
+  "cross_references": [
+   "Jeremiah 2:9",
+   "Matthew 25:45",
+   "Jeremiah 2:5",
+   "Isaiah 43:22-26",
+   "Genesis 3:9",
+   "Genesis 22:11",
+   "Genesis 22:1",
+   "Genesis 16:8",
+   "Exodus 3:4",
+   "1 Timothy 1:13"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Origen (c. 230)",
+    "work": "Commentarii In Evangelium Joannis",
+    "places": [
+     {
+      "ref": "1.71",
+      "words": 5
+     }
+    ]
+   },
+   {
+    "author": "Origen (c. 230)",
+    "work": "Commentarii in evangelium Joannis (lib. 19, 20, 28, 32)",
+    "places": [
+     {
+      "ref": "20.17.136",
+      "words": 5
+     }
+    ]
+   },
+   {
+    "author": "Epiphanius (c. 377)",
+    "work": "Ancoratus",
+    "places": [
+     {
+      "ref": "11.4",
+      "words": 5
+     }
+    ]
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+22%3A7&version=NIV",
+   "ESV": "https://www.esv.org/Acts+22:7/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+22%3A7&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 22:8",
+  "id": "ACT.22.8",
+  "book": "ACT",
+  "chapter": 22,
+  "verse": 8,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "I answered, ‘Who are you, Lord?’ He said to me, "
+    },
+    {
+     "jesus": true,
+     "text": "‘I am Jesus of Nazareth, whom you persecute.’ "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And I answered, Who art thou, Lord? And he said unto me, "
+    },
+    {
+     "jesus": true,
+     "text": "I am Jesus of Nazareth, whom thou persecutest. "
+    }
+   ],
+   "asv": "And I answered, Who art thou, Lord? And he said unto me, I am Jesus of Nazareth, whom thou persecutest.",
+   "bsb": "‘Who are You, Lord?’ I asked. ‘I am Jesus of Nazareth, whom you are persecuting,’ He replied.",
+   "dra": "And I answered: Who art thou, Lord? And he said to me: I am Jesus of Nazareth, whom thou persecutest.",
+   "darby": "And *I* answered, Who art thou, Lord? And he said to me, *I* am Jesus the Nazaraean, whom *thou* persecutest.",
+   "bbe": "And I, answering, said, Who are you; Lord? And he said to me, I am Jesus of Nazareth, whom you are attacking.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "‘Who are you, Lord?’ I replied. Then the voice said "
+    },
+    {
+     "jesus": true,
+     "text": "‘I am Jesus of Nazareth whom you are persecuting.’ "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Ἐγὼ δὲ ἀπεκρίθην, Τίς εἶ, κύριε; Εἶπέν τε πρός με, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἐγώ εἰμι Ἰησοῦς ὁ Ναζωραῖος ὃν σὺ διώκεις. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "ἐγὼ δὲ ἀπεκρίθην· Τίς εἶ, κύριε; εἶπέν τε πρὸς ἐμέ· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἐγώ εἰμι Ἰησοῦς ὁ Ναζωραῖος ὃν σὺ διώκεις. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ואען ואמר מי אתה אדני ויאמר אלי אני ישוע הנצרי אשר אתה רדפו׃"
+  },
+  "syriac": "ܐܢܐ ܕܝܢ ܥܢܝܬ ܘܐܡܪܬ ܡܢ ܐܢܬ ܡܪܝ ܘܗܘ ܐܡܪ ܠܝ ܐܢܐ ܗܘ ܝܫܘܥ ܢܨܪܝܐ ܕܐܢܬ ܪܕܦ ܐܢܬ ܀",
+  "latin": "Ego autem respondi : Quis es, domine ? Dixitque ad me : Ego sum Jesus Nazarenus, quem tu persequeris.",
+  "parallels": [],
+  "cross_references": [
+   "Acts 26:9",
+   "1 Samuel 8:7",
+   "Zechariah 2:8",
+   "Matthew 25:45",
+   "Matthew 2:23",
+   "Matthew 10:40-42",
+   "Exodus 16:7-8",
+   "Acts 6:14",
+   "Acts 4:10",
+   "Acts 3:6"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+22%3A8&version=NIV",
+   "ESV": "https://www.esv.org/Acts+22:8/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+22%3A8&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 22:10",
+  "id": "ACT.22.10",
+  "book": "ACT",
+  "chapter": 22,
+  "verse": 10,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "I said, ‘What shall I do, Lord?’ The Lord said to me, "
+    },
+    {
+     "jesus": true,
+     "text": "‘Arise, and go into Damascus. There you will be told about all things which are appointed for you to do.’ "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And I said, What shall I do, Lord? And the Lord said unto me, "
+    },
+    {
+     "jesus": true,
+     "text": "Arise, and go into Damascus; and there it shall be told thee of all things which are appointed for thee to do. "
+    }
+   ],
+   "asv": "And I said, What shall I do, Lord? And the Lord said unto me, Arise, and go into Damascus; and there it shall be told thee of all things which are appointed for thee to do.",
+   "bsb": "Then I asked, ‘What should I do, Lord?’ ‘Get up and go into Damascus,’ He told me. ‘There you will be told all that you have been appointed to do.’",
+   "dra": "And I said: What shall I do, Lord? And the Lord said to me: Arise, and go to Damascus; and there it shall be told thee of all things that thou must do.",
+   "darby": "And I said, What shall I do, Lord? And the Lord said to me, Rise up, and go to Damascus, and there it shall be told thee of all things which it is appointed thee to do.",
+   "bbe": "And I said, What have I to do, Lord? And the Lord said to me, Get up, and go into Damascus; and it will be made clear to you what you have to do.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "Then I said ‘What am I to do, Lord?’ "
+    },
+    {
+     "jesus": true,
+     "text": "‘Get up and go into Damascus,’"
+    },
+    {
+     "jesus": false,
+     "text": " The Lord said to me, "
+    },
+    {
+     "jesus": true,
+     "text": "‘and there you will be told all that you have been appointed to do.’ "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Εἶπον δέ, Τί ποιήσω, κύριε; Ὁ δὲ κύριος εἶπεν πρός με, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἀναστὰς πορεύου εἰς Δαμασκόν· κἀκεῖ σοι λαληθήσεται περὶ πάντων ὧν τέτακταί σοι ποιῆσαι. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "εἶπον δέ· Τί ποιήσω, κύριε; ὁ δὲ κύριος εἶπεν πρός με· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἀναστὰς πορεύου εἰς Δαμασκόν, κἀκεῖ σοι λαληθήσεται περὶ πάντων ὧν τέτακταί σοι ποιῆσαι. "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "ואמר מה אעשה אדני ויאמר אלי האדון קום לך אל דמשק ושם יאמר לך את כל אשר צוית לעשות׃"
+  },
+  "syriac": "ܘܐܡܪܬ ܡܢܐ ܐܥܒܕ ܡܪܝ ܘܡܪܢ ܐܡܪ ܠܝ ܩܘܡ ܙܠ ܠܕܪܡܤܘܩ ܘܬܡܢ ܢܬܡܠܠ ܥܡܟ ܥܠ ܟܠ ܡܕܡ ܕܡܬܦܩܕ ܠܟ ܕܬܥܒܕ ܀",
+  "latin": "Et dixi : Quid faciam, domine ? Dominus autem dixit ad me : Surgens vade Damascum : et ibi tibi dicetur de omnibus quæ te oporteat facere.",
+  "parallels": [],
+  "cross_references": [
+   "Acts 16:30",
+   "Acts 26:16-18",
+   "Acts 22:12-16",
+   "Acts 2:37",
+   "Psalm 25:8-9",
+   "Psalm 143:8-10",
+   "Acts 9:6",
+   "Acts 10:33"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "most"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+22%3A10&version=NIV",
+   "ESV": "https://www.esv.org/Acts+22:10/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+22%3A10&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 22:18",
+  "id": "ACT.22.18",
+  "book": "ACT",
+  "chapter": 22,
+  "verse": 18,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "and saw him saying to me, "
+    },
+    {
+     "jesus": true,
+     "text": "‘Hurry and get out of Jerusalem quickly, because they will not receive testimony concerning me from you.’ "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And saw him saying unto me, "
+    },
+    {
+     "jesus": true,
+     "text": "Make haste, and get thee quickly out of Jerusalem: for they will not receive thy testimony concerning me. "
+    }
+   ],
+   "asv": "and saw him saying unto me, Make haste, and get thee quickly out of Jerusalem; because they will not receive of thee testimony concerning me.",
+   "bsb": "and saw the Lord saying to me, ‘Hurry! Leave Jerusalem quickly, because the people here will not accept your testimony about Me.’",
+   "dra": "And saw him saying unto me: Make haste, and get thee quickly out of Jerusalem; because they will not receive thy testimony concerning me.",
+   "darby": "and saw him saying to me, Make haste and go quickly out of Jerusalem, for they will not receive thy testimony concerning me.",
+   "bbe": "And I saw him saying to me, Go out of Jerusalem straight away because they will not give hearing to your witness about me.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "and saw Jesus saying to me "
+    },
+    {
+     "jesus": true,
+     "text": "‘Make haste and leave Jerusalem at once, because they will not accept your testimony about me.’ "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "καὶ ἰδεῖν αὐτὸν λέγοντά μοι, "
+    },
+    {
+     "jesus": true,
+     "text": "Σπεῦσον καὶ ἔξελθε ἐν τάχει ἐξ Ἱερουσαλήμ· διότι οὐ παραδέξονταί σου τὴν μαρτυρίαν περὶ ἐμοῦ. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "καὶ ἰδεῖν αὐτὸν λέγοντά μοι· "
+    },
+    {
+     "jesus": true,
+     "text": "Σπεῦσον καὶ ἔξελθε ἐν τάχει ἐξ Ἰερουσαλήμ, διότι οὐ παραδέξονταί σου μαρτυρίαν περὶ ἐμοῦ. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "וארא אותו מדבר אלי חושה צא במהרה מירושלים כי לא יקבלו את עדותך עלי׃"
+  },
+  "syriac": "ܘܚܙܝܬܗ ܒܚܙܘܐ ܟܕ ܐܡܪ ܠܝ ܐܤܬܪܗܒ ܘܦܘܩ ܠܟ ܡܢ ܐܘܪܫܠܡ ܡܛܠ ܕܠܐ ܡܩܒܠܝܢ ܤܗܕܘܬܟ ܕܥܠܝ ܀",
+  "latin": "et videre illum dicentem mihi : Festina, et exi velociter ex Jerusalem : quoniam non recipient testimonium tuum de me.",
+  "parallels": [],
+  "cross_references": [
+   "Matthew 10:23",
+   "Matthew 10:14",
+   "Luke 21:21",
+   "Ezekiel 3:6-7",
+   "Acts 9:29",
+   "Acts 3:19"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+22%3A18&version=NIV",
+   "ESV": "https://www.esv.org/Acts+22:18/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+22%3A18&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 22:21",
+  "id": "ACT.22.21",
+  "book": "ACT",
+  "chapter": 22,
+  "verse": 21,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "“He said to me, "
+    },
+    {
+     "jesus": true,
+     "text": "‘Depart, for I will send you out far from here to the Gentiles.’"
+    },
+    {
+     "jesus": false,
+     "text": "” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And he said unto me, "
+    },
+    {
+     "jesus": true,
+     "text": "Depart: for I will send thee far hence unto the Gentiles. "
+    }
+   ],
+   "asv": "And he said unto me, Depart: for I will send thee forth far hence unto the Gentiles.",
+   "bsb": "Then He said to me, ‘Go! I will send you far away to the Gentiles.’”",
+   "dra": "And he said to me: Go, for unto the Gentiles afar off, will I send thee.",
+   "darby": "And he said to me, Go, for *I* will send thee to the nations afar off.",
+   "bbe": "And he said to me, Go, for I will send you far away to the Gentiles.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "But Jesus said to me "
+    },
+    {
+     "jesus": true,
+     "text": "‘Go; for I will send you to the Gentiles far away’.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Καὶ εἶπεν πρός με, "
+    },
+    {
+     "jesus": true,
+     "text": "Πορεύου, ὅτι ἐγὼ εἰς ἔθνη μακρὰν ἐξαποστελῶ σε. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "καὶ εἶπεν πρός με· "
+    },
+    {
+     "jesus": true,
+     "text": "Πορεύου, ὅτι ἐγὼ εἰς ἔθνη μακρὰν ἐξαποστελῶ σε. "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "ויאמר אלי לך כי אני אל הגיום עד למרחוק אשלחך׃"
+  },
+  "syriac": "ܘܐܡܪ ܠܝ ܙܠ ܕܐܢܐ ܡܫܕܪ ܐܢܐ ܠܟ ܠܪܘܚܩܐ ܠܡܟܪܙܘ ܠܥܡܡܐ ܀",
+  "latin": "Et dixit ad me : Vade, quoniam ego in nationes longe mittam te.",
+  "parallels": [],
+  "cross_references": [
+   "Acts 9:15",
+   "Ephesians 3:6-8",
+   "1 Timothy 2:7",
+   "Romans 15:16",
+   "Galatians 2:7-8",
+   "Romans 11:13",
+   "Acts 13:46-47",
+   "Galatians 1:15-16",
+   "2 Timothy 1:11",
+   "Romans 16:26"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "05",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+22%3A21&version=NIV",
+   "ESV": "https://www.esv.org/Acts+22:21/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+22%3A21&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 23:11",
+  "id": "ACT.23.11",
+  "book": "ACT",
+  "chapter": 23,
+  "verse": 11,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "The following night, the Lord stood by him, and said, "
+    },
+    {
+     "jesus": true,
+     "text": "“Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And the night following the Lord stood by him, and said, "
+    },
+    {
+     "jesus": true,
+     "text": "Be of good cheer, Paul: for as thou hast testified of me in Jerusalem, so must thou bear witness also at Rome. "
+    }
+   ],
+   "asv": "And the night following the Lord stood by him, and said, Be of good cheer: for as thou hast testified concerning me at Jerusalem, so must thou bear witness also at Rome.",
+   "bsb": "The following night the Lord stood near Paul and said, “Take courage! As you have testified about Me in Jerusalem, so also you must testify in Rome.”",
+   "dra": "And the night following the Lord standing by him, said: Be constant; for as thou hast testified of me in Jerusalem, so must thou bear witness also at Rome.",
+   "darby": "But the following night the Lord stood by him, and said, Be of good courage; for as thou hast testified the things concerning me at Jerusalem, so thou must bear witness at Rome also.",
+   "bbe": "And the night after, the Lord came to his side and said, Be of good heart, for as you have been witnessing for me in Jerusalem, so will you be my witness in Rome.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "That night the Lord came and stood by Paul, and said, "
+    },
+    {
+     "jesus": true,
+     "text": "“Courage! You have borne witness for me in Jerusalem and you must bear witness in Rome also.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Τῇ δὲ ἐπιούσῃ νυκτὶ ἐπιστὰς αὐτῷ ὁ κύριος εἶπεν, "
+    },
+    {
+     "jesus": true,
+     "text": "Θάρσει Παῦλε· ὡς γὰρ διεμαρτύρω τὰ περὶ ἐμοῦ εἰς Ἱερουσαλήμ, οὕτως σε δεῖ καὶ εἰς Ῥώμην μαρτυρῆσαι. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "Τῇ δὲ ἐπιούσῃ νυκτὶ ἐπιστὰς αὐτῷ ὁ κύριος εἶπεν· "
+    },
+    {
+     "jesus": true,
+     "text": "Θάρσει, ὡς γὰρ διεμαρτύρω τὰ περὶ ἐμοῦ εἰς Ἰερουσαλὴμ οὕτω σε δεῖ καὶ εἰς Ῥώμην μαρτυρῆσαι. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ובלילה ההוא נצב עליו האדון ויאמר חזק פולוס כי כאשר העידות לי בירושלים כן העד תעיד ברומי׃"
+  },
+  "syriac": "ܘܟܕ ܗܘܐ ܠܠܝܐ ܐܬܚܙܝ ܠܗ ܡܪܢ ܠܦܘܠܘܤ ܘܐܡܪ ܠܗ ܐܬܚܝܠ ܡܛܠ ܕܐܝܟ ܕܐܤܗܕܬ ܥܠܝ ܒܐܘܪܫܠܡ ܗܟܢܐ ܥܬܝܕ ܐܢܬ ܕܐܦ ܒܪܗܘܡܐ ܬܤܗܕ ܀",
+  "latin": "Sequenti autem nocte assistens ei Dominus, ait : Constans esto : sicut enim testificatus es de me in Jerusalem, sic te oportet et Romæ testificari.",
+  "parallels": [],
+  "cross_references": [
+   "Acts 19:21",
+   "Acts 18:9",
+   "2 Timothy 4:17",
+   "Matthew 14:27",
+   "Jeremiah 15:19-21",
+   "Romans 1:15-16",
+   "Philippians 1:13",
+   "Isaiah 41:10",
+   "Psalm 46:1-2",
+   "Matthew 9:2"
+  ],
+  "manuscripts": [
+   {
+    "id": "P48",
+    "century": "3",
+    "extent": "part"
+   },
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "most"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+23%3A11&version=NIV",
+   "ESV": "https://www.esv.org/Acts+23:11/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+23%3A11&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 26:14",
+  "id": "ACT.26.14",
+  "book": "ACT",
+  "chapter": 26,
+  "verse": 14,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "When we had all fallen to the earth, I heard a voice saying to me in the Hebrew language, "
+    },
+    {
+     "jesus": true,
+     "text": "‘Saul, Saul, why are you persecuting me? It is hard for you to kick against the goads.’ "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And when we were all fallen to the earth, I heard a voice speaking unto me, and saying in the Hebrew tongue, "
+    },
+    {
+     "jesus": true,
+     "text": "Saul, Saul, why persecutest thou me? it is hard for thee to kick against the pricks. "
+    }
+   ],
+   "asv": "And when we were all fallen to the earth, I heard a voice saying unto me in the Hebrew language, Saul, Saul, why persecutest thou me? it is hard for thee to kick against the goad.",
+   "bsb": "We all fell to the ground, and I heard a voice say to me in Hebrew, ‘Saul, Saul, why do you persecute Me? It is hard for you to kick against the goads.’",
+   "dra": "And when we were all fallen down on the ground, I heard a voice speaking to me in the Hebrew tongue: Saul, Saul, why persecutest thou me? It is hard for thee to kick against the goad.",
+   "darby": "And, when we were all fallen to the ground, I heard a voice saying to me in the Hebrew tongue, Saul, Saul, why persecutest thou me? [it is] hard for thee to kick against goads.",
+   "bbe": "And when we had all gone down on the earth, a voice came to me, saying in the Hebrew language, Saul, Saul, why are you attacking me so cruelly? It is hard for you to go against the impulse which is driving you.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "We all fell to the ground, and then I heard a voice saying to me in Hebrew – "
+    },
+    {
+     "jesus": true,
+     "text": "‘Saul, Saul, why are you persecuting me? By kicking against the goad you are punishing yourself.’ "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Πάντων δὲ καταπεσόντων ἡμῶν εἰς τὴν γῆν, ἤκουσα φωνὴν λαλοῦσαν πρός με καὶ λέγουσαν τῇ Ἑβραΐδι διαλέκτῳ, "
+    },
+    {
+     "jesus": true,
+     "text": "Σαούλ, Σαούλ, τί με διώκεις; Σκληρόν σοι πρὸς κέντρα λακτίζειν. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "πάντων τε καταπεσόντων ἡμῶν εἰς τὴν γῆν ἤκουσα φωνὴν λέγουσαν πρός με τῇ Ἑβραΐδι διαλέκτῳ· "
+    },
+    {
+     "jesus": true,
+     "text": "Σαοὺλ Σαούλ, τί με διώκεις; σκληρόν σοι πρὸς κέντρα λακτίζειν. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ונפל כלנו ארצה ואשמע קול מדבר אלי בלשון עברית לאמר שאול שאול למה תרדפני קשה לך לבעט בדרבנות׃"
+  },
+  "syriac": "ܘܢܦܠܢ ܟܠܢ ܥܠ ܐܪܥܐ ܘܫܡܥܬ ܩܠܐ ܟܕ ܐܡܪ ܠܝ ܥܒܪܐܝܬ ܫܐܘܠ ܫܐܘܠ ܡܢܐ ܪܕܦ ܐܢܬ ܠܝ ܩܫܐ ܗܘ ܠܟ ܠܡܒܥܛܘ ܠܥܘܩܤܐ ܀",
+  "latin": "Omnesque nos cum decidissemus in terram, audivi vocem loquentem mihi hebraica lingua : Saule, Saule, quid me persequeris ? durum est tibi contra stimulum calcitrare.",
+  "parallels": [],
+  "cross_references": [
+   "Acts 21:40",
+   "Acts 9:7",
+   "Acts 22:2",
+   "Acts 9:4-5",
+   "Acts 22:7-9",
+   "1 Corinthians 10:22"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "most"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Origen (c. 230)",
+    "work": "Commentarii In Evangelium Joannis",
+    "places": [
+     {
+      "ref": "1.71",
+      "words": 5
+     }
+    ]
+   },
+   {
+    "author": "Origen (c. 230)",
+    "work": "Commentarii in evangelium Joannis (lib. 19, 20, 28, 32)",
+    "places": [
+     {
+      "ref": "20.17.136",
+      "words": 5
+     }
+    ]
+   },
+   {
+    "author": "Epiphanius (c. 377)",
+    "work": "Ancoratus",
+    "places": [
+     {
+      "ref": "11.4",
+      "words": 5
+     },
+     {
+      "ref": "14.6",
+      "words": 5
+     }
+    ]
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+26%3A14&version=NIV",
+   "ESV": "https://www.esv.org/Acts+26:14/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+26%3A14&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 26:15",
+  "id": "ACT.26.15",
+  "book": "ACT",
+  "chapter": 26,
+  "verse": 15,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "“I said, ‘Who are you, Lord?’ “He said, "
+    },
+    {
+     "jesus": true,
+     "text": "‘I am Jesus, whom you are persecuting. "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And I said, Who art thou, Lord? And he said, "
+    },
+    {
+     "jesus": true,
+     "text": "I am Jesus whom thou persecutest. "
+    }
+   ],
+   "asv": "And I said, Who art thou, Lord? And the Lord said, I am Jesus whom thou persecutest.",
+   "bsb": "‘Who are You, Lord?’ I asked. ‘I am Jesus, whom you are persecuting,’ the Lord replied.",
+   "dra": "And I said: Who art thou, Lord? And the Lord answered: I am Jesus whom thou persecutest.",
+   "darby": "And I said, Who art thou, Lord? And the Lord said, *I* am Jesus whom *thou* persecutest:",
+   "bbe": "And I said, Who are you, Lord? And the Lord said, I am Jesus, whom you are attacking.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "‘Who are you, Lord?’ I asked. And the Lord said, "
+    },
+    {
+     "jesus": true,
+     "text": "‘I am Jesus, whom you are persecuting; "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Ἐγὼ δὲ εἶπον, Τίς εἶ, κύριε; Ὁ δὲ εἶπεν, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "ἐγὼ δὲ εἶπα· Τίς εἶ, κύριε; ὁ δὲ κύριος εἶπεν· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις· "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ואמר מי אתה אדני ויאמר אנכי ישוע אשר אתה רדף׃"
+  },
+  "syriac": "ܘܐܢܐ ܐܡܪܬ ܡܢ ܐܢܬ ܡܪܝ ܘܡܪܢ ܐܡܪ ܠܝ ܐܢܐ ܗܘ ܝܫܘܥ ܢܨܪܝܐ ܕܐܢܬ ܪܕܦ ܐܢܬ ܀",
+  "latin": "Ego autem dixi : Quis es, domine ? Dominus autem dixit : Ego sum Jesus, quem tu persequeris.",
+  "parallels": [],
+  "cross_references": [
+   "John 15:20-21",
+   "Matthew 25:45",
+   "Matthew 25:40",
+   "Exodus 16:8"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Origen (c. 230)",
+    "work": "Commentarii In Evangelium Joannis",
+    "places": [
+     {
+      "ref": "1.71",
+      "words": 6
+     }
+    ]
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+26%3A15&version=NIV",
+   "ESV": "https://www.esv.org/Acts+26:15/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+26%3A15&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 26:16",
+  "id": "ACT.26.16",
+  "book": "ACT",
+  "chapter": 26,
+  "verse": 16,
+  "all_jesus": true,
+  "english": {
+   "web": [
+    {
+     "jesus": true,
+     "text": "But arise, and stand on your feet, for I have appeared to you for this purpose: to appoint you a servant and a witness both of the things which you have seen, and of the things which I will reveal to you; "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": true,
+     "text": "But rise, and stand upon thy feet: for I have appeared unto thee for this purpose, to make thee a minister and a witness both of these things which thou hast seen, and of those things in the which I will appear unto thee; "
+    }
+   ],
+   "asv": "But arise, and stand upon thy feet: for to this end have I appeared unto thee, to appoint thee a minister and a witness both of the things wherein thou hast seen me, and of the things wherein I will appear unto thee;",
+   "bsb": "‘But get up and stand on your feet. For I have appeared to you to appoint you as a servant and as a witness of what you have seen from Me and what I will show you.",
+   "dra": "But rise up, and stand upon thy feet: for to this end have I appeared to thee, that I may make thee a minister, and a witness of those things which thou hast seen, and of those things wherein I will appear to thee,",
+   "darby": "but rise up and stand on thy feet; for, for this purpose have I appeared to thee, to appoint thee to be a servant and a witness both of what thou hast seen, and of what I shall appear to thee in,",
+   "bbe": "But get up on your feet: for I have come to you for this purpose, to make you a servant and a witness of the things in which you have seen me, and of those in which you will see me;",
+   "oeb": [
+    {
+     "jesus": true,
+     "text": "but get up and stand upright; for I have appeared to you in order to appoint you a servant and a witness of those revelations of me which you have already had, and of those in which I will yet appear to you, "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": true,
+     "text": "Ἀλλὰ ἀνάστηθι, καὶ στῆθι ἐπὶ τοὺς πόδας σου· εἰς τοῦτο γὰρ ὤφθην σοι, προχειρίσασθαί σε ὑπηρέτην καὶ μάρτυρα ὧν τε εἶδες ὧν τε ὀφθήσομαί σοι, "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": true,
+     "text": "ἀλλὰ ἀνάστηθι καὶ στῆθι ἐπὶ τοὺς πόδας σου· εἰς τοῦτο γὰρ ὤφθην σοι, προχειρίσασθαί σε ὑπηρέτην καὶ μάρτυρα ὧν τε εἶδές με ὧν τε ὀφθήσομαί σοι, "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "אבל קום ועמד על רגליך כי לבעבור זאת נראיתי אליך לבחר בך למשרת ולעד על אשר ראית ועל אשר אראך׃"
+  },
+  "syriac": "ܘܐܡܪ ܠܝ ܩܘܡ ܥܠ ܪܓܠܝܟ ܡܛܠ ܗܕܐ ܓܝܪ ܐܬܚܙܝܬ ܠܟ ܕܐܩܝܡܟ ܡܫܡܫܢܐ ܘܤܗܕܐ ܕܡܕܡ ܕܚܙܝܬܢܝ ܘܕܥܬܝܕ ܐܢܬ ܕܬܚܙܝܢܝ ܀",
+  "latin": "Sed exsurge, et sta super pedes tuos : ad hoc enim apparui tibi, ut constituam te ministrum, et testem eorum quæ vidisti, et eorum quibus apparebo tibi,",
+  "parallels": [],
+  "cross_references": [
+   "Acts 22:14-15",
+   "Ezekiel 2:1",
+   "Daniel 10:11",
+   "Romans 15:16",
+   "Galatians 1:12",
+   "1 Timothy 1:12",
+   "Romans 1:5",
+   "Galatians 2:2",
+   "Ephesians 3:7-8",
+   "Colossians 1:25"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+26%3A16&version=NIV",
+   "ESV": "https://www.esv.org/Acts+26:16/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+26%3A16&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 26:17",
+  "id": "ACT.26.17",
+  "book": "ACT",
+  "chapter": 26,
+  "verse": 17,
+  "all_jesus": true,
+  "english": {
+   "web": [
+    {
+     "jesus": true,
+     "text": "delivering you from the people, and from the Gentiles, to whom I send you, "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": true,
+     "text": "Delivering thee from the people, and from the Gentiles, unto whom now I send thee, "
+    }
+   ],
+   "asv": "delivering thee from the people, and from the Gentiles, unto whom I send thee,",
+   "bsb": "I will rescue you from your own people and from the Gentiles. I am sending you to them",
+   "dra": "Delivering thee from the people, and from the nations, unto which now I send thee:",
+   "darby": "taking thee out from among the people, and the nations, to whom *I* send thee,",
+   "bbe": "And I will keep you safe from the people, and from the Gentiles, to whom I send you,",
+   "oeb": [
+    {
+     "jesus": true,
+     "text": "since I am choosing you out from your own people and from the Gentiles, to whom I now send you, "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": true,
+     "text": "ἐξαιρούμενός σε ἐκ τοῦ λαοῦ καὶ τῶν ἐθνῶν, εἰς οὓς ἐγώ σε ἀποστέλλω, "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": true,
+     "text": "ἐξαιρούμενός σε ἐκ τοῦ λαοῦ καὶ ἐκ τῶν ἐθνῶν, εἰς οὓς ἐγὼ ἀποστέλλω σε "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "בהצילי אותך מן העם ומן הגוים אשר אשלחך עתה אליהם׃"
+  },
+  "syriac": "ܘܐܦܨܝܟ ܡܢ ܥܡܐ ܕܝܗܘܕܝܐ ܘܡܢ ܥܡܡܐ ܐܚܪܢܐ ܕܠܘܬܗܘܢ ܡܫܕܪ ܐܢܐ ܠܟ ܀",
+  "latin": "eripiens te de populo et gentibus, in quas nunc ego mitto te,",
+  "parallels": [],
+  "cross_references": [
+   "Acts 9:15",
+   "1 Timothy 2:7",
+   "Romans 11:13",
+   "Jeremiah 1:19",
+   "Jeremiah 1:8",
+   "Galatians 2:9",
+   "Ephesians 3:7-8",
+   "Acts 28:28",
+   "2 Timothy 4:16-17",
+   "2 Timothy 3:11"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+26%3A17&version=NIV",
+   "ESV": "https://www.esv.org/Acts+26:17/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+26%3A17&version=NASB"
+  }
+ },
+ {
+  "ref": "Acts 26:18",
+  "id": "ACT.26.18",
+  "book": "ACT",
+  "chapter": 26,
+  "verse": 18,
+  "all_jesus": true,
+  "english": {
+   "web": [
+    {
+     "jesus": true,
+     "text": "to open their eyes, that they may turn from darkness to light and from the power of Satan to God, that they may receive remission of sins and an inheritance among those who are sanctified by faith in me.’ "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": true,
+     "text": "To open their eyes, and to turn them from darkness to light, and from the power of Satan unto God, that they may receive forgiveness of sins, and inheritance among them which are sanctified by faith that is in me. "
+    }
+   ],
+   "asv": "to open their eyes, that they may turn from darkness to light and from the power of Satan unto God, that they may receive remission of sins and an inheritance among them that are sanctified by faith in me.",
+   "bsb": "to open their eyes, so that they may turn from darkness to light and from the power of Satan to God, that they may receive forgiveness of sins and an inheritance among those sanctified by faith in Me.’",
+   "dra": "To open their eyes, that they may be converted from darkness to light, and from the power of Satan to God, that they may receive forgiveness of sins, and a lot among the saints, by the faith that is in me.",
+   "darby": "to open their eyes, that they may turn from darkness to light, and from the power of Satan to God, that they may receive remission of sins and inheritance among them that are sanctified by faith in me.",
+   "bbe": "To make their eyes open, turning them from the dark to the light, and from the power of Satan to God, so that they may have forgiveness of sins and a heritage among those who are made holy by faith in me.",
+   "oeb": [
+    {
+     "jesus": true,
+     "text": "to open their eyes, and to turn them from darkness to light, and from the power of Satan to God; so that they may receive pardon for their sins, and a place among those who have become God’s people, by faith in me.’ "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": true,
+     "text": "ἀνοῖξαι ὀφθαλμοὺς αὐτῶν, τοῦ ὑποστρέψαι ἀπὸ σκότους εἰς φῶς καὶ τῆς ἐξουσίας τοῦ Σατανᾶ ἐπὶ τὸν θεόν, τοῦ λαβεῖν αὐτοὺς ἄφεσιν ἁμαρτιῶν, καὶ κλῆρον ἐν τοῖς ἡγιασμένοις πίστει τῇ εἰς ἐμέ. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": true,
+     "text": "ἀνοῖξαι ὀφθαλμοὺς αὐτῶν, τοῦ ἐπιστρέψαι ἀπὸ σκότους εἰς φῶς καὶ τῆς ἐξουσίας τοῦ Σατανᾶ ἐπὶ τὸν θεόν, τοῦ λαβεῖν αὐτοὺς ἄφεσιν ἁμαρτιῶν καὶ κλῆρον ἐν τοῖς ἡγιασμένοις πίστει τῇ εἰς ἐμέ. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "לפקח את עיניהם למען ישובו מחשך לאור ומיד השטן אל האלהים וימצאו באמונתם בי את סליחת החטאים ואת הנחלה בתוך המקדשים׃"
+  },
+  "syriac": "ܕܬܦܬܚ ܥܝܢܝܗܘܢ ܐܝܟ ܕܢܗܦܟܘܢ ܡܢ ܚܫܘܟܐ ܠܢܗܝܪܐ ܘܡܢ ܫܘܠܛܢܗ ܕܤܛܢܐ ܠܘܬ ܐܠܗܐ ܘܢܩܒܠܘܢ ܫܘܒܩܢ ܚܛܗܐ ܘܦܤܐ ܥܡ ܩܕܝܫܐ ܒܗܝܡܢܘܬܐ ܕܒܝ ܀",
+  "latin": "aperire oculos eorum, ut convertantur a tenebris ad lucem, et de potestate Satanæ ad Deum, ut accipiant remissionem peccatorum, et sortem inter sanctos, per fidem quæ est in me.",
+  "aramaic": [
+   {
+    "greek": "Σατανᾶς",
+    "script": "סטנא",
+    "read": "Satan",
+    "means": "Adversary"
+   }
+  ],
+  "parallels": [],
+  "cross_references": [
+   "1 Peter 2:9",
+   "Ephesians 1:18",
+   "Ephesians 5:8",
+   "Acts 20:32",
+   "Isaiah 42:7",
+   "2 Corinthians 4:6",
+   "John 8:12",
+   "Luke 1:79",
+   "Colossians 1:12-14",
+   "Ephesians 4:18"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Clement of Alexandria (c. 200)",
+    "work": "Stromata",
+    "places": [
+     {
+      "ref": "1.19.92",
+      "words": 15
+     }
+    ]
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=Acts+26%3A18&version=NIV",
+   "ESV": "https://www.esv.org/Acts+26:18/",
+   "NASB": "https://www.biblegateway.com/passage/?search=Acts+26%3A18&version=NASB"
+  }
+ }
+]

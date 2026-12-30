@@ -1,0 +1,274 @@
+[
+ {
+  "ref": "1 Corinthians 11:24",
+  "id": "1CO.11.24",
+  "book": "1CO",
+  "chapter": 11,
+  "verse": 24,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "When he had given thanks, he broke it, and said, "
+    },
+    {
+     "jesus": true,
+     "text": "“Take, eat. This is my body, which is broken for you. Do this in memory of me.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "And when he had given thanks, he brake it, and said, "
+    },
+    {
+     "jesus": true,
+     "text": "Take, eat: this is my body, which is broken for you: this do in remembrance of me. "
+    }
+   ],
+   "asv": "and when he had given thanks, he brake it, and said, This is my body, which is for you: this do in remembrance of me.",
+   "bsb": "and when He had given thanks, He broke it and said, “This is My body, which is for you; do this in remembrance of Me.”",
+   "dra": "And giving thanks, broke, and said: Take ye, and eat: this is my body, which shall be delivered for you: this do for the commemoration of me.",
+   "darby": "and having given thanks broke [it], and said, This is my body, which [is] for you: this do in remembrance of me.",
+   "bbe": "And when it had been broken with an act of praise, he said, This is my body which is for you: do this in memory of me.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "and, after saying the thanksgiving, broke it and said "
+    },
+    {
+     "jesus": true,
+     "text": "“This is my own body given on your behalf. Do this in memory of me.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "καὶ εὐχαριστήσας ἔκλασεν καὶ εἶπεν, "
+    },
+    {
+     "jesus": true,
+     "text": "Λάβετε, φάγετε· τοῦτό μού ἐστιν τὸ σῶμα τὸ ὑπὲρ ὑμῶν κλώμενον· τοῦτο ποιεῖτε εἰς τὴν ἐμὴν ἀνάμνησιν. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "καὶ εὐχαριστήσας ἔκλασεν καὶ εἶπεν· "
+    },
+    {
+     "jesus": true,
+     "text": "Τοῦτό μού ἐστιν τὸ σῶμα τὸ ὑπὲρ ὑμῶν· τοῦτο ποιεῖτε εἰς τὴν ἐμὴν ἀνάμνησιν. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "ויברך ויבצע ויאמר קחו אכלו זה גופי הנבצע בעדכם עשו זאת לזכרוני׃"
+  },
+  "syriac": "ܘܒܪܟ ܘܩܨܐ ܘܐܡܪ ܤܒܘ ܐܟܘܠܘ ܗܢܘ ܦܓܪܝ ܕܥܠ ܐܦܝܟܘܢ ܡܬܩܨܐ ܗܟܢܐ ܗܘܝܬܘܢ ܥܒܕܝܢ ܠܕܘܟܪܢܝ ܀",
+  "latin": "et gratias agens fregit, et dixit : Accipite, et manducate : hoc est corpus meum, quod pro vobis tradetur : hoc facite in meam commemorationem.",
+  "parallels": [
+   "Matthew 26:26",
+   "Mark 14:22",
+   "Luke 22:19"
+  ],
+  "cross_references": [
+   "John 6:53-58",
+   "1 Corinthians 11:27-28",
+   "1 Corinthians 10:3-4",
+   "Isaiah 26:8",
+   "Song of Songs 5:1",
+   "1 Corinthians 10:16-17",
+   "Proverbs 9:5",
+   "Isaiah 55:1-3",
+   "Exodus 12:14",
+   "Song of Songs 1:4"
+  ],
+  "manuscripts": [
+   {
+    "id": "P46",
+    "century": "2-3",
+    "extent": "most"
+   },
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "most"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "most"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "most"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "most"
+   }
+  ],
+  "early_quotations": [],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=1+Corinthians+11%3A24&version=NIV",
+   "ESV": "https://www.esv.org/1+Corinthians+11:24/",
+   "NASB": "https://www.biblegateway.com/passage/?search=1+Corinthians+11%3A24&version=NASB"
+  }
+ },
+ {
+  "ref": "1 Corinthians 11:25",
+  "id": "1CO.11.25",
+  "book": "1CO",
+  "chapter": 11,
+  "verse": 25,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "In the same way he also took the cup, after supper, saying, "
+    },
+    {
+     "jesus": true,
+     "text": "“This cup is the new covenant in my blood. Do this, as often as you drink, in memory of me.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "After the same manner also he took the cup, when he had supped, saying, "
+    },
+    {
+     "jesus": true,
+     "text": "This cup is the new testament in my blood: this do ye, as oft as ye drink it, in remembrance of me. "
+    }
+   ],
+   "asv": "In like manner also the cup, after supper, saying, This cup is the new covenant in my blood: this do, as often as ye drink [it], in remembrance of me.",
+   "bsb": "In the same way, after supper He took the cup, saying, “This cup is the new covenant in My blood; do this, as often as you drink it, in remembrance of Me.”",
+   "dra": "In like manner also the chalice, after he had supped, saying: This chalice is the new testament in my blood: this do ye, as often as you shall drink, for the commemoration of me.",
+   "darby": "In like manner also the cup, after having supped, saying, This cup is the new covenant in my blood: this do, as often as ye shall drink [it], in remembrance of me.",
+   "bbe": "In the same way, with the cup, after the meal, he said, This cup is the new testament in my blood: do this, whenever you take it, in memory of me.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "And in the same way with the cup, after supper, saying "
+    },
+    {
+     "jesus": true,
+     "text": "“This cup is the new covenant made by my blood. Do this, whenever you drink it, in memory of me.” "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Ὡσαύτως καὶ τὸ ποτήριον μετὰ τὸ δειπνῆσαι, λέγων, "
+    },
+    {
+     "jesus": true,
+     "text": "Τοῦτο τὸ ποτήριον ἡ καινὴ διαθήκη ἐστὶν ἐν τῷ ἐμῷ αἵματι· τοῦτο ποιεῖτε, ὁσάκις ἂν πίνητε, εἰς τὴν ἐμὴν ἀνάμνησιν. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "ὡσαύτως καὶ τὸ ποτήριον μετὰ τὸ δειπνῆσαι, λέγων· "
+    },
+    {
+     "jesus": true,
+     "text": "Τοῦτο τὸ ποτήριον ἡ καινὴ διαθήκη ἐστὶν ἐν τῷ ἐμῷ αἵματι· τοῦτο ποιεῖτε, ὁσάκις ἐὰν πίνητε, εἰς τὴν ἐμὴν ἀνάμνησιν. "
+    }
+   ],
+   "same_words": false
+  },
+  "hebrew_nt": {
+   "text": "וכן גם את הכוס אחר הסעודה ויאמר הכוס הזאת היא הברית החדשה בדמי עשו זאת לזכרוני בכל עת שתשתו׃"
+  },
+  "syriac": "ܗܟܢܐ ܡܢ ܒܬܪ ܕܐܚܫܡܘ ܐܦ ܟܤܐ ܝܗܒ ܘܐܡܪ ܗܢܐ ܟܤܐ ܐܝܬܘܗܝ ܕܝܬܩܐ ܚܕܬܐ ܒܕܡܝ ܗܟܢܐ ܗܘܝܬܘܢ ܥܒܕܝܢ ܟܠ ܐܡܬܝ ܕܫܬܝܢ ܐܢܬܘܢ ܠܕܘܟܪܢܝ ܀",
+  "latin": "Similiter et calicem, postquam cœnavit, dicens : Hic calix novum testamentum est in meo sanguine : hoc facite quotiescumque bibetis, in meam commemorationem.",
+  "old_testament": [
+   {
+    "ref": "Exodus 24:8",
+    "hebrew": [
+     {
+      "wlc": "Exod.24.8",
+      "text": "וַיִּקַּ֤ח מֹשֶׁה֙ אֶת־הַדָּ֔ם וַיִּזְרֹ֖ק עַל־הָעָ֑ם וַיֹּ֗אמֶר הִנֵּ֤ה דַֽם־הַבְּרִית֙ אֲשֶׁ֨ר כָּרַ֤ת יְהוָה֙ עִמָּכֶ֔ם עַ֥ל כָּל־הַדְּבָרִ֖ים הָאֵֽלֶּה"
+     }
+    ]
+   },
+   {
+    "ref": "Jeremiah 31:31",
+    "hebrew": [
+     {
+      "wlc": "Jer.31.31",
+      "text": "הִנֵּ֛ה יָמִ֥ים בָּאִ֖ים נְאֻם־יְהוָ֑ה וְכָרַתִּ֗י אֶת־בֵּ֧ית יִשְׂרָאֵ֛ל וְאֶת־בֵּ֥ית יְהוּדָ֖ה בְּרִ֥ית חֲדָשָֽׁה"
+     }
+    ]
+   }
+  ],
+  "parallels": [
+   "Luke 22:20"
+  ],
+  "cross_references": [
+   "Luke 22:20",
+   "Hebrews 9:15-20",
+   "Hebrews 13:20",
+   "2 Corinthians 3:6",
+   "1 Corinthians 10:16",
+   "2 Corinthians 3:14",
+   "1 Corinthians 11:27-28"
+  ],
+  "manuscripts": [
+   {
+    "id": "P46",
+    "century": "2-3",
+    "extent": "most"
+   },
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "most"
+   },
+   {
+    "id": "03",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [
+   {
+    "author": "Origen (c. 230)",
+    "work": "In Jeremiam (Homiliae 12-20)",
+    "places": [
+     {
+      "ref": "12.2",
+      "words": 5
+     }
+    ]
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=1+Corinthians+11%3A25&version=NIV",
+   "ESV": "https://www.esv.org/1+Corinthians+11:25/",
+   "NASB": "https://www.biblegateway.com/passage/?search=1+Corinthians+11%3A25&version=NASB"
+  }
+ }
+]

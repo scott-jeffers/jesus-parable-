@@ -1,0 +1,140 @@
+[
+ {
+  "ref": "1 Timothy 5:18",
+  "id": "1TI.5.18",
+  "book": "1TI",
+  "chapter": 5,
+  "verse": 18,
+  "all_jesus": false,
+  "english": {
+   "web": [
+    {
+     "jesus": false,
+     "text": "For the Scripture says, “You shall not muzzle the ox when it treads out the grain.” And, "
+    },
+    {
+     "jesus": true,
+     "text": "“The laborer is worthy of his wages.” "
+    }
+   ],
+   "kjv": [
+    {
+     "jesus": false,
+     "text": "For the scripture saith, Thou shalt not muzzle the ox that treadeth out the corn. And, "
+    },
+    {
+     "jesus": true,
+     "text": "The labourer is worthy of his reward. "
+    }
+   ],
+   "asv": "For the scripture saith, Thou shalt not muzzle the ox when he treadeth out the corn. And, The laborer is worthy of his hire.",
+   "bsb": "For the Scripture says, “Do not muzzle an ox while it is treading out the grain,” and, “The worker is worthy of his wages.”",
+   "dra": "For the scripture saith: Thou shalt not muzzle the ox that treadeth out the corn: and, The labourer is worthy of his reward.",
+   "darby": "for the scripture says, Thou shalt not muzzle an ox that treadeth out corn, and, The workman [is] worthy of his hire.",
+   "bbe": "For the Writings say, It is not right to keep the ox from taking the grain when he is crushing it. And, The worker has a right to his reward.",
+   "oeb": [
+    {
+     "jesus": false,
+     "text": "The words of scripture are – ‘You should not muzzle the ox while it is treading out the grain.’ and again – "
+    },
+    {
+     "jesus": true,
+     "text": "‘The worker is worth their wages.’ "
+    }
+   ]
+  },
+  "greek": {
+   "byzantine": [
+    {
+     "jesus": false,
+     "text": "Λέγει γὰρ ἡ γραφή, Βοῦν ἀλοῶντα οὐ φιμώσεις· καί, "
+    },
+    {
+     "jesus": true,
+     "text": "Ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ. "
+    }
+   ],
+   "sblgnt": [
+    {
+     "jesus": false,
+     "text": "λέγει γὰρ ἡ γραφή· Βοῦν ἀλοῶντα οὐ φιμώσεις, καί· "
+    },
+    {
+     "jesus": true,
+     "text": "Ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ. "
+    }
+   ],
+   "same_words": true
+  },
+  "hebrew_nt": {
+   "text": "כי הכתוב אמר לא תחסם שור בדישו ועוד נאמר הפעל שוה בשכרו׃"
+  },
+  "syriac": "ܐܡܪ ܓܝܪ ܟܬܒܐ ܕܠܐ ܬܒܠܘܡ ܬܘܪܐ ܒܕܪܟܬܐ ܘܫܘܐ ܗܘ ܦܥܠܐ ܐܓܪܗ ܀",
+  "latin": "Dicit enim Scriptura : Non alligabis os bovi trituranti. Et : Dignus est operarius mercede sua.",
+  "old_testament": [
+   {
+    "ref": "Deuteronomy 25:4",
+    "hebrew": [
+     {
+      "wlc": "Deut.25.4",
+      "text": "לֹא־תַחְסֹ֥ם שׁ֖וֹר בְּדִישֽׁוֹ"
+     }
+    ]
+   },
+   {
+    "ref": "Leviticus 19:13",
+    "hebrew": [
+     {
+      "wlc": "Lev.19.13",
+      "text": "לֹֽא־תַעֲשֹׁ֥ק אֶת־רֵֽעֲךָ֖ וְלֹ֣א תִגְזֹ֑ל לֹֽא־תָלִ֞ין פְּעֻלַּ֥ת שָׂכִ֛יר אִתְּךָ֖ עַד־בֹּֽקֶר"
+     }
+    ]
+   }
+  ],
+  "parallels": [
+   "Luke 10:7",
+   "1 Corinthians 9:9"
+  ],
+  "cross_references": [
+   "Deuteronomy 25:4",
+   "1 Corinthians 9:14",
+   "1 Corinthians 9:7-10",
+   "Luke 10:7",
+   "Matthew 10:10",
+   "Deuteronomy 24:14-15",
+   "Leviticus 19:13",
+   "James 4:5",
+   "Romans 9:17",
+   "Romans 10:11"
+  ],
+  "manuscripts": [
+   {
+    "id": "01",
+    "century": "4",
+    "extent": "whole"
+   },
+   {
+    "id": "02",
+    "century": "5",
+    "extent": "whole"
+   },
+   {
+    "id": "04",
+    "century": "5",
+    "extent": "whole"
+   }
+  ],
+  "early_quotations": [],
+  "notes": [
+   {
+    "kind": "Repeated by someone else",
+    "text": "The writer quotes as “Scripture” a saying that stands word for word in Luke 10:7."
+   }
+  ],
+  "links": {
+   "NIV": "https://www.biblegateway.com/passage/?search=1+Timothy+5%3A18&version=NIV",
+   "ESV": "https://www.esv.org/1+Timothy+5:18/",
+   "NASB": "https://www.biblegateway.com/passage/?search=1+Timothy+5%3A18&version=NASB"
+  }
+ }
+]

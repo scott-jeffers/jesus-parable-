@@ -1,0 +1,59 @@
+{
+ "manuscript_names": {"01":"Codex Sinaiticus (ℵ 01)","02":"Codex Alexandrinus (A 02)","03":"Codex Vaticanus (B 03)","04":"Codex Ephraemi Rescriptus (C 04)","05":"Codex Bezae (D 05)","029":"Codex Borgianus (T 029)","032":"Codex Washingtonianus (W 032)"},
+ "speaker": {
+  "JHN 3:16-21":"The Greek has no quotation marks. Some readers take these verses as the Gospel writer's comment rather than Jesus' own words.",
+  "REV 1:8":"The speaker is named as “the Lord God”. The WEB and KJV print it as Jesus; many readers take the speaker to be God the Father.",
+  "REV 21:5-8":"The speaker is “he who sits on the throne”. The WEB prints this as Jesus; the KJV red letters do not.",
+  "REV 22:14-15":"The WEB gives these verses to Jesus; the KJV red letters do not, and they can be read as the angel or John speaking.",
+  "ACT 10:13-15":"The text says only “a voice”. Peter calls the speaker “Lord”.",
+  "ACT 11:7-9":"The text says only “a voice”. Peter calls the speaker “Lord”.",
+  "MRK 10:49":"In the Greek text printed here this is reported speech (“Jesus said for him to be called”). The other Greek edition (SBLGNT) has the direct words “Call him”.",
+  "ACT 1:4":"The Greek slides from reported speech into direct speech in the middle of the sentence. The direct words begin at “which you heard from me”."
+ },
+ "repeated": {
+  "MAT 26:75":"Peter remembering Jesus' words.","MRK 14:72":"Peter remembering Jesus' words.","LUK 22:61":"Peter remembering Jesus' words.",
+  "MRK 5:31":"The disciples repeating Jesus' question.","LUK 8:45":"The second quotation is Peter repeating Jesus' question.",
+  "JHN 4:53":"The narrator repeating Jesus' words.","JHN 5:11":"The healed man repeating Jesus' words.","JHN 5:12":"The questioners repeating Jesus' words.",
+  "JHN 6:42":"Jesus' opponents quoting him.","JHN 7:36":"Jesus' hearers quoting him.","JHN 8:22":"Jesus' hearers quoting him.","JHN 8:33":"Jesus' hearers quoting him.","JHN 8:52":"Jesus' opponents quoting him.",
+  "JHN 9:11":"The man born blind repeating Jesus' words.","JHN 12:34":"The crowd quoting Jesus.","JHN 16:17":"The disciples quoting Jesus.","JHN 16:18":"The disciples quoting Jesus.","JHN 18:9":"The narrator quoting Jesus.","JHN 21:23":"The narrator quoting Jesus.",
+  "ACT 11:16":"Peter remembering Jesus' words.","ACT 20:35":"Paul quoting a saying of Jesus that is not in the four Gospels.","1TI 5:18":"The writer quotes as “Scripture” a saying that stands word for word in Luke 10:7."
+ },
+ "variants": {
+  "MAT 17:21":"This verse is missing from Codex Sinaiticus (first hand) and Codex Vaticanus.","MAT 18:11":"This verse is missing from the oldest manuscripts, including Sinaiticus and Vaticanus.","MAT 23:14":"This verse is missing from the oldest manuscripts. Compare Mark 12:40 and Luke 20:47.",
+  "MRK 9:44":"This verse is missing from the oldest manuscripts. The same words stand in Mark 9:48.","MRK 9:46":"This verse is missing from the oldest manuscripts. The same words stand in Mark 9:48.","MRK 11:26":"This verse is missing from the oldest manuscripts. Compare Matthew 6:15.",
+  "MRK 16:9-20":"The long ending of Mark (16:9-20) is not in Codex Sinaiticus or Codex Vaticanus. Irenaeus quotes it in the 2nd century.",
+  "LUK 9:55-56":"The reply “You don't know of what kind of spirit you are…” is missing from many early manuscripts, including 𝔓75, Sinaiticus and Vaticanus.",
+  "LUK 23:34":"The prayer “Father, forgive them…” is missing from 𝔓75, Codex Vaticanus, Codex Washingtonianus and the first hand of Codex Bezae. It is in Codex Sinaiticus.",
+  "JHN 7:53-8:11":"The account of the woman caught in adultery is missing from the oldest manuscripts (𝔓66, 𝔓75, Sinaiticus, Vaticanus). Codex Bezae has it.",
+  "MAT 6:13":"The closing words “For yours is the Kingdom, the power, and the glory forever. Amen.” are missing from Sinaiticus, Vaticanus and Bezae.",
+  "MAT 16:2-3":"The words about the red sky are missing from Sinaiticus and Vaticanus."
+ },
+ "aramaic": [
+  {"at":["MRK 5:41"],"greek":"Ταλιθά, κοῦμι","script":"טליתא קומי","read":"Talitha koumi","means":"Little girl, get up"},
+  {"at":["MRK 7:34"],"greek":"Ἐφφαθά","script":"אתפתח","read":"Ephphatha","means":"Be opened"},
+  {"at":["MRK 14:36"],"greek":"Ἀββᾶ","script":"אבא","read":"Abba","means":"Father"},
+  {"at":["MAT 27:46"],"greek":"Ἠλί, Ἠλί, λιμὰ σαβαχθανί","script":"אלי אלי למא שבקתני","read":"Eli, Eli, lima sabachthani","means":"My God, my God, why have you forsaken me? (Psalm 22:1; “Eli” is also Hebrew)"},
+  {"at":["MRK 15:34"],"greek":"Ἐλωῒ, Ἐλωΐ, λιμὰ σαβαχθανί","script":"אלהי אלהי למא שבקתני","read":"Eloi, Eloi, lima sabachthani","means":"My God, my God, why have you forsaken me? (Psalm 22:1)"},
+  {"at":["MAT 5:22"],"greek":"Ῥακά","script":"ריקא","read":"Raka","means":"Empty one, fool"},
+  {"at":["JHN 1:42"],"greek":"Κηφᾶς","script":"כיפא","read":"Kepha (Cephas)","means":"Rock"},
+  {"at":["MRK 7:11"],"greek":"Κορβᾶν","script":"קרבן","read":"Korban","means":"Offering given to God"}
+ ],
+ "aramaic_words": [
+  {"stem":"αμην","greek":"Ἀμήν","script":"אמן","read":"Amen","means":"Truly (Hebrew and Aramaic)"},
+  {"stem":"γεενν","greek":"Γέεννα","script":"גיהנם","read":"Gehenna","means":"Valley of Hinnom, the place of punishment"},
+  {"stem":"μαμων","greek":"Μαμωνᾶς","script":"ממונא","read":"Mammon","means":"Wealth"},
+  {"stem":"σαταν","greek":"Σατανᾶς","script":"סטנא","read":"Satan","means":"Adversary"},
+  {"stem":"πασχα","greek":"Πάσχα","script":"פסחא","read":"Pascha","means":"Passover"},
+  {"stem":"σαββατ","greek":"Σάββατον","script":"שבתא","read":"Shabbata","means":"Sabbath"},
+  {"stem":"ραββι","greek":"Ῥαββί","script":"רבי","read":"Rabbi","means":"My master, teacher"},
+  {"stem":"μεσσι","greek":"Μεσσίας","script":"משיחא","read":"Messiah","means":"Anointed one"},
+  {"stem":"μαννα","greek":"Μάννα","script":"מנא","read":"Manna","means":"Manna"}
+ ],
+ "ot_extra": {
+  "MAT 13:14":"Isaiah 6:9-10","MAT 15:8":"Isaiah 29:13","MRK 7:6":"Isaiah 29:13","MRK 12:10":"Psalm 118:22-23","MRK 12:29":"Deuteronomy 6:4","LUK 4:18":"Isaiah 61:1-2","LUK 20:42":"Psalm 110:1","MAT 19:18":"Exodus 20:13-16; Deuteronomy 5:17-20","MAT 10:35":"Micah 7:6",
+  "MAT 11:23":"Isaiah 14:13-15","LUK 10:15":"Isaiah 14:13-15","MAT 24:30":"Daniel 7:13","MRK 13:26":"Daniel 7:13","LUK 21:27":"Daniel 7:13","MAT 26:64":"Psalm 110:1; Daniel 7:13","MRK 14:62":"Psalm 110:1; Daniel 7:13","LUK 22:69":"Psalm 110:1; Daniel 7:13",
+  "MAT 12:40":"Jonah 1:17","LUK 23:46":"Psalm 31:5","MAT 5:34":"Isaiah 66:1","MAT 5:35":"Isaiah 66:1; Psalm 48:2","MAT 7:23":"Psalm 6:8","LUK 13:27":"Psalm 6:8","MAT 16:27":"Psalm 62:12","JHN 1:51":"Genesis 28:12","MAT 26:28":"Exodus 24:8; Jeremiah 31:31","MRK 14:24":"Exodus 24:8; Jeremiah 31:31","LUK 22:20":"Exodus 24:8; Jeremiah 31:31","1CO 11:25":"Exodus 24:8; Jeremiah 31:31",
+  "MAT 11:29":"Jeremiah 6:16","REV 2:26":"Psalm 2:8-9","REV 3:7":"Isaiah 22:22","REV 3:19":"Proverbs 3:12","MRK 8:18":"Jeremiah 5:21","MAT 21:33":"Isaiah 5:1-2","MRK 12:1":"Isaiah 5:1-2","LUK 20:9":"Isaiah 5:1-2","MAT 24:21":"Daniel 12:1","MRK 13:19":"Daniel 12:1","MAT 26:38":"Psalm 42:5","MRK 14:34":"Psalm 42:5","JHN 3:14":"Numbers 21:8-9","MAT 12:42":"1 Kings 10:1","LUK 11:31":"1 Kings 10:1","LUK 4:25":"1 Kings 17:1","LUK 4:26":"1 Kings 17:9","LUK 4:27":"2 Kings 5:14","MRK 4:29":"Joel 3:13","MRK 4:32":"Daniel 4:12","MAT 13:32":"Daniel 4:12","LUK 13:19":"Daniel 4:12"
+ },
+ "ot_fix": {"MRK 13:14":"Daniel 9:27; 11:31; 12:11","REV 2:17":"Exodus 16:15","JHN 12:34":"","JHN 15:20":"","JHN 18:9":"","MAT 13:49":"","MAT 23:5":"Deuteronomy 6:8","JHN 8:11":"","LUK 20:43":"Psalm 110:1"}
+}
