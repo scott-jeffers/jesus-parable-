@@ -218,7 +218,7 @@ def build():
         if ot: r['old_testament'] = ot
         r['parallels'] = [f'{BOOKS[q[0]][0]} {q[1]}:{q[2]}' for q in PAR[k]]
         r['cross_references'] = [human(o) for o in XR.get(k, [])]
-        full = sum(c.isalpha() for c in B[k]); ms = {m: survival(raw, full) for m, raw in MS.get(k, {}).items()}
+        full = sum(c.isalpha() for c in B[k]); ms = {m: survival(raw, full) for m, raw in MS.get(k, {}).items() if m not in NOTES['manuscript_fix'].get(ref(k), [])}  # listed in the source by mistake
         r['manuscripts'] = [{'id': m, 'century': DATES.get(m, ''), 'extent': ms[m]} for m in sorted(ms, key=ms_sort) if ms[m] != 'absent']
         ab = [m for m in sorted(ms, key=ms_sort) if ms[m] == 'absent']
         if ab: r['absent_from'] = ab
